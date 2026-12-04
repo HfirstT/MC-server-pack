@@ -9,6 +9,146 @@
           "type": "minecraft:model",
           "model": "hanolter:item/meal_emergency_fish_soup"
         }
+      },
+      {
+        "when": "hanolter:fish/carp",
+        "model": {
+          "type": "minecraft:model",
+          "model": "hanolter:item/fish/carp"
+        }
+      },
+      {
+        "when": "hanolter:fish/catfish",
+        "model": {
+          "type": "minecraft:model",
+          "model": "hanolter:item/fish/catfish"
+        }
+      },
+      {
+        "when": "hanolter:fish/rockfish",
+        "model": {
+          "type": "minecraft:model",
+          "model": "hanolter:item/fish/rockfish"
+        }
+      },
+      {
+        "when": "hanolter:fish/flatfish",
+        "model": {
+          "type": "minecraft:model",
+          "model": "hanolter:item/fish/flatfish"
+        }
+      },
+      {
+        "when": "hanolter:fish/crucian_carp",
+        "model": {
+          "type": "minecraft:model",
+          "model": "hanolter:item/fish/crucian_carp"
+        }
+      },
+      {
+        "when": "hanolter:fish/minnow",
+        "model": {
+          "type": "minecraft:model",
+          "model": "hanolter:item/fish/minnow"
+        }
+      },
+      {
+        "when": "hanolter:fish/horse_mackerel",
+        "model": {
+          "type": "minecraft:model",
+          "model": "hanolter:item/fish/horse_mackerel"
+        }
+      },
+      {
+        "when": "hanolter:fish/loach",
+        "model": {
+          "type": "minecraft:model",
+          "model": "hanolter:item/fish/loach"
+        }
+      },
+      {
+        "when": "hanolter:fish/korean_perch",
+        "model": {
+          "type": "minecraft:model",
+          "model": "hanolter:item/fish/korean_perch"
+        }
+      },
+      {
+        "when": "hanolter:fish/bullhead",
+        "model": {
+          "type": "minecraft:model",
+          "model": "hanolter:item/fish/bullhead"
+        }
+      },
+      {
+        "when": "hanolter:fish/eel",
+        "model": {
+          "type": "minecraft:model",
+          "model": "hanolter:item/fish/eel"
+        }
+      },
+      {
+        "when": "hanolter:fish/snakehead",
+        "model": {
+          "type": "minecraft:model",
+          "model": "hanolter:item/fish/snakehead"
+        }
+      },
+      {
+        "when": "hanolter:fish/smelt",
+        "model": {
+          "type": "minecraft:model",
+          "model": "hanolter:item/fish/smelt"
+        }
+      },
+      {
+        "when": "hanolter:fish/black_rockfish",
+        "model": {
+          "type": "minecraft:model",
+          "model": "hanolter:item/fish/black_rockfish"
+        }
+      },
+      {
+        "when": "hanolter:fish/pacific_cod",
+        "model": {
+          "type": "minecraft:model",
+          "model": "hanolter:item/fish/pacific_cod"
+        }
+      },
+      {
+        "when": "hanolter:fish/hairtail",
+        "model": {
+          "type": "minecraft:model",
+          "model": "hanolter:item/fish/hairtail"
+        }
+      },
+      {
+        "when": "hanolter:fish/anglerfish",
+        "model": {
+          "type": "minecraft:model",
+          "model": "hanolter:item/fish/anglerfish"
+        }
+      },
+      {
+        "when": "hanolter:fish/cave_fish",
+        "model": {
+          "type": "minecraft:model",
+          "model": "hanolter:item/fish/cave_fish"
+        }
+      },
+      {
+        "when": "hanolter:fish/ash_minnow",
+        "model": {
+          "type": "minecraft:model",
+          "model": "hanolter:item/fish/ash_minnow"
+        }
+      },
+      {
+        "when": "hanolter:fish/void_smelt",
+        "model": {
+          "type": "minecraft:model",
+          "model": "hanolter:item/fish/void_smelt"
+        }
       }
     ],
     "fallback": {

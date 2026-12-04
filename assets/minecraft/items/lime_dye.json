@@ -1,0 +1,47 @@
+{
+  "model": {
+    "type": "minecraft:select",
+    "property": "minecraft:custom_model_data",
+    "cases": [
+      {
+        "when": "hanolter:napa_cabbage",
+        "model": {
+          "type": "minecraft:model",
+          "model": "hanolter:item/napa_cabbage"
+        }
+      },
+      {
+        "when": "hanolter:napa_cabbage_stage0",
+        "model": {
+          "type": "minecraft:model",
+          "model": "hanolter:item/napa_cabbage_stage0"
+        }
+      },
+      {
+        "when": "hanolter:napa_cabbage_stage1",
+        "model": {
+          "type": "minecraft:model",
+          "model": "hanolter:item/napa_cabbage_stage1"
+        }
+      },
+      {
+        "when": "hanolter:napa_cabbage_stage2",
+        "model": {
+          "type": "minecraft:model",
+          "model": "hanolter:item/napa_cabbage_stage2"
+        }
+      },
+      {
+        "when": "hanolter:napa_cabbage_stage3",
+        "model": {
+          "type": "minecraft:model",
+          "model": "hanolter:item/napa_cabbage_stage3"
+        }
+      }
+    ],
+    "fallback": {
+      "type": "minecraft:model",
+      "model": "minecraft:item/lime_dye"
+    }
+  }
+}

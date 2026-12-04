@@ -1,0 +1,47 @@
+{
+  "model": {
+    "type": "minecraft:select",
+    "property": "minecraft:custom_model_data",
+    "cases": [
+      {
+        "when": "hanolter:garlic",
+        "model": {
+          "type": "minecraft:model",
+          "model": "hanolter:item/garlic"
+        }
+      },
+      {
+        "when": "hanolter:garlic_stage0",
+        "model": {
+          "type": "minecraft:model",
+          "model": "hanolter:item/garlic_stage0"
+        }
+      },
+      {
+        "when": "hanolter:garlic_stage1",
+        "model": {
+          "type": "minecraft:model",
+          "model": "hanolter:item/garlic_stage1"
+        }
+      },
+      {
+        "when": "hanolter:garlic_stage2",
+        "model": {
+          "type": "minecraft:model",
+          "model": "hanolter:item/garlic_stage2"
+        }
+      },
+      {
+        "when": "hanolter:garlic_stage3",
+        "model": {
+          "type": "minecraft:model",
+          "model": "hanolter:item/garlic_stage3"
+        }
+      }
+    ],
+    "fallback": {
+      "type": "minecraft:model",
+      "model": "minecraft:item/gray_dye"
+    }
+  }
+}

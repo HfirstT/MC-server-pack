@@ -9,6 +9,41 @@
           "type": "minecraft:model",
           "model": "hanolter:item/verdigris_bloom"
         }
+      },
+      {
+        "when": "hanolter:green_onion",
+        "model": {
+          "type": "minecraft:model",
+          "model": "hanolter:item/green_onion"
+        }
+      },
+      {
+        "when": "hanolter:green_onion_stage0",
+        "model": {
+          "type": "minecraft:model",
+          "model": "hanolter:item/green_onion_stage0"
+        }
+      },
+      {
+        "when": "hanolter:green_onion_stage1",
+        "model": {
+          "type": "minecraft:model",
+          "model": "hanolter:item/green_onion_stage1"
+        }
+      },
+      {
+        "when": "hanolter:green_onion_stage2",
+        "model": {
+          "type": "minecraft:model",
+          "model": "hanolter:item/green_onion_stage2"
+        }
+      },
+      {
+        "when": "hanolter:green_onion_stage3",
+        "model": {
+          "type": "minecraft:model",
+          "model": "hanolter:item/green_onion_stage3"
+        }
       }
     ],
     "fallback": {
