@@ -7,7 +7,7 @@
 - 바닐라 아이템 정의: custom_model_data 문자열로 고르고, fallback 은 그 아이템의 원래 바닐라 모델
   (단순 모델이 아닌 바탕은 tools/vanilla_items/<이름>.json 의 바닐라 정의와 똑같아야 한다)
 - 아이템 정의가 참조한 모델 파일, 모델이 참조한 그림 파일이 있다
-- 그림은 16x16 PNG 이고, 파일마다 CREDITS.md 에 적혀 있다
+- 그림은 16x16 또는 64x64 PNG 이고(새 그림은 64x64), 파일마다 CREDITS.md 에 적혀 있다
 """
 import json
 import struct
@@ -19,6 +19,8 @@ ASSETS = ROOT / "assets"
 NAMESPACE = "hanolter"
 # 바닐라 정의가 단순 모델이 아닌 바탕 아이템의 바닐라 아이템 정의(마인크래프트 26.3 그대로). fallback 비교용.
 VANILLA_ITEMS = ROOT / "tools" / "vanilla_items"
+# 예전 그림은 16x16, 새 그림은 64x64 (MC-server docs/phase2-spec.md 그림 크기 기준)
+ALLOWED_SIZES = {(16, 16), (64, 64)}
 errors = []
 
 
@@ -148,8 +150,8 @@ def check_textures():
         head = path.read_bytes()[:24]
         if head[:8] != b"\x89PNG\r\n\x1a\n":
             err(path, "PNG 파일이 아니다")
-        elif struct.unpack(">II", head[16:24]) != (16, 16):
-            err(path, "그림 크기가 16x16 이 아니다")
+        elif struct.unpack(">II", head[16:24]) not in ALLOWED_SIZES:
+            err(path, "그림 크기가 16x16 또는 64x64 가 아니다")
         rel = path.relative_to(ROOT).as_posix()
         if credits and f"`{rel}`" not in credits:
             err(path, "CREDITS.md 에 출처·라이선스가 적혀 있지 않다")

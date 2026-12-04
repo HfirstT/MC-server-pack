@@ -1,0 +1,54 @@
+{
+  "model": {
+    "type": "minecraft:select",
+    "property": "minecraft:custom_model_data",
+    "cases": [
+      {
+        "when": "hanolter:green_onion_seed",
+        "model": {
+          "type": "minecraft:model",
+          "model": "hanolter:item/green_onion_seed"
+        }
+      },
+      {
+        "when": "hanolter:napa_cabbage_seed",
+        "model": {
+          "type": "minecraft:model",
+          "model": "hanolter:item/napa_cabbage_seed"
+        }
+      },
+      {
+        "when": "hanolter:radish_seed",
+        "model": {
+          "type": "minecraft:model",
+          "model": "hanolter:item/radish_seed"
+        }
+      },
+      {
+        "when": "hanolter:onion_seed",
+        "model": {
+          "type": "minecraft:model",
+          "model": "hanolter:item/onion_seed"
+        }
+      },
+      {
+        "when": "hanolter:garlic_seed",
+        "model": {
+          "type": "minecraft:model",
+          "model": "hanolter:item/garlic_seed"
+        }
+      },
+      {
+        "when": "hanolter:strawberry_seed",
+        "model": {
+          "type": "minecraft:model",
+          "model": "hanolter:item/strawberry_seed"
+        }
+      }
+    ],
+    "fallback": {
+      "type": "minecraft:model",
+      "model": "minecraft:item/beetroot_seeds"
+    }
+  }
+}

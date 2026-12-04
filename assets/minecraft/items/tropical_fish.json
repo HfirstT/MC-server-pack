@@ -1,0 +1,96 @@
+{
+  "model": {
+    "type": "minecraft:select",
+    "property": "minecraft:custom_model_data",
+    "cases": [
+      {
+        "when": "hanolter:fish/golden_carp",
+        "model": {
+          "type": "minecraft:model",
+          "model": "hanolter:item/fish/golden_carp"
+        }
+      },
+      {
+        "when": "hanolter:fish/mandarin_fish",
+        "model": {
+          "type": "minecraft:model",
+          "model": "hanolter:item/fish/mandarin_fish"
+        }
+      },
+      {
+        "when": "hanolter:fish/red_seabream",
+        "model": {
+          "type": "minecraft:model",
+          "model": "hanolter:item/fish/red_seabream"
+        }
+      },
+      {
+        "when": "hanolter:fish/piranha",
+        "model": {
+          "type": "minecraft:model",
+          "model": "hanolter:item/fish/piranha"
+        }
+      },
+      {
+        "when": "hanolter:fish/arowana",
+        "model": {
+          "type": "minecraft:model",
+          "model": "hanolter:item/fish/arowana"
+        }
+      },
+      {
+        "when": "hanolter:fish/clownfish",
+        "model": {
+          "type": "minecraft:model",
+          "model": "hanolter:item/fish/clownfish"
+        }
+      },
+      {
+        "when": "hanolter:fish/filefish",
+        "model": {
+          "type": "minecraft:model",
+          "model": "hanolter:item/fish/filefish"
+        }
+      },
+      {
+        "when": "hanolter:fish/mahi_mahi",
+        "model": {
+          "type": "minecraft:model",
+          "model": "hanolter:item/fish/mahi_mahi"
+        }
+      },
+      {
+        "when": "hanolter:fish/sunfish",
+        "model": {
+          "type": "minecraft:model",
+          "model": "hanolter:item/fish/sunfish"
+        }
+      },
+      {
+        "when": "hanolter:fish/ember_carp",
+        "model": {
+          "type": "minecraft:model",
+          "model": "hanolter:item/fish/ember_carp"
+        }
+      },
+      {
+        "when": "hanolter:fish/magma_ray",
+        "model": {
+          "type": "minecraft:model",
+          "model": "hanolter:item/fish/magma_ray"
+        }
+      },
+      {
+        "when": "hanolter:fish/starlight_ray",
+        "model": {
+          "type": "minecraft:model",
+          "model": "hanolter:item/fish/starlight_ray"
+        }
+      }
+    ],
+    "fallback": {
+      "type": "minecraft:model",
+      "model": "minecraft:item/tropical_fish"
+    }
+  }
+}

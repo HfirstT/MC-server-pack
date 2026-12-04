@@ -17,7 +17,7 @@ pack.mcmeta
 assets/
   minecraft/items/<바탕 아이템>.json     ← custom_model_data 로 고르기 + fallback 은 바닐라 모델
   hanolter/models/item/<이름>.json       ← 모델
-  hanolter/textures/item/<이름>.png      ← 16×16 그림
+  hanolter/textures/item/<이름>.png      ← 64×64 그림 (예전 그림은 16×16)
 CREDITS.md                               ← 그림마다 출처·라이선스
 tools/validate.py                        ← 리소스팩 검사
 tools/make_textures.py                   ← 직접 만든 도트 그림의 원본 (글자 격자)
@@ -98,10 +98,16 @@ tools/vanilla_items/<바탕 아이템>.json   ← 단순 모델이 아닌 바탕
 | 수선 북 | `hanolter:mending_book` | `book` |
 | 자물쇠 | `hanolter:chest_lock` | `tripwire_hook` |
 | 칭호북 | `hanolter:title_book` | `written_book` |
+| 물고기 42종 (64×64) | `hanolter:fish/<물고기 id>` — 그림 `textures/item/fish/<id>.png` | 플러그인 `fish.yml`의 `material` (`cod`·`salmon`·`tropical_fish`·`pufferfish`) |
+| 커스텀 작물 9종 수확물 (64×64) | `hanolter:<작물 id>` | `crops.yml`의 `produce` 염료 |
+| 커스텀 작물 9종 씨앗 (64×64) | `hanolter:<작물 id>_seed` | `beetroot_seeds` / `wheat_seeds` |
+| 커스텀 작물 9종 성장 단계 표시 (64×64, 아래쪽 정렬) | `hanolter:<작물 id>_stage0`~`3` | `crops.yml`의 `produce` 염료 (표시 엔티티) |
+
+작물 9종: 쪽파 `green_onion`, 고추 `chili_pepper`, 배추 `napa_cabbage`, 무 `radish`, 양파 `onion`, 마늘 `garlic`, 콩 `soybean`, 토마토 `tomato`, 딸기 `strawberry`. (보리·참깨·쌀은 그림이 아직 없다)
 
 ## 그림 추가 방법
 
-1. **그림 넣기** — 16×16 PNG를 `assets/hanolter/textures/item/<이름>.png`에 넣는다. 이름은 영어 소문자·숫자·밑줄.
+1. **그림 넣기** — 64×64 PNG(배경 투명)를 `assets/hanolter/textures/item/<이름>.png`에 넣는다. 이름은 영어 소문자·숫자·밑줄.
    - 직접 도트로 그릴 때는 `tools/make_textures.py`의 `ART`에 글자 격자를 추가하고 `python3 tools/make_textures.py`를 실행해도 된다.
 2. **모델 만들기** — `assets/hanolter/models/item/<이름>.json`
 
