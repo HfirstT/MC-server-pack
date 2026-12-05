@@ -44,6 +44,20 @@
           "type": "minecraft:model",
           "model": "hanolter:item/strawberry_seed"
         }
+      },
+      {
+        "when": "hanolter:lettuce_seed",
+        "model": {
+          "type": "minecraft:model",
+          "model": "hanolter:item/lettuce_seed"
+        }
+      },
+      {
+        "when": "hanolter:spinach_seed",
+        "model": {
+          "type": "minecraft:model",
+          "model": "hanolter:item/spinach_seed"
+        }
       }
     ],
     "fallback": {

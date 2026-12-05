@@ -44,6 +44,13 @@
           "type": "minecraft:model",
           "model": "hanolter:item/sesame_seed"
         }
+      },
+      {
+        "when": "hanolter:corn_seed",
+        "model": {
+          "type": "minecraft:model",
+          "model": "hanolter:item/corn_seed"
+        }
       }
     ],
     "fallback": {
