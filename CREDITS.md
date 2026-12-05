@@ -9,48 +9,48 @@
 
 | 파일 | 아이템 | 출처 | 작가 | 라이선스 | 수정 내용 |
 | --- | --- | --- | --- | --- | --- |
-| `assets/hanolter/textures/item/golden_watering_can.png` | 황금 물뿌리개 | 직접 그림 — `tools/make_textures.py`의 글자 격자 | HfirstT/mc-server-pack 기여자 | 직접 제작 | 없음 (원본) |
-| `assets/hanolter/textures/item/banknote.png` | 지폐 | 직접 그림 — `tools/make_textures.py`의 글자 격자 | HfirstT/mc-server-pack 기여자 | 직접 제작 | 없음 (원본) |
-| `assets/hanolter/textures/item/reinforce_stone.png` | 강화석 | 직접 그림 — `tools/make_textures.py`의 글자 격자 | HfirstT/mc-server-pack 기여자 | 직접 제작 | 없음 (원본) |
-| `assets/hanolter/textures/item/ember_stone.png` | 불씨석 | 직접 그림 — `tools/make_textures.py`의 글자 격자 | HfirstT/mc-server-pack 기여자 | 직접 제작 | 없음 (원본) |
-| `assets/hanolter/textures/item/verdigris_bloom.png` | 녹청 꽃돌 | 직접 그림 — `tools/make_textures.py`의 글자 격자 | HfirstT/mc-server-pack 기여자 | 직접 제작 | 없음 (원본) |
-| `assets/hanolter/textures/item/steel_core.png` | 강철 심 | 직접 그림 — `tools/make_textures.py`의 글자 격자 | HfirstT/mc-server-pack 기여자 | 직접 제작 | 없음 (원본) |
-| `assets/hanolter/textures/item/red_vein.png` | 붉은 맥석 | 직접 그림 — `tools/make_textures.py`의 글자 격자 | HfirstT/mc-server-pack 기여자 | 직접 제작 | 없음 (원본) |
-| `assets/hanolter/textures/item/azure_crystal.png` | 쪽빛 결정 | 직접 그림 — `tools/make_textures.py`의 글자 격자 | HfirstT/mc-server-pack 기여자 | 직접 제작 | 없음 (원본) |
-| `assets/hanolter/textures/item/gold_grain.png` | 사금 덩이 | 직접 그림 — `tools/make_textures.py`의 글자 격자 | HfirstT/mc-server-pack 기여자 | 직접 제작 | 없음 (원본) |
-| `assets/hanolter/textures/item/clear_core.png` | 맑은 핵 | 직접 그림 — `tools/make_textures.py`의 글자 격자 | HfirstT/mc-server-pack 기여자 | 직접 제작 | 없음 (원본) |
-| `assets/hanolter/textures/item/green_shard.png` | 초록 별조각 | 직접 그림 — `tools/make_textures.py`의 글자 격자 | HfirstT/mc-server-pack 기여자 | 직접 제작 | 없음 (원본) |
-| `assets/hanolter/textures/item/relic_pottery_shard.png` | 토기 조각 | 직접 그림 — `tools/make_textures.py`의 글자 격자 | HfirstT/mc-server-pack 기여자 | 직접 제작 | 없음 (원본) |
-| `assets/hanolter/textures/item/relic_stone_arrowhead.png` | 돌 화살촉 | 직접 그림 — `tools/make_textures.py`의 글자 격자 | HfirstT/mc-server-pack 기여자 | 직접 제작 | 없음 (원본) |
-| `assets/hanolter/textures/item/relic_old_coin.png` | 옛 동전 | 직접 그림 — `tools/make_textures.py`의 글자 격자 | HfirstT/mc-server-pack 기여자 | 직접 제작 | 없음 (원본) |
-| `assets/hanolter/textures/item/relic_rusty_key.png` | 녹슨 열쇠 | 직접 그림 — `tools/make_textures.py`의 글자 격자 | HfirstT/mc-server-pack 기여자 | 직접 제작 | 없음 (원본) |
-| `assets/hanolter/textures/item/relic_clay_seal.png` | 점토 인장 | 직접 그림 — `tools/make_textures.py`의 글자 격자 | HfirstT/mc-server-pack 기여자 | 직접 제작 | 없음 (원본) |
-| `assets/hanolter/textures/item/relic_fossil_bone.png` | 화석 뼈 | 직접 그림 — `tools/make_textures.py`의 글자 격자 | HfirstT/mc-server-pack 기여자 | 직접 제작 | 없음 (원본) |
-| `assets/hanolter/textures/item/relic_shell_ornament.png` | 조개 장신구 | 직접 그림 — `tools/make_textures.py`의 글자 격자 | HfirstT/mc-server-pack 기여자 | 직접 제작 | 없음 (원본) |
-| `assets/hanolter/textures/item/relic_crystal_shard.png` | 수정 조각 | 직접 그림 — `tools/make_textures.py`의 글자 격자 | HfirstT/mc-server-pack 기여자 | 직접 제작 | 없음 (원본) |
-| `assets/hanolter/textures/item/legend_star_tear.png` | 전설 유물 — 별의 눈물 | 직접 그림 — `tools/make_textures.py`의 글자 격자 | HfirstT/mc-server-pack 기여자 | 직접 제작 | 없음 (원본) |
-| `assets/hanolter/textures/item/legend_deep_pearl.png` | 전설 유물 — 잠든 바다의 진주 | 직접 그림 — `tools/make_textures.py`의 글자 격자 | HfirstT/mc-server-pack 기여자 | 직접 제작 | 없음 (원본) |
-| `assets/hanolter/textures/item/legend_king_echo.png` | 전설 유물 — 잊힌 왕의 메아리 | 직접 그림 — `tools/make_textures.py`의 글자 격자 | HfirstT/mc-server-pack 기여자 | 직접 제작 | 없음 (원본) |
-| `assets/hanolter/textures/item/spice.png` | 향신료 | 직접 그림 — `tools/make_textures.py`의 글자 격자 | HfirstT/mc-server-pack 기여자 | 직접 제작 | 없음 (원본) |
-| `assets/hanolter/textures/item/wild_mushroom.png` | 야생 버섯 | 직접 그림 — `tools/make_textures.py`의 글자 격자 | HfirstT/mc-server-pack 기여자 | 직접 제작 | 없음 (원본) |
-| `assets/hanolter/textures/item/honey.png` | 꿀 | 직접 그림 — `tools/make_textures.py`의 글자 격자 | HfirstT/mc-server-pack 기여자 | 직접 제작 | 없음 (원본) |
-| `assets/hanolter/textures/item/vein_map.png` | 광맥 지도 | 직접 그림 — `tools/make_textures.py`의 글자 격자 | HfirstT/mc-server-pack 기여자 | 직접 제작 | 없음 (원본) |
-| `assets/hanolter/textures/item/special_bait.png` | 특수 미끼 | 직접 그림 — `tools/make_textures.py`의 글자 격자 | HfirstT/mc-server-pack 기여자 | 직접 제작 | 없음 (원본) |
-| `assets/hanolter/textures/item/recipe_note.png` | 레시피 쪽지 | 직접 그림 — `tools/make_textures.py`의 글자 격자 | HfirstT/mc-server-pack 기여자 | 직접 제작 | 없음 (원본) |
-| `assets/hanolter/textures/item/secret_recipe_normal.png` | 비전 레시피 (일반) | 직접 그림 — `tools/make_textures.py`의 글자 격자 | HfirstT/mc-server-pack 기여자 | 직접 제작 | 없음 (원본) |
-| `assets/hanolter/textures/item/secret_recipe_rare.png` | 비전 레시피 (희귀) | 직접 그림 — `tools/make_textures.py`의 글자 격자 | HfirstT/mc-server-pack 기여자 | 직접 제작 | 없음 (원본) |
-| `assets/hanolter/textures/item/secret_recipe_legend.png` | 비전 레시피 (전설) | 직접 그림 — `tools/make_textures.py`의 글자 격자 | HfirstT/mc-server-pack 기여자 | 직접 제작 | 없음 (원본) |
-| `assets/hanolter/textures/item/blueprint_piece.png` | 고대 도면 조각 | 직접 그림 — `tools/make_textures.py`의 글자 격자 | HfirstT/mc-server-pack 기여자 | 직접 제작 | 없음 (원본) |
-| `assets/hanolter/textures/item/blueprint_normal.png` | 고대 도면 (일반) | 직접 그림 — `tools/make_textures.py`의 글자 격자 | HfirstT/mc-server-pack 기여자 | 직접 제작 | 없음 (원본) |
-| `assets/hanolter/textures/item/blueprint_rare.png` | 고대 도면 (희귀) | 직접 그림 — `tools/make_textures.py`의 글자 격자 | HfirstT/mc-server-pack 기여자 | 직접 제작 | 없음 (원본) |
-| `assets/hanolter/textures/item/blueprint_legend.png` | 고대 도면 (전설) | 직접 그림 — `tools/make_textures.py`의 글자 격자 | HfirstT/mc-server-pack 기여자 | 직접 제작 | 없음 (원본) |
-| `assets/hanolter/textures/item/treasure_map_piece.png` | 보물 지도 조각 | 직접 그림 — `tools/make_textures.py`의 글자 격자 | HfirstT/mc-server-pack 기여자 | 직접 제작 | 없음 (원본) |
-| `assets/hanolter/textures/item/treasure_map.png` | 보물 지도 | 직접 그림 — `tools/make_textures.py`의 글자 격자 | HfirstT/mc-server-pack 기여자 | 직접 제작 | 없음 (원본) |
-| `assets/hanolter/textures/item/money_coin_small.png` | 지폐 1~9탁 (작은 동전) | 직접 그림 — `tools/make_textures.py`의 글자 격자 | HfirstT/mc-server-pack 기여자 | 직접 제작 | 없음 (원본) |
-| `assets/hanolter/textures/item/money_coin_large.png` | 지폐 10~99탁 (큰 동전) | 직접 그림 — `tools/make_textures.py`의 글자 격자 | HfirstT/mc-server-pack 기여자 | 직접 제작 | 없음 (원본) |
-| `assets/hanolter/textures/item/money_coin_fine.png` | 지폐 100~999탁 (깔끔한 동전) | 직접 그림 — `tools/make_textures.py`의 글자 격자 | HfirstT/mc-server-pack 기여자 | 직접 제작 | 없음 (원본) |
-| `assets/hanolter/textures/item/money_check.png` | 지폐 10,000~99,999탁 (수표) | 직접 그림 — `tools/make_textures.py`의 글자 격자 | HfirstT/mc-server-pack 기여자 | 직접 제작 | 없음 (원본) |
-| `assets/hanolter/textures/item/money_bag.png` | 지폐 100,000탁 이상 (돈 보따리) | 직접 그림 — `tools/make_textures.py`의 글자 격자 | HfirstT/mc-server-pack 기여자 | 직접 제작 | 없음 (원본) |
+| `assets/hanolter/textures/item/golden_watering_can.png` | 황금 물뿌리개 | 기획 제작 — Gemini 이미지 생성 (2026-12, 기획 담당이 만들어 전달) | HfirstT (기획) | 직접 제작 | 초록 배경·워터마크 제거, 블록 단위 중앙값으로 줄여 64×64 투명 PNG로 맞춤 (예전 16×16 글자 격자 그림을 바꿈) |
+| `assets/hanolter/textures/item/banknote.png` | 지폐 | 기획 제작 — Gemini 이미지 생성 (2026-12, 기획 담당이 만들어 전달) | HfirstT (기획) | 직접 제작 | 초록 배경·워터마크 제거, 블록 단위 중앙값으로 줄여 64×64 투명 PNG로 맞춤 (예전 16×16 글자 격자 그림을 바꿈) |
+| `assets/hanolter/textures/item/reinforce_stone.png` | 강화석 | 기획 제작 — Gemini 이미지 생성 (2026-12, 기획 담당이 만들어 전달) | HfirstT (기획) | 직접 제작 | 초록 배경·워터마크 제거, 블록 단위 중앙값으로 줄여 64×64 투명 PNG로 맞춤 (예전 16×16 글자 격자 그림을 바꿈) |
+| `assets/hanolter/textures/item/ember_stone.png` | 불씨석 | 기획 제작 — Gemini 이미지 생성 (2026-12, 기획 담당이 만들어 전달) | HfirstT (기획) | 직접 제작 | 초록 배경·워터마크 제거, 블록 단위 중앙값으로 줄여 64×64 투명 PNG로 맞춤 (예전 16×16 글자 격자 그림을 바꿈) |
+| `assets/hanolter/textures/item/verdigris_bloom.png` | 녹청 꽃돌 | 기획 제작 — Gemini 이미지 생성 (2026-12, 기획 담당이 만들어 전달) | HfirstT (기획) | 직접 제작 | 초록 배경·워터마크 제거, 블록 단위 중앙값으로 줄여 64×64 투명 PNG로 맞춤 (예전 16×16 글자 격자 그림을 바꿈) |
+| `assets/hanolter/textures/item/steel_core.png` | 강철 심 | 기획 제작 — Gemini 이미지 생성 (2026-12, 기획 담당이 만들어 전달) | HfirstT (기획) | 직접 제작 | 초록 배경·워터마크 제거, 블록 단위 중앙값으로 줄여 64×64 투명 PNG로 맞춤 (예전 16×16 글자 격자 그림을 바꿈) |
+| `assets/hanolter/textures/item/red_vein.png` | 붉은 맥석 | 기획 제작 — Gemini 이미지 생성 (2026-12, 기획 담당이 만들어 전달) | HfirstT (기획) | 직접 제작 | 초록 배경·워터마크 제거, 블록 단위 중앙값으로 줄여 64×64 투명 PNG로 맞춤 (예전 16×16 글자 격자 그림을 바꿈) |
+| `assets/hanolter/textures/item/azure_crystal.png` | 쪽빛 결정 | 기획 제작 — Gemini 이미지 생성 (2026-12, 기획 담당이 만들어 전달) | HfirstT (기획) | 직접 제작 | 초록 배경·워터마크 제거, 블록 단위 중앙값으로 줄여 64×64 투명 PNG로 맞춤 (예전 16×16 글자 격자 그림을 바꿈) |
+| `assets/hanolter/textures/item/gold_grain.png` | 사금 덩이 | 기획 제작 — Gemini 이미지 생성 (2026-12, 기획 담당이 만들어 전달) | HfirstT (기획) | 직접 제작 | 초록 배경·워터마크 제거, 블록 단위 중앙값으로 줄여 64×64 투명 PNG로 맞춤 (예전 16×16 글자 격자 그림을 바꿈) |
+| `assets/hanolter/textures/item/clear_core.png` | 맑은 핵 | 기획 제작 — Gemini 이미지 생성 (2026-12, 기획 담당이 만들어 전달) | HfirstT (기획) | 직접 제작 | 초록 배경·워터마크 제거, 블록 단위 중앙값으로 줄여 64×64 투명 PNG로 맞춤 (예전 16×16 글자 격자 그림을 바꿈) |
+| `assets/hanolter/textures/item/green_shard.png` | 초록 별조각 | 기획 제작 — Gemini 이미지 생성 (2026-12, 기획 담당이 만들어 전달) | HfirstT (기획) | 직접 제작 | 초록 배경·워터마크 제거, 블록 단위 중앙값으로 줄여 64×64 투명 PNG로 맞춤 (예전 16×16 글자 격자 그림을 바꿈) |
+| `assets/hanolter/textures/item/relic_pottery_shard.png` | 토기 조각 | 기획 제작 — Gemini 이미지 생성 (2026-12, 기획 담당이 만들어 전달) | HfirstT (기획) | 직접 제작 | 초록 배경·워터마크 제거, 블록 단위 중앙값으로 줄여 64×64 투명 PNG로 맞춤 (예전 16×16 글자 격자 그림을 바꿈) |
+| `assets/hanolter/textures/item/relic_stone_arrowhead.png` | 돌 화살촉 | 기획 제작 — Gemini 이미지 생성 (2026-12, 기획 담당이 만들어 전달) | HfirstT (기획) | 직접 제작 | 초록 배경·워터마크 제거, 블록 단위 중앙값으로 줄여 64×64 투명 PNG로 맞춤 (예전 16×16 글자 격자 그림을 바꿈) |
+| `assets/hanolter/textures/item/relic_old_coin.png` | 옛 동전 | 기획 제작 — Gemini 이미지 생성 (2026-12, 기획 담당이 만들어 전달) | HfirstT (기획) | 직접 제작 | 초록 배경·워터마크 제거, 블록 단위 중앙값으로 줄여 64×64 투명 PNG로 맞춤 (예전 16×16 글자 격자 그림을 바꿈) |
+| `assets/hanolter/textures/item/relic_rusty_key.png` | 녹슨 열쇠 | 기획 제작 — Gemini 이미지 생성 (2026-12, 기획 담당이 만들어 전달) | HfirstT (기획) | 직접 제작 | 초록 배경·워터마크 제거, 블록 단위 중앙값으로 줄여 64×64 투명 PNG로 맞춤 (예전 16×16 글자 격자 그림을 바꿈) |
+| `assets/hanolter/textures/item/relic_clay_seal.png` | 점토 인장 | 기획 제작 — Gemini 이미지 생성 (2026-12, 기획 담당이 만들어 전달) | HfirstT (기획) | 직접 제작 | 초록 배경·워터마크 제거, 블록 단위 중앙값으로 줄여 64×64 투명 PNG로 맞춤 (예전 16×16 글자 격자 그림을 바꿈) |
+| `assets/hanolter/textures/item/relic_fossil_bone.png` | 화석 뼈 | 기획 제작 — Gemini 이미지 생성 (2026-12, 기획 담당이 만들어 전달) | HfirstT (기획) | 직접 제작 | 초록 배경·워터마크 제거, 블록 단위 중앙값으로 줄여 64×64 투명 PNG로 맞춤 (예전 16×16 글자 격자 그림을 바꿈) |
+| `assets/hanolter/textures/item/relic_shell_ornament.png` | 조개 장신구 | 기획 제작 — Gemini 이미지 생성 (2026-12, 기획 담당이 만들어 전달) | HfirstT (기획) | 직접 제작 | 초록 배경·워터마크 제거, 블록 단위 중앙값으로 줄여 64×64 투명 PNG로 맞춤 (예전 16×16 글자 격자 그림을 바꿈) |
+| `assets/hanolter/textures/item/relic_crystal_shard.png` | 수정 조각 | 기획 제작 — Gemini 이미지 생성 (2026-12, 기획 담당이 만들어 전달) | HfirstT (기획) | 직접 제작 | 초록 배경·워터마크 제거, 블록 단위 중앙값으로 줄여 64×64 투명 PNG로 맞춤 (예전 16×16 글자 격자 그림을 바꿈) |
+| `assets/hanolter/textures/item/legend_star_tear.png` | 전설 유물 — 별의 눈물 | 기획 제작 — Gemini 이미지 생성 (2026-12, 기획 담당이 만들어 전달) | HfirstT (기획) | 직접 제작 | 초록 배경·워터마크 제거, 블록 단위 중앙값으로 줄여 64×64 투명 PNG로 맞춤 (예전 16×16 글자 격자 그림을 바꿈) |
+| `assets/hanolter/textures/item/legend_deep_pearl.png` | 전설 유물 — 잠든 바다의 진주 | 기획 제작 — Gemini 이미지 생성 (2026-12, 기획 담당이 만들어 전달) | HfirstT (기획) | 직접 제작 | 초록 배경·워터마크 제거, 블록 단위 중앙값으로 줄여 64×64 투명 PNG로 맞춤 (예전 16×16 글자 격자 그림을 바꿈) |
+| `assets/hanolter/textures/item/legend_king_echo.png` | 전설 유물 — 잊힌 왕의 메아리 | 기획 제작 — Gemini 이미지 생성 (2026-12, 기획 담당이 만들어 전달) | HfirstT (기획) | 직접 제작 | 초록 배경·워터마크 제거, 블록 단위 중앙값으로 줄여 64×64 투명 PNG로 맞춤 (예전 16×16 글자 격자 그림을 바꿈) |
+| `assets/hanolter/textures/item/spice.png` | 향신료 | 기획 제작 — Gemini 이미지 생성 (2026-12, 기획 담당이 만들어 전달) | HfirstT (기획) | 직접 제작 | 초록 배경·워터마크 제거, 블록 단위 중앙값으로 줄여 64×64 투명 PNG로 맞춤 (예전 16×16 글자 격자 그림을 바꿈) |
+| `assets/hanolter/textures/item/wild_mushroom.png` | 야생 버섯 | 기획 제작 — Gemini 이미지 생성 (2026-12, 기획 담당이 만들어 전달) | HfirstT (기획) | 직접 제작 | 초록 배경·워터마크 제거, 블록 단위 중앙값으로 줄여 64×64 투명 PNG로 맞춤 (예전 16×16 글자 격자 그림을 바꿈) |
+| `assets/hanolter/textures/item/honey.png` | 꿀 | 기획 제작 — Gemini 이미지 생성 (2026-12, 기획 담당이 만들어 전달) | HfirstT (기획) | 직접 제작 | 초록 배경·워터마크 제거, 블록 단위 중앙값으로 줄여 64×64 투명 PNG로 맞춤 (예전 16×16 글자 격자 그림을 바꿈) |
+| `assets/hanolter/textures/item/vein_map.png` | 광맥 지도 | 기획 제작 — Gemini 이미지 생성 (2026-12, 기획 담당이 만들어 전달) | HfirstT (기획) | 직접 제작 | 초록 배경·워터마크 제거, 블록 단위 중앙값으로 줄여 64×64 투명 PNG로 맞춤 (예전 16×16 글자 격자 그림을 바꿈) |
+| `assets/hanolter/textures/item/special_bait.png` | 특수 미끼 | 기획 제작 — Gemini 이미지 생성 (2026-12, 기획 담당이 만들어 전달) | HfirstT (기획) | 직접 제작 | 초록 배경·워터마크 제거, 블록 단위 중앙값으로 줄여 64×64 투명 PNG로 맞춤 (예전 16×16 글자 격자 그림을 바꿈) |
+| `assets/hanolter/textures/item/recipe_note.png` | 레시피 쪽지 | 기획 제작 — Gemini 이미지 생성 (2026-12, 기획 담당이 만들어 전달) | HfirstT (기획) | 직접 제작 | 초록 배경·워터마크 제거, 블록 단위 중앙값으로 줄여 64×64 투명 PNG로 맞춤 (예전 16×16 글자 격자 그림을 바꿈) |
+| `assets/hanolter/textures/item/secret_recipe_normal.png` | 비전 레시피 (일반) | 기획 제작 — Gemini 이미지 생성 (2026-12, 기획 담당이 만들어 전달) | HfirstT (기획) | 직접 제작 | 초록 배경·워터마크 제거, 블록 단위 중앙값으로 줄여 64×64 투명 PNG로 맞춤 (예전 16×16 글자 격자 그림을 바꿈) |
+| `assets/hanolter/textures/item/secret_recipe_rare.png` | 비전 레시피 (희귀) | 기획 제작 — Gemini 이미지 생성 (2026-12, 기획 담당이 만들어 전달) | HfirstT (기획) | 직접 제작 | 초록 배경·워터마크 제거, 블록 단위 중앙값으로 줄여 64×64 투명 PNG로 맞춤 (예전 16×16 글자 격자 그림을 바꿈) |
+| `assets/hanolter/textures/item/secret_recipe_legend.png` | 비전 레시피 (전설) | 기획 제작 — Gemini 이미지 생성 (2026-12, 기획 담당이 만들어 전달) | HfirstT (기획) | 직접 제작 | 초록 배경·워터마크 제거, 블록 단위 중앙값으로 줄여 64×64 투명 PNG로 맞춤 (예전 16×16 글자 격자 그림을 바꿈) |
+| `assets/hanolter/textures/item/blueprint_piece.png` | 고대 도면 조각 | 기획 제작 — Gemini 이미지 생성 (2026-12, 기획 담당이 만들어 전달) | HfirstT (기획) | 직접 제작 | 초록 배경·워터마크 제거, 블록 단위 중앙값으로 줄여 64×64 투명 PNG로 맞춤 (예전 16×16 글자 격자 그림을 바꿈) |
+| `assets/hanolter/textures/item/blueprint_normal.png` | 고대 도면 (일반) | 기획 제작 — Gemini 이미지 생성 (2026-12, 기획 담당이 만들어 전달) | HfirstT (기획) | 직접 제작 | 초록 배경·워터마크 제거, 블록 단위 중앙값으로 줄여 64×64 투명 PNG로 맞춤 (예전 16×16 글자 격자 그림을 바꿈) |
+| `assets/hanolter/textures/item/blueprint_rare.png` | 고대 도면 (희귀) | 기획 제작 — Gemini 이미지 생성 (2026-12, 기획 담당이 만들어 전달) | HfirstT (기획) | 직접 제작 | 초록 배경·워터마크 제거, 블록 단위 중앙값으로 줄여 64×64 투명 PNG로 맞춤 (예전 16×16 글자 격자 그림을 바꿈) |
+| `assets/hanolter/textures/item/blueprint_legend.png` | 고대 도면 (전설) | 기획 제작 — Gemini 이미지 생성 (2026-12, 기획 담당이 만들어 전달) | HfirstT (기획) | 직접 제작 | 초록 배경·워터마크 제거, 블록 단위 중앙값으로 줄여 64×64 투명 PNG로 맞춤 (예전 16×16 글자 격자 그림을 바꿈) |
+| `assets/hanolter/textures/item/treasure_map_piece.png` | 보물 지도 조각 | 기획 제작 — Gemini 이미지 생성 (2026-12, 기획 담당이 만들어 전달) | HfirstT (기획) | 직접 제작 | 초록 배경·워터마크 제거, 블록 단위 중앙값으로 줄여 64×64 투명 PNG로 맞춤 (예전 16×16 글자 격자 그림을 바꿈) |
+| `assets/hanolter/textures/item/treasure_map.png` | 보물 지도 | 기획 제작 — Gemini 이미지 생성 (2026-12, 기획 담당이 만들어 전달) | HfirstT (기획) | 직접 제작 | 초록 배경·워터마크 제거, 블록 단위 중앙값으로 줄여 64×64 투명 PNG로 맞춤 (예전 16×16 글자 격자 그림을 바꿈) |
+| `assets/hanolter/textures/item/money_coin_small.png` | 지폐 1~9탁 (작은 동전) | 기획 제작 — Gemini 이미지 생성 (2026-12, 기획 담당이 만들어 전달) | HfirstT (기획) | 직접 제작 | 초록 배경·워터마크 제거, 블록 단위 중앙값으로 줄여 64×64 투명 PNG로 맞춤 (예전 16×16 글자 격자 그림을 바꿈) |
+| `assets/hanolter/textures/item/money_coin_large.png` | 지폐 10~99탁 (큰 동전) | 기획 제작 — Gemini 이미지 생성 (2026-12, 기획 담당이 만들어 전달) | HfirstT (기획) | 직접 제작 | 초록 배경·워터마크 제거, 블록 단위 중앙값으로 줄여 64×64 투명 PNG로 맞춤 (예전 16×16 글자 격자 그림을 바꿈) |
+| `assets/hanolter/textures/item/money_coin_fine.png` | 지폐 100~999탁 (깔끔한 동전) | 기획 제작 — Gemini 이미지 생성 (2026-12, 기획 담당이 만들어 전달) | HfirstT (기획) | 직접 제작 | 초록 배경·워터마크 제거, 블록 단위 중앙값으로 줄여 64×64 투명 PNG로 맞춤 (예전 16×16 글자 격자 그림을 바꿈) |
+| `assets/hanolter/textures/item/money_check.png` | 지폐 10,000~99,999탁 (수표) | 기획 제작 — Gemini 이미지 생성 (2026-12, 기획 담당이 만들어 전달) | HfirstT (기획) | 직접 제작 | 초록 배경·워터마크 제거, 블록 단위 중앙값으로 줄여 64×64 투명 PNG로 맞춤 (예전 16×16 글자 격자 그림을 바꿈) |
+| `assets/hanolter/textures/item/money_bag.png` | 지폐 100,000탁 이상 (돈 보따리) | 기획 제작 — Gemini 이미지 생성 (2026-12, 기획 담당이 만들어 전달) | HfirstT (기획) | 직접 제작 | 초록 배경·워터마크 제거, 블록 단위 중앙값으로 줄여 64×64 투명 PNG로 맞춤 (예전 16×16 글자 격자 그림을 바꿈) |
 | `assets/hanolter/textures/item/explorer_compass_00.png` | 탐사 나침반 (바늘 방향 00) | 직접 그림 — `tools/make_textures.py`의 글자 격자 + 바늘 그리기(`compass_frames`) | HfirstT/mc-server-pack 기여자 | 직접 제작 | 없음 (원본) |
 | `assets/hanolter/textures/item/explorer_compass_01.png` | 탐사 나침반 (바늘 방향 01) | 직접 그림 — `tools/make_textures.py`의 글자 격자 + 바늘 그리기(`compass_frames`) | HfirstT/mc-server-pack 기여자 | 직접 제작 | 없음 (원본) |
 | `assets/hanolter/textures/item/explorer_compass_02.png` | 탐사 나침반 (바늘 방향 02) | 직접 그림 — `tools/make_textures.py`의 글자 격자 + 바늘 그리기(`compass_frames`) | HfirstT/mc-server-pack 기여자 | 직접 제작 | 없음 (원본) |
@@ -83,14 +83,14 @@
 | `assets/hanolter/textures/item/explorer_compass_29.png` | 탐사 나침반 (바늘 방향 29) | 직접 그림 — `tools/make_textures.py`의 글자 격자 + 바늘 그리기(`compass_frames`) | HfirstT/mc-server-pack 기여자 | 직접 제작 | 없음 (원본) |
 | `assets/hanolter/textures/item/explorer_compass_30.png` | 탐사 나침반 (바늘 방향 30) | 직접 그림 — `tools/make_textures.py`의 글자 격자 + 바늘 그리기(`compass_frames`) | HfirstT/mc-server-pack 기여자 | 직접 제작 | 없음 (원본) |
 | `assets/hanolter/textures/item/explorer_compass_31.png` | 탐사 나침반 (바늘 방향 31) | 직접 그림 — `tools/make_textures.py`의 글자 격자 + 바늘 그리기(`compass_frames`) | HfirstT/mc-server-pack 기여자 | 직접 제작 | 없음 (원본) |
-| `assets/hanolter/textures/item/meal_harvest_box.png` | 농사 도시락 | 직접 그림 — `tools/make_textures.py`의 글자 격자 | HfirstT/mc-server-pack 기여자 | 직접 제작 | 없음 (원본) |
-| `assets/hanolter/textures/item/meal_fish_soup.png` | 어부의 국밥 | 직접 그림 — `tools/make_textures.py`의 글자 격자 | HfirstT/mc-server-pack 기여자 | 직접 제작 | 없음 (원본) |
-| `assets/hanolter/textures/item/meal_miner_rice.png` | 광부의 주먹밥 | 직접 그림 — `tools/make_textures.py`의 글자 격자 | HfirstT/mc-server-pack 기여자 | 직접 제작 | 없음 (원본) |
-| `assets/hanolter/textures/item/meal_pumpkin_stew.png` | 호박 스튜 | 직접 그림 — `tools/make_textures.py`의 글자 격자 | HfirstT/mc-server-pack 기여자 | 직접 제작 | 없음 (원본) |
-| `assets/hanolter/textures/item/meal_sea_bream_feast.png` | 참돔구이 정식 | 직접 그림 — `tools/make_textures.py`의 글자 격자 | HfirstT/mc-server-pack 기여자 | 직접 제작 | 없음 (원본) |
-| `assets/hanolter/textures/item/meal_explorer_lunchbox.png` | 탐험 도시락 | 직접 그림 — `tools/make_textures.py`의 글자 격자 | HfirstT/mc-server-pack 기여자 | 직접 제작 | 없음 (원본) |
-| `assets/hanolter/textures/item/meal_honey_pork_stew.png` | 꿀 고기찜 | 직접 그림 — `tools/make_textures.py`의 글자 격자 | HfirstT/mc-server-pack 기여자 | 직접 제작 | 없음 (원본) |
-| `assets/hanolter/textures/item/meal_spice_grilled_fish.png` | 향신료 생선구이 | 직접 그림 — `tools/make_textures.py`의 글자 격자 | HfirstT/mc-server-pack 기여자 | 직접 제작 | 없음 (원본) |
+| `assets/hanolter/textures/item/meal_harvest_box.png` | 농사 도시락 | 기획 제작 — Gemini 이미지 생성 (2026-12, 기획 담당이 만들어 전달) | HfirstT (기획) | 직접 제작 | 초록 배경·워터마크 제거, 블록 단위 중앙값으로 줄여 64×64 투명 PNG로 맞춤 (예전 16×16 글자 격자 그림을 바꿈) |
+| `assets/hanolter/textures/item/meal_fish_soup.png` | 어부의 국밥 | 기획 제작 — Gemini 이미지 생성 (2026-12, 기획 담당이 만들어 전달) | HfirstT (기획) | 직접 제작 | 초록 배경·워터마크 제거, 블록 단위 중앙값으로 줄여 64×64 투명 PNG로 맞춤 (예전 16×16 글자 격자 그림을 바꿈) |
+| `assets/hanolter/textures/item/meal_miner_rice.png` | 광부의 주먹밥 | 기획 제작 — Gemini 이미지 생성 (2026-12, 기획 담당이 만들어 전달) | HfirstT (기획) | 직접 제작 | 초록 배경·워터마크 제거, 블록 단위 중앙값으로 줄여 64×64 투명 PNG로 맞춤 (예전 16×16 글자 격자 그림을 바꿈) |
+| `assets/hanolter/textures/item/meal_pumpkin_stew.png` | 호박 스튜 | 기획 제작 — Gemini 이미지 생성 (2026-12, 기획 담당이 만들어 전달) | HfirstT (기획) | 직접 제작 | 초록 배경·워터마크 제거, 블록 단위 중앙값으로 줄여 64×64 투명 PNG로 맞춤 (예전 16×16 글자 격자 그림을 바꿈) |
+| `assets/hanolter/textures/item/meal_sea_bream_feast.png` | 참돔구이 정식 | 기획 제작 — Gemini 이미지 생성 (2026-12, 기획 담당이 만들어 전달) | HfirstT (기획) | 직접 제작 | 초록 배경·워터마크 제거, 블록 단위 중앙값으로 줄여 64×64 투명 PNG로 맞춤 (예전 16×16 글자 격자 그림을 바꿈) |
+| `assets/hanolter/textures/item/meal_explorer_lunchbox.png` | 탐험 도시락 | 기획 제작 — Gemini 이미지 생성 (2026-12, 기획 담당이 만들어 전달) | HfirstT (기획) | 직접 제작 | 초록 배경·워터마크 제거, 블록 단위 중앙값으로 줄여 64×64 투명 PNG로 맞춤 (예전 16×16 글자 격자 그림을 바꿈) |
+| `assets/hanolter/textures/item/meal_honey_pork_stew.png` | 꿀 고기찜 | 기획 제작 — Gemini 이미지 생성 (2026-12, 기획 담당이 만들어 전달) | HfirstT (기획) | 직접 제작 | 초록 배경·워터마크 제거, 블록 단위 중앙값으로 줄여 64×64 투명 PNG로 맞춤 (예전 16×16 글자 격자 그림을 바꿈) |
+| `assets/hanolter/textures/item/meal_spice_grilled_fish.png` | 향신료 생선구이 | 기획 제작 — Gemini 이미지 생성 (2026-12, 기획 담당이 만들어 전달) | HfirstT (기획) | 직접 제작 | 초록 배경·워터마크 제거, 블록 단위 중앙값으로 줄여 64×64 투명 PNG로 맞춤 (예전 16×16 글자 격자 그림을 바꿈) |
 | `assets/hanolter/textures/item/meal_special_farmer.png` | 특별 음식 — 농부 (등급 3개 공통) | 직접 그림 — `tools/make_textures.py`의 글자 격자 | HfirstT/mc-server-pack 기여자 | 직접 제작 | 없음 (원본) |
 | `assets/hanolter/textures/item/meal_special_fisher.png` | 특별 음식 — 어부 (등급 3개 공통) | 직접 그림 — `tools/make_textures.py`의 글자 격자 | HfirstT/mc-server-pack 기여자 | 직접 제작 | 없음 (원본) |
 | `assets/hanolter/textures/item/meal_special_miner.png` | 특별 음식 — 광부 (등급 3개 공통) | 직접 그림 — `tools/make_textures.py`의 글자 격자 | HfirstT/mc-server-pack 기여자 | 직접 제작 | 없음 (원본) |
@@ -98,16 +98,16 @@
 | `assets/hanolter/textures/item/meal_emergency_harvest_box.png` | 비상 음식 — 농사 도시락 | 직접 그림 — `tools/make_textures.py`의 글자 격자 (같은 요리 격자를 `faded`로 흐리게) | HfirstT/mc-server-pack 기여자 | 직접 제작 | 없음 (원본) |
 | `assets/hanolter/textures/item/meal_emergency_fish_soup.png` | 비상 음식 — 어부의 국밥 | 직접 그림 — `tools/make_textures.py`의 글자 격자 (같은 요리 격자를 `faded`로 흐리게) | HfirstT/mc-server-pack 기여자 | 직접 제작 | 없음 (원본) |
 | `assets/hanolter/textures/item/meal_emergency_miner_rice.png` | 비상 음식 — 광부의 주먹밥 | 직접 그림 — `tools/make_textures.py`의 글자 격자 (같은 요리 격자를 `faded`로 흐리게) | HfirstT/mc-server-pack 기여자 | 직접 제작 | 없음 (원본) |
-| `assets/hanolter/textures/item/mystery_porridge.png` | 정체불명의 죽 | 직접 그림 — `tools/make_textures.py`의 글자 격자 | HfirstT/mc-server-pack 기여자 | 직접 제작 | 없음 (원본) |
-| `assets/hanolter/textures/item/emergency_bandage.png` | 응급 붕대 | 직접 그림 — `tools/make_textures.py`의 글자 격자 | HfirstT/mc-server-pack 기여자 | 직접 제작 | 없음 (원본) |
-| `assets/hanolter/textures/item/aging_jar.png` | 숙성 항아리 (아이템만) | 직접 그림 — `tools/make_textures.py`의 글자 격자 | HfirstT/mc-server-pack 기여자 | 직접 제작 | 없음 (원본) |
-| `assets/hanolter/textures/item/worn_enchant_book_tool.png` | 낡은 인챈트 북 (도구용) | 직접 그림 — `tools/make_textures.py`의 글자 격자 | HfirstT/mc-server-pack 기여자 | 직접 제작 | 없음 (원본) |
-| `assets/hanolter/textures/item/worn_enchant_book_rod.png` | 낡은 인챈트 북 (낚싯대용) | 직접 그림 — `tools/make_textures.py`의 글자 격자 | HfirstT/mc-server-pack 기여자 | 직접 제작 | 없음 (원본) |
-| `assets/hanolter/textures/item/smith_enchant_book_tool.png` | 대장장이 인챈트 북 (도구용) | 직접 그림 — `tools/make_textures.py`의 글자 격자 | HfirstT/mc-server-pack 기여자 | 직접 제작 | 없음 (원본) |
-| `assets/hanolter/textures/item/smith_enchant_book_rod.png` | 대장장이 인챈트 북 (낚싯대용) | 직접 그림 — `tools/make_textures.py`의 글자 격자 | HfirstT/mc-server-pack 기여자 | 직접 제작 | 없음 (원본) |
-| `assets/hanolter/textures/item/mending_book.png` | 수선 북 | 직접 그림 — `tools/make_textures.py`의 글자 격자 | HfirstT/mc-server-pack 기여자 | 직접 제작 | 없음 (원본) |
-| `assets/hanolter/textures/item/chest_lock.png` | 자물쇠 | 직접 그림 — `tools/make_textures.py`의 글자 격자 | HfirstT/mc-server-pack 기여자 | 직접 제작 | 없음 (원본) |
-| `assets/hanolter/textures/item/title_book.png` | 칭호북 | 직접 그림 — `tools/make_textures.py`의 글자 격자 | HfirstT/mc-server-pack 기여자 | 직접 제작 | 없음 (원본) |
+| `assets/hanolter/textures/item/mystery_porridge.png` | 정체불명의 죽 | 기획 제작 — Gemini 이미지 생성 (2026-12, 기획 담당이 만들어 전달) | HfirstT (기획) | 직접 제작 | 초록 배경·워터마크 제거, 블록 단위 중앙값으로 줄여 64×64 투명 PNG로 맞춤 (예전 16×16 글자 격자 그림을 바꿈) |
+| `assets/hanolter/textures/item/emergency_bandage.png` | 응급 붕대 | 기획 제작 — Gemini 이미지 생성 (2026-12, 기획 담당이 만들어 전달) | HfirstT (기획) | 직접 제작 | 초록 배경·워터마크 제거, 블록 단위 중앙값으로 줄여 64×64 투명 PNG로 맞춤 (예전 16×16 글자 격자 그림을 바꿈) |
+| `assets/hanolter/textures/item/aging_jar.png` | 숙성 항아리 (아이템만) | 기획 제작 — Gemini 이미지 생성 (2026-12, 기획 담당이 만들어 전달) | HfirstT (기획) | 직접 제작 | 초록 배경·워터마크 제거, 블록 단위 중앙값으로 줄여 64×64 투명 PNG로 맞춤 (예전 16×16 글자 격자 그림을 바꿈) |
+| `assets/hanolter/textures/item/worn_enchant_book_tool.png` | 낡은 인챈트 북 (도구용) | 기획 제작 — Gemini 이미지 생성 (2026-12, 기획 담당이 만들어 전달) | HfirstT (기획) | 직접 제작 | 초록 배경·워터마크 제거, 블록 단위 중앙값으로 줄여 64×64 투명 PNG로 맞춤 (예전 16×16 글자 격자 그림을 바꿈) |
+| `assets/hanolter/textures/item/worn_enchant_book_rod.png` | 낡은 인챈트 북 (낚싯대용) | 기획 제작 — Gemini 이미지 생성 (2026-12, 기획 담당이 만들어 전달) | HfirstT (기획) | 직접 제작 | 초록 배경·워터마크 제거, 블록 단위 중앙값으로 줄여 64×64 투명 PNG로 맞춤 (예전 16×16 글자 격자 그림을 바꿈) |
+| `assets/hanolter/textures/item/smith_enchant_book_tool.png` | 대장장이 인챈트 북 (도구용) | 기획 제작 — Gemini 이미지 생성 (2026-12, 기획 담당이 만들어 전달) | HfirstT (기획) | 직접 제작 | 초록 배경·워터마크 제거, 블록 단위 중앙값으로 줄여 64×64 투명 PNG로 맞춤 (예전 16×16 글자 격자 그림을 바꿈) |
+| `assets/hanolter/textures/item/smith_enchant_book_rod.png` | 대장장이 인챈트 북 (낚싯대용) | 기획 제작 — Gemini 이미지 생성 (2026-12, 기획 담당이 만들어 전달) | HfirstT (기획) | 직접 제작 | 초록 배경·워터마크 제거, 블록 단위 중앙값으로 줄여 64×64 투명 PNG로 맞춤 (예전 16×16 글자 격자 그림을 바꿈) |
+| `assets/hanolter/textures/item/mending_book.png` | 수선 북 | 기획 제작 — Gemini 이미지 생성 (2026-12, 기획 담당이 만들어 전달) | HfirstT (기획) | 직접 제작 | 초록 배경·워터마크 제거, 블록 단위 중앙값으로 줄여 64×64 투명 PNG로 맞춤 (예전 16×16 글자 격자 그림을 바꿈) |
+| `assets/hanolter/textures/item/chest_lock.png` | 자물쇠 | 기획 제작 — Gemini 이미지 생성 (2026-12, 기획 담당이 만들어 전달) | HfirstT (기획) | 직접 제작 | 초록 배경·워터마크 제거, 블록 단위 중앙값으로 줄여 64×64 투명 PNG로 맞춤 (예전 16×16 글자 격자 그림을 바꿈) |
+| `assets/hanolter/textures/item/title_book.png` | 칭호북 | 기획 제작 — Gemini 이미지 생성 (2026-12, 기획 담당이 만들어 전달) | HfirstT (기획) | 직접 제작 | 초록 배경·워터마크 제거, 블록 단위 중앙값으로 줄여 64×64 투명 PNG로 맞춤 (예전 16×16 글자 격자 그림을 바꿈) |
 | `assets/hanolter/textures/item/fish/golden_carp.png` | 물고기 `golden_carp` | 기획 제작 — Gemini 이미지 생성 (2026-12, 기획 담당이 만들어 전달) | HfirstT (기획) | 직접 제작 | 가짜 체크무늬 배경·워터마크 제거, 원본 도트 칸 단위로 다시 뽑아 64×64 투명 PNG로 맞춤 |
 | `assets/hanolter/textures/item/fish/bluefin_tuna.png` | 물고기 `bluefin_tuna` | 기획 제작 — Gemini 이미지 생성 (2026-12, 기획 담당이 만들어 전달) | HfirstT (기획) | 직접 제작 | 가짜 체크무늬 배경·워터마크 제거, 원본 도트 칸 단위로 다시 뽑아 64×64 투명 PNG로 맞춤 |
 | `assets/hanolter/textures/item/fish/mandarin_fish.png` | 물고기 `mandarin_fish` | 기획 제작 — Gemini 이미지 생성 (2026-12, 기획 담당이 만들어 전달) | HfirstT (기획) | 직접 제작 | 가짜 체크무늬 배경·워터마크 제거, 원본 도트 칸 단위로 다시 뽑아 64×64 투명 PNG로 맞춤 |
@@ -204,3 +204,31 @@
 | `assets/hanolter/textures/item/strawberry_stage1.png` | 작물 `strawberry` 성장 단계 1 표시 | 기획 제작 — Gemini 이미지 생성 (2026-12, 기획 담당이 만들어 전달) | HfirstT (기획) | 직접 제작 | 가짜 체크무늬 배경·워터마크 제거, 원본 도트 칸 단위로 다시 뽑아 64×64 투명 PNG로 맞춤 |
 | `assets/hanolter/textures/item/strawberry_stage2.png` | 작물 `strawberry` 성장 단계 2 표시 | 기획 제작 — Gemini 이미지 생성 (2026-12, 기획 담당이 만들어 전달) | HfirstT (기획) | 직접 제작 | 가짜 체크무늬 배경·워터마크 제거, 원본 도트 칸 단위로 다시 뽑아 64×64 투명 PNG로 맞춤 |
 | `assets/hanolter/textures/item/strawberry_stage3.png` | 작물 `strawberry` 성장 단계 3 표시 | 기획 제작 — Gemini 이미지 생성 (2026-12, 기획 담당이 만들어 전달) | HfirstT (기획) | 직접 제작 | 가짜 체크무늬 배경·워터마크 제거, 원본 도트 칸 단위로 다시 뽑아 64×64 투명 PNG로 맞춤 |
+| `assets/hanolter/textures/item/barley.png` | 보리 (수확물) | 기획 제작 — Gemini 이미지 생성 (2026-12, 기획 담당이 만들어 전달) | HfirstT (기획) | 직접 제작 | 초록 배경·워터마크 제거, 블록 단위 중앙값으로 줄여 64×64 투명 PNG로 맞춤 |
+| `assets/hanolter/textures/item/barley_seed.png` | 보리 씨앗 | 기획 제작 — Gemini 이미지 생성 (2026-12, 기획 담당이 만들어 전달) | HfirstT (기획) | 직접 제작 | 초록 배경·워터마크 제거, 블록 단위 중앙값으로 줄여 64×64 투명 PNG로 맞춤 |
+| `assets/hanolter/textures/item/barley_stage0.png` | 보리 성장 단계 0 표시 | 기획 제작 — Gemini 이미지 생성 (2026-12, 기획 담당이 만들어 전달) | HfirstT (기획) | 직접 제작 | 초록 배경·워터마크 제거, 블록 단위 중앙값으로 줄여 64×64 투명 PNG로 맞춤 |
+| `assets/hanolter/textures/item/barley_stage1.png` | 보리 성장 단계 1 표시 | 기획 제작 — Gemini 이미지 생성 (2026-12, 기획 담당이 만들어 전달) | HfirstT (기획) | 직접 제작 | 초록 배경·워터마크 제거, 블록 단위 중앙값으로 줄여 64×64 투명 PNG로 맞춤 |
+| `assets/hanolter/textures/item/barley_stage2.png` | 보리 성장 단계 2 표시 | 기획 제작 — Gemini 이미지 생성 (2026-12, 기획 담당이 만들어 전달) | HfirstT (기획) | 직접 제작 | 초록 배경·워터마크 제거, 블록 단위 중앙값으로 줄여 64×64 투명 PNG로 맞춤 |
+| `assets/hanolter/textures/item/barley_stage3.png` | 보리 성장 단계 3 표시 | 기획 제작 — Gemini 이미지 생성 (2026-12, 기획 담당이 만들어 전달) | HfirstT (기획) | 직접 제작 | 초록 배경·워터마크 제거, 블록 단위 중앙값으로 줄여 64×64 투명 PNG로 맞춤 |
+| `assets/hanolter/textures/item/job_book_blacksmith.png` | 직업북 — 대장 | 기획 제작 — Gemini 이미지 생성 (2026-12, 기획 담당이 만들어 전달) | HfirstT (기획) | 직접 제작 | 초록 배경·워터마크 제거, 블록 단위 중앙값으로 줄여 64×64 투명 PNG로 맞춤 |
+| `assets/hanolter/textures/item/job_book_cook.png` | 직업북 — 요리 | 기획 제작 — Gemini 이미지 생성 (2026-12, 기획 담당이 만들어 전달) | HfirstT (기획) | 직접 제작 | 초록 배경·워터마크 제거, 블록 단위 중앙값으로 줄여 64×64 투명 PNG로 맞춤 |
+| `assets/hanolter/textures/item/job_book_explorer.png` | 직업북 — 탐험 | 기획 제작 — Gemini 이미지 생성 (2026-12, 기획 담당이 만들어 전달) | HfirstT (기획) | 직접 제작 | 초록 배경·워터마크 제거, 블록 단위 중앙값으로 줄여 64×64 투명 PNG로 맞춤 |
+| `assets/hanolter/textures/item/job_book_farmer.png` | 직업북 — 농사 | 기획 제작 — Gemini 이미지 생성 (2026-12, 기획 담당이 만들어 전달) | HfirstT (기획) | 직접 제작 | 초록 배경·워터마크 제거, 블록 단위 중앙값으로 줄여 64×64 투명 PNG로 맞춤 |
+| `assets/hanolter/textures/item/job_book_fisher.png` | 직업북 — 낚시 | 기획 제작 — Gemini 이미지 생성 (2026-12, 기획 담당이 만들어 전달) | HfirstT (기획) | 직접 제작 | 초록 배경·워터마크 제거, 블록 단위 중앙값으로 줄여 64×64 투명 PNG로 맞춤 |
+| `assets/hanolter/textures/item/job_book_miner.png` | 직업북 — 채광 | 기획 제작 — Gemini 이미지 생성 (2026-12, 기획 담당이 만들어 전달) | HfirstT (기획) | 직접 제작 | 초록 배경·워터마크 제거, 블록 단위 중앙값으로 줄여 64×64 투명 PNG로 맞춤 |
+| `assets/hanolter/textures/item/jumpmap_hint.png` | 점프맵 힌트 쪽지 | 기획 제작 — Gemini 이미지 생성 (2026-12, 기획 담당이 만들어 전달) | HfirstT (기획) | 직접 제작 | 초록 배경·워터마크 제거, 블록 단위 중앙값으로 줄여 64×64 투명 PNG로 맞춤 |
+| `assets/hanolter/textures/item/meal_beef_stew.png` | 소고기 스튜 | 기획 제작 — Gemini 이미지 생성 (2026-12, 기획 담당이 만들어 전달) | HfirstT (기획) | 직접 제작 | 초록 배경·워터마크 제거, 블록 단위 중앙값으로 줄여 64×64 투명 PNG로 맞춤 |
+| `assets/hanolter/textures/item/meal_bibimbap.png` | 비빔밥 | 기획 제작 — Gemini 이미지 생성 (2026-12, 기획 담당이 만들어 전달) | HfirstT (기획) | 직접 제작 | 초록 배경·워터마크 제거, 블록 단위 중앙값으로 줄여 64×64 투명 PNG로 맞춤 |
+| `assets/hanolter/textures/item/meal_kimchi_stew.png` | 김치찌개 | 기획 제작 — Gemini 이미지 생성 (2026-12, 기획 담당이 만들어 전달) | HfirstT (기획) | 직접 제작 | 초록 배경·워터마크 제거, 블록 단위 중앙값으로 줄여 64×64 투명 PNG로 맞춤 |
+| `assets/hanolter/textures/item/rice.png` | 벼 (수확물) | 기획 제작 — Gemini 이미지 생성 (2026-12, 기획 담당이 만들어 전달) | HfirstT (기획) | 직접 제작 | 초록 배경·워터마크 제거, 블록 단위 중앙값으로 줄여 64×64 투명 PNG로 맞춤 |
+| `assets/hanolter/textures/item/rice_seed.png` | 벼 씨앗 | 기획 제작 — Gemini 이미지 생성 (2026-12, 기획 담당이 만들어 전달) | HfirstT (기획) | 직접 제작 | 초록 배경·워터마크 제거, 블록 단위 중앙값으로 줄여 64×64 투명 PNG로 맞춤 |
+| `assets/hanolter/textures/item/rice_stage0.png` | 벼 성장 단계 0 표시 | 기획 제작 — Gemini 이미지 생성 (2026-12, 기획 담당이 만들어 전달) | HfirstT (기획) | 직접 제작 | 초록 배경·워터마크 제거, 블록 단위 중앙값으로 줄여 64×64 투명 PNG로 맞춤 |
+| `assets/hanolter/textures/item/rice_stage1.png` | 벼 성장 단계 1 표시 | 기획 제작 — Gemini 이미지 생성 (2026-12, 기획 담당이 만들어 전달) | HfirstT (기획) | 직접 제작 | 초록 배경·워터마크 제거, 블록 단위 중앙값으로 줄여 64×64 투명 PNG로 맞춤 |
+| `assets/hanolter/textures/item/rice_stage2.png` | 벼 성장 단계 2 표시 | 기획 제작 — Gemini 이미지 생성 (2026-12, 기획 담당이 만들어 전달) | HfirstT (기획) | 직접 제작 | 초록 배경·워터마크 제거, 블록 단위 중앙값으로 줄여 64×64 투명 PNG로 맞춤 |
+| `assets/hanolter/textures/item/rice_stage3.png` | 벼 성장 단계 3 표시 | 기획 제작 — Gemini 이미지 생성 (2026-12, 기획 담당이 만들어 전달) | HfirstT (기획) | 직접 제작 | 초록 배경·워터마크 제거, 블록 단위 중앙값으로 줄여 64×64 투명 PNG로 맞춤 |
+| `assets/hanolter/textures/item/sesame.png` | 참깨 (수확물) | 기획 제작 — Gemini 이미지 생성 (2026-12, 기획 담당이 만들어 전달) | HfirstT (기획) | 직접 제작 | 초록 배경·워터마크 제거, 블록 단위 중앙값으로 줄여 64×64 투명 PNG로 맞춤 |
+| `assets/hanolter/textures/item/sesame_seed.png` | 참깨 씨앗 | 기획 제작 — Gemini 이미지 생성 (2026-12, 기획 담당이 만들어 전달) | HfirstT (기획) | 직접 제작 | 초록 배경·워터마크 제거, 블록 단위 중앙값으로 줄여 64×64 투명 PNG로 맞춤 |
+| `assets/hanolter/textures/item/sesame_stage0.png` | 참깨 성장 단계 0 표시 | 기획 제작 — Gemini 이미지 생성 (2026-12, 기획 담당이 만들어 전달) | HfirstT (기획) | 직접 제작 | 초록 배경·워터마크 제거, 블록 단위 중앙값으로 줄여 64×64 투명 PNG로 맞춤 |
+| `assets/hanolter/textures/item/sesame_stage1.png` | 참깨 성장 단계 1 표시 | 기획 제작 — Gemini 이미지 생성 (2026-12, 기획 담당이 만들어 전달) | HfirstT (기획) | 직접 제작 | 초록 배경·워터마크 제거, 블록 단위 중앙값으로 줄여 64×64 투명 PNG로 맞춤 |
+| `assets/hanolter/textures/item/sesame_stage2.png` | 참깨 성장 단계 2 표시 | 기획 제작 — Gemini 이미지 생성 (2026-12, 기획 담당이 만들어 전달) | HfirstT (기획) | 직접 제작 | 초록 배경·워터마크 제거, 블록 단위 중앙값으로 줄여 64×64 투명 PNG로 맞춤 |
+| `assets/hanolter/textures/item/sesame_stage3.png` | 참깨 성장 단계 3 표시 | 기획 제작 — Gemini 이미지 생성 (2026-12, 기획 담당이 만들어 전달) | HfirstT (기획) | 직접 제작 | 초록 배경·워터마크 제거, 블록 단위 중앙값으로 줄여 64×64 투명 PNG로 맞춤 |

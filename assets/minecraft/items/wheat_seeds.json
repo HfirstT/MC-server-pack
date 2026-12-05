@@ -23,6 +23,27 @@
           "type": "minecraft:model",
           "model": "hanolter:item/tomato_seed"
         }
+      },
+      {
+        "when": "hanolter:barley_seed",
+        "model": {
+          "type": "minecraft:model",
+          "model": "hanolter:item/barley_seed"
+        }
+      },
+      {
+        "when": "hanolter:rice_seed",
+        "model": {
+          "type": "minecraft:model",
+          "model": "hanolter:item/rice_seed"
+        }
+      },
+      {
+        "when": "hanolter:sesame_seed",
+        "model": {
+          "type": "minecraft:model",
+          "model": "hanolter:item/sesame_seed"
+        }
       }
     ],
     "fallback": {
