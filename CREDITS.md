@@ -91,10 +91,10 @@
 | `assets/hanolter/textures/item/meal_explorer_lunchbox.png` | 탐험 도시락 | 기획 제작 — Gemini 이미지 생성 (2026-12, 기획 담당이 만들어 전달) | HfirstT (기획) | 직접 제작 | 초록 배경·워터마크 제거, 블록 단위 중앙값으로 줄여 64×64 투명 PNG로 맞춤 (예전 16×16 글자 격자 그림을 바꿈) |
 | `assets/hanolter/textures/item/meal_honey_pork_stew.png` | 꿀 고기찜 | 기획 제작 — Gemini 이미지 생성 (2026-12, 기획 담당이 만들어 전달) | HfirstT (기획) | 직접 제작 | 초록 배경·워터마크 제거, 블록 단위 중앙값으로 줄여 64×64 투명 PNG로 맞춤 (예전 16×16 글자 격자 그림을 바꿈) |
 | `assets/hanolter/textures/item/meal_spice_grilled_fish.png` | 향신료 생선구이 | 기획 제작 — Gemini 이미지 생성 (2026-12, 기획 담당이 만들어 전달) | HfirstT (기획) | 직접 제작 | 초록 배경·워터마크 제거, 블록 단위 중앙값으로 줄여 64×64 투명 PNG로 맞춤 (예전 16×16 글자 격자 그림을 바꿈) |
-| `assets/hanolter/textures/item/meal_special_farmer.png` | 특별 음식 — 농부 (등급 3개 공통) | 직접 그림 — `tools/make_textures.py`의 글자 격자 | HfirstT/mc-server-pack 기여자 | 직접 제작 | 없음 (원본) |
-| `assets/hanolter/textures/item/meal_special_fisher.png` | 특별 음식 — 어부 (등급 3개 공통) | 직접 그림 — `tools/make_textures.py`의 글자 격자 | HfirstT/mc-server-pack 기여자 | 직접 제작 | 없음 (원본) |
-| `assets/hanolter/textures/item/meal_special_miner.png` | 특별 음식 — 광부 (등급 3개 공통) | 직접 그림 — `tools/make_textures.py`의 글자 격자 | HfirstT/mc-server-pack 기여자 | 직접 제작 | 없음 (원본) |
-| `assets/hanolter/textures/item/meal_special_explorer.png` | 특별 음식 — 탐험가 (등급 3개 공통) | 직접 그림 — `tools/make_textures.py`의 글자 격자 | HfirstT/mc-server-pack 기여자 | 직접 제작 | 없음 (원본) |
+| `assets/hanolter/textures/item/meal_special_farmer.png` | 특별 음식 — 농부 (등급 3개 공통) | 기획 제작 — Gemini 이미지 생성 (2026-12, 기획 담당이 만들어 전달) | HfirstT (기획) | 직접 제작 | 초록 배경·워터마크 제거, 블록 단위 중앙값으로 줄여 64×64 투명 PNG로 맞춤 (예전 16×16 글자 격자 그림을 바꿈) |
+| `assets/hanolter/textures/item/meal_special_fisher.png` | 특별 음식 — 어부 (등급 3개 공통) | 기획 제작 — Gemini 이미지 생성 (2026-12, 기획 담당이 만들어 전달) | HfirstT (기획) | 직접 제작 | 초록 배경·워터마크 제거, 블록 단위 중앙값으로 줄여 64×64 투명 PNG로 맞춤 (예전 16×16 글자 격자 그림을 바꿈) |
+| `assets/hanolter/textures/item/meal_special_miner.png` | 특별 음식 — 광부 (등급 3개 공통) | 기획 제작 — Gemini 이미지 생성 (2026-12, 기획 담당이 만들어 전달) | HfirstT (기획) | 직접 제작 | 초록 배경·워터마크 제거, 블록 단위 중앙값으로 줄여 64×64 투명 PNG로 맞춤 (예전 16×16 글자 격자 그림을 바꿈) |
+| `assets/hanolter/textures/item/meal_special_explorer.png` | 특별 음식 — 탐험가 (등급 3개 공통) | 기획 제작 — Gemini 이미지 생성 (2026-12, 기획 담당이 만들어 전달) | HfirstT (기획) | 직접 제작 | 초록 배경·워터마크 제거, 블록 단위 중앙값으로 줄여 64×64 투명 PNG로 맞춤 (예전 16×16 글자 격자 그림을 바꿈) |
 | `assets/hanolter/textures/item/meal_emergency_harvest_box.png` | 비상 음식 — 농사 도시락 | 직접 그림 — `tools/make_textures.py`의 글자 격자 (같은 요리 격자를 `faded`로 흐리게) | HfirstT/mc-server-pack 기여자 | 직접 제작 | 없음 (원본) |
 | `assets/hanolter/textures/item/meal_emergency_fish_soup.png` | 비상 음식 — 어부의 국밥 | 직접 그림 — `tools/make_textures.py`의 글자 격자 (같은 요리 격자를 `faded`로 흐리게) | HfirstT/mc-server-pack 기여자 | 직접 제작 | 없음 (원본) |
 | `assets/hanolter/textures/item/meal_emergency_miner_rice.png` | 비상 음식 — 광부의 주먹밥 | 직접 그림 — `tools/make_textures.py`의 글자 격자 (같은 요리 격자를 `faded`로 흐리게) | HfirstT/mc-server-pack 기여자 | 직접 제작 | 없음 (원본) |
@@ -232,3 +232,21 @@
 | `assets/hanolter/textures/item/sesame_stage1.png` | 참깨 성장 단계 1 표시 | 기획 제작 — Gemini 이미지 생성 (2026-12, 기획 담당이 만들어 전달) | HfirstT (기획) | 직접 제작 | 초록 배경·워터마크 제거, 블록 단위 중앙값으로 줄여 64×64 투명 PNG로 맞춤 |
 | `assets/hanolter/textures/item/sesame_stage2.png` | 참깨 성장 단계 2 표시 | 기획 제작 — Gemini 이미지 생성 (2026-12, 기획 담당이 만들어 전달) | HfirstT (기획) | 직접 제작 | 초록 배경·워터마크 제거, 블록 단위 중앙값으로 줄여 64×64 투명 PNG로 맞춤 |
 | `assets/hanolter/textures/item/sesame_stage3.png` | 참깨 성장 단계 3 표시 | 기획 제작 — Gemini 이미지 생성 (2026-12, 기획 담당이 만들어 전달) | HfirstT (기획) | 직접 제작 | 초록 배경·워터마크 제거, 블록 단위 중앙값으로 줄여 64×64 투명 PNG로 맞춤 |
+| `assets/hanolter/textures/item/corn.png` | 옥수수 (수확물) | 기획 제작 — Gemini 이미지 생성 (2026-12, 기획 담당이 만들어 전달) | HfirstT (기획) | 직접 제작 | 초록 배경·워터마크 제거, 블록 단위 중앙값으로 줄여 64×64 투명 PNG로 맞춤 |
+| `assets/hanolter/textures/item/corn_seed.png` | 옥수수 씨앗 | 기획 제작 — Gemini 이미지 생성 (2026-12, 기획 담당이 만들어 전달) | HfirstT (기획) | 직접 제작 | 초록 배경·워터마크 제거, 블록 단위 중앙값으로 줄여 64×64 투명 PNG로 맞춤 |
+| `assets/hanolter/textures/item/corn_stage0.png` | 옥수수 성장 단계 0 표시 | 기획 제작 — Gemini 이미지 생성 (2026-12, 기획 담당이 만들어 전달) | HfirstT (기획) | 직접 제작 | 초록 배경·워터마크 제거, 블록 단위 중앙값으로 줄여 64×64 투명 PNG로 맞춤 |
+| `assets/hanolter/textures/item/corn_stage1.png` | 옥수수 성장 단계 1 표시 | 기획 제작 — Gemini 이미지 생성 (2026-12, 기획 담당이 만들어 전달) | HfirstT (기획) | 직접 제작 | 초록 배경·워터마크 제거, 블록 단위 중앙값으로 줄여 64×64 투명 PNG로 맞춤 |
+| `assets/hanolter/textures/item/corn_stage2.png` | 옥수수 성장 단계 2 표시 | 기획 제작 — Gemini 이미지 생성 (2026-12, 기획 담당이 만들어 전달) | HfirstT (기획) | 직접 제작 | 초록 배경·워터마크 제거, 블록 단위 중앙값으로 줄여 64×64 투명 PNG로 맞춤 |
+| `assets/hanolter/textures/item/corn_stage3.png` | 옥수수 성장 단계 3 표시 | 기획 제작 — Gemini 이미지 생성 (2026-12, 기획 담당이 만들어 전달) | HfirstT (기획) | 직접 제작 | 초록 배경·워터마크 제거, 블록 단위 중앙값으로 줄여 64×64 투명 PNG로 맞춤 |
+| `assets/hanolter/textures/item/lettuce.png` | 상추 (수확물) | 기획 제작 — Gemini 이미지 생성 (2026-12, 기획 담당이 만들어 전달) | HfirstT (기획) | 직접 제작 | 초록 배경·워터마크 제거, 블록 단위 중앙값으로 줄여 64×64 투명 PNG로 맞춤 |
+| `assets/hanolter/textures/item/lettuce_seed.png` | 상추 씨앗 | 기획 제작 — Gemini 이미지 생성 (2026-12, 기획 담당이 만들어 전달) | HfirstT (기획) | 직접 제작 | 초록 배경·워터마크 제거, 블록 단위 중앙값으로 줄여 64×64 투명 PNG로 맞춤 |
+| `assets/hanolter/textures/item/lettuce_stage0.png` | 상추 성장 단계 0 표시 | 기획 제작 — Gemini 이미지 생성 (2026-12, 기획 담당이 만들어 전달) | HfirstT (기획) | 직접 제작 | 초록 배경·워터마크 제거, 블록 단위 중앙값으로 줄여 64×64 투명 PNG로 맞춤 |
+| `assets/hanolter/textures/item/lettuce_stage1.png` | 상추 성장 단계 1 표시 | 기획 제작 — Gemini 이미지 생성 (2026-12, 기획 담당이 만들어 전달) | HfirstT (기획) | 직접 제작 | 초록 배경·워터마크 제거, 블록 단위 중앙값으로 줄여 64×64 투명 PNG로 맞춤 |
+| `assets/hanolter/textures/item/lettuce_stage2.png` | 상추 성장 단계 2 표시 | 기획 제작 — Gemini 이미지 생성 (2026-12, 기획 담당이 만들어 전달) | HfirstT (기획) | 직접 제작 | 초록 배경·워터마크 제거, 블록 단위 중앙값으로 줄여 64×64 투명 PNG로 맞춤 |
+| `assets/hanolter/textures/item/lettuce_stage3.png` | 상추 성장 단계 3 표시 | 기획 제작 — Gemini 이미지 생성 (2026-12, 기획 담당이 만들어 전달) | HfirstT (기획) | 직접 제작 | 초록 배경·워터마크 제거, 블록 단위 중앙값으로 줄여 64×64 투명 PNG로 맞춤 |
+| `assets/hanolter/textures/item/spinach.png` | 시금치 (수확물) | 기획 제작 — Gemini 이미지 생성 (2026-12, 기획 담당이 만들어 전달) | HfirstT (기획) | 직접 제작 | 초록 배경·워터마크 제거, 블록 단위 중앙값으로 줄여 64×64 투명 PNG로 맞춤 |
+| `assets/hanolter/textures/item/spinach_seed.png` | 시금치 씨앗 | 기획 제작 — Gemini 이미지 생성 (2026-12, 기획 담당이 만들어 전달) | HfirstT (기획) | 직접 제작 | 초록 배경·워터마크 제거, 블록 단위 중앙값으로 줄여 64×64 투명 PNG로 맞춤 |
+| `assets/hanolter/textures/item/spinach_stage0.png` | 시금치 성장 단계 0 표시 | 기획 제작 — Gemini 이미지 생성 (2026-12, 기획 담당이 만들어 전달) | HfirstT (기획) | 직접 제작 | 초록 배경·워터마크 제거, 블록 단위 중앙값으로 줄여 64×64 투명 PNG로 맞춤 |
+| `assets/hanolter/textures/item/spinach_stage1.png` | 시금치 성장 단계 1 표시 | 기획 제작 — Gemini 이미지 생성 (2026-12, 기획 담당이 만들어 전달) | HfirstT (기획) | 직접 제작 | 초록 배경·워터마크 제거, 블록 단위 중앙값으로 줄여 64×64 투명 PNG로 맞춤 |
+| `assets/hanolter/textures/item/spinach_stage2.png` | 시금치 성장 단계 2 표시 | 기획 제작 — Gemini 이미지 생성 (2026-12, 기획 담당이 만들어 전달) | HfirstT (기획) | 직접 제작 | 초록 배경·워터마크 제거, 블록 단위 중앙값으로 줄여 64×64 투명 PNG로 맞춤 |
+| `assets/hanolter/textures/item/spinach_stage3.png` | 시금치 성장 단계 3 표시 | 기획 제작 — Gemini 이미지 생성 (2026-12, 기획 담당이 만들어 전달) | HfirstT (기획) | 직접 제작 | 초록 배경·워터마크 제거, 블록 단위 중앙값으로 줄여 64×64 투명 PNG로 맞춤 |

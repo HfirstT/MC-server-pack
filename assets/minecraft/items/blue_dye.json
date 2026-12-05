@@ -1,0 +1,47 @@
+{
+  "model": {
+    "type": "minecraft:select",
+    "property": "minecraft:custom_model_data",
+    "cases": [
+      {
+        "when": "hanolter:spinach",
+        "model": {
+          "type": "minecraft:model",
+          "model": "hanolter:item/spinach"
+        }
+      },
+      {
+        "when": "hanolter:spinach_stage0",
+        "model": {
+          "type": "minecraft:model",
+          "model": "hanolter:item/spinach_stage0"
+        }
+      },
+      {
+        "when": "hanolter:spinach_stage1",
+        "model": {
+          "type": "minecraft:model",
+          "model": "hanolter:item/spinach_stage1"
+        }
+      },
+      {
+        "when": "hanolter:spinach_stage2",
+        "model": {
+          "type": "minecraft:model",
+          "model": "hanolter:item/spinach_stage2"
+        }
+      },
+      {
+        "when": "hanolter:spinach_stage3",
+        "model": {
+          "type": "minecraft:model",
+          "model": "hanolter:item/spinach_stage3"
+        }
+      }
+    ],
+    "fallback": {
+      "type": "minecraft:model",
+      "model": "minecraft:item/blue_dye"
+    }
+  }
+}

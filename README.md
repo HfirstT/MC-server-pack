@@ -105,10 +105,11 @@ tools/vanilla_items/<바탕 아이템>.json   ← 단순 모델이 아닌 바탕
 | 직업북 6색 (64×64) | `hanolter:job_book_<farmer·fisher·miner·cook·blacksmith·explorer>` | `book` |
 | 새 요리 3종 (64×64) | `hanolter:meal_beef_stew`·`meal_kimchi_stew`·`meal_bibimbap` | `cooked_mutton`·`rabbit_stew`·`beetroot_soup` |
 | 점프맵 힌트 쪽지 (64×64) | `hanolter:jumpmap_hint` | `paper` |
+| 새 작물 3종 상추·시금치·옥수수 (64×64) | `hanolter:<lettuce·spinach·corn>`, `_seed`, `_stage0`~`3` | 수확물·단계 `light_blue_dye`·`blue_dye`·`purple_dye`, 씨앗 `beetroot_seeds`·`beetroot_seeds`·`wheat_seeds` (플러그인 작물 추가 후 보임) |
 
 작물 12종: 쪽파 `green_onion`, 고추 `chili_pepper`, 배추 `napa_cabbage`, 무 `radish`, 양파 `onion`, 마늘 `garlic`, 콩 `soybean`, 토마토 `tomato`, 딸기 `strawberry`, 보리 `barley`, 참깨 `sesame`, 벼 `rice`.
 
-v0.4.0부터 나머지 그림(특수 광물·유물·탐험 재료·지도·요리·책·도구·돈)도 64×64로 바뀌었다. 탐사 나침반·특별 음식·비상 음식은 예전 16×16 그대로다.
+v0.4.0부터 나머지 그림(특수 광물·유물·탐험 재료·지도·요리·책·도구·돈)도 64×64로 바뀌었다. v0.5.0에서 특별 음식 4종도 64×64로 바뀌었다. 탐사 나침반·비상 음식은 예전 16×16 그대로다.
 
 ## 그림 추가 방법
 
