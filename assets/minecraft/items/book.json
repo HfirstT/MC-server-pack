@@ -37,6 +37,48 @@
           "type": "minecraft:model",
           "model": "hanolter:item/mending_book"
         }
+      },
+      {
+        "when": "hanolter:job_book_blacksmith",
+        "model": {
+          "type": "minecraft:model",
+          "model": "hanolter:item/job_book_blacksmith"
+        }
+      },
+      {
+        "when": "hanolter:job_book_cook",
+        "model": {
+          "type": "minecraft:model",
+          "model": "hanolter:item/job_book_cook"
+        }
+      },
+      {
+        "when": "hanolter:job_book_explorer",
+        "model": {
+          "type": "minecraft:model",
+          "model": "hanolter:item/job_book_explorer"
+        }
+      },
+      {
+        "when": "hanolter:job_book_farmer",
+        "model": {
+          "type": "minecraft:model",
+          "model": "hanolter:item/job_book_farmer"
+        }
+      },
+      {
+        "when": "hanolter:job_book_fisher",
+        "model": {
+          "type": "minecraft:model",
+          "model": "hanolter:item/job_book_fisher"
+        }
+      },
+      {
+        "when": "hanolter:job_book_miner",
+        "model": {
+          "type": "minecraft:model",
+          "model": "hanolter:item/job_book_miner"
+        }
       }
     ],
     "fallback": {

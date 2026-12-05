@@ -79,6 +79,13 @@
           "type": "minecraft:model",
           "model": "hanolter:item/emergency_bandage"
         }
+      },
+      {
+        "when": "hanolter:jumpmap_hint",
+        "model": {
+          "type": "minecraft:model",
+          "model": "hanolter:item/jumpmap_hint"
+        }
       }
     ],
     "fallback": {

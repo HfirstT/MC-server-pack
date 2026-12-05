@@ -99,11 +99,16 @@ tools/vanilla_items/<바탕 아이템>.json   ← 단순 모델이 아닌 바탕
 | 자물쇠 | `hanolter:chest_lock` | `tripwire_hook` |
 | 칭호북 | `hanolter:title_book` | `written_book` |
 | 물고기 42종 (64×64) | `hanolter:fish/<물고기 id>` — 그림 `textures/item/fish/<id>.png` | 플러그인 `fish.yml`의 `material` (`cod`·`salmon`·`tropical_fish`·`pufferfish`) |
-| 커스텀 작물 9종 수확물 (64×64) | `hanolter:<작물 id>` | `crops.yml`의 `produce` 염료 |
-| 커스텀 작물 9종 씨앗 (64×64) | `hanolter:<작물 id>_seed` | `beetroot_seeds` / `wheat_seeds` |
-| 커스텀 작물 9종 성장 단계 표시 (64×64, 아래쪽 정렬) | `hanolter:<작물 id>_stage0`~`3` | `crops.yml`의 `produce` 염료 (표시 엔티티) |
+| 커스텀 작물 12종 수확물 (64×64) | `hanolter:<작물 id>` | `crops.yml`의 `produce` 염료 |
+| 커스텀 작물 12종 씨앗 (64×64) | `hanolter:<작물 id>_seed` | `beetroot_seeds` / `wheat_seeds` |
+| 커스텀 작물 12종 성장 단계 표시 (64×64, 아래쪽 정렬) | `hanolter:<작물 id>_stage0`~`3` | `crops.yml`의 `produce` 염료 (표시 엔티티) |
+| 직업북 6색 (64×64) | `hanolter:job_book_<farmer·fisher·miner·cook·blacksmith·explorer>` | `book` |
+| 새 요리 3종 (64×64) | `hanolter:meal_beef_stew`·`meal_kimchi_stew`·`meal_bibimbap` | `cooked_mutton`·`rabbit_stew`·`beetroot_soup` |
+| 점프맵 힌트 쪽지 (64×64) | `hanolter:jumpmap_hint` | `paper` |
 
-작물 9종: 쪽파 `green_onion`, 고추 `chili_pepper`, 배추 `napa_cabbage`, 무 `radish`, 양파 `onion`, 마늘 `garlic`, 콩 `soybean`, 토마토 `tomato`, 딸기 `strawberry`. (보리·참깨·쌀은 그림이 아직 없다)
+작물 12종: 쪽파 `green_onion`, 고추 `chili_pepper`, 배추 `napa_cabbage`, 무 `radish`, 양파 `onion`, 마늘 `garlic`, 콩 `soybean`, 토마토 `tomato`, 딸기 `strawberry`, 보리 `barley`, 참깨 `sesame`, 벼 `rice`.
+
+v0.4.0부터 나머지 그림(특수 광물·유물·탐험 재료·지도·요리·책·도구·돈)도 64×64로 바뀌었다. 탐사 나침반·특별 음식·비상 음식은 예전 16×16 그대로다.
 
 ## 그림 추가 방법
 

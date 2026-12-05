@@ -9,6 +9,13 @@
           "type": "minecraft:model",
           "model": "hanolter:item/meal_special_miner"
         }
+      },
+      {
+        "when": "hanolter:meal_beef_stew",
+        "model": {
+          "type": "minecraft:model",
+          "model": "hanolter:item/meal_beef_stew"
+        }
       }
     ],
     "fallback": {

@@ -1,0 +1,47 @@
+{
+  "model": {
+    "type": "minecraft:select",
+    "property": "minecraft:custom_model_data",
+    "cases": [
+      {
+        "when": "hanolter:sesame",
+        "model": {
+          "type": "minecraft:model",
+          "model": "hanolter:item/sesame"
+        }
+      },
+      {
+        "when": "hanolter:sesame_stage0",
+        "model": {
+          "type": "minecraft:model",
+          "model": "hanolter:item/sesame_stage0"
+        }
+      },
+      {
+        "when": "hanolter:sesame_stage1",
+        "model": {
+          "type": "minecraft:model",
+          "model": "hanolter:item/sesame_stage1"
+        }
+      },
+      {
+        "when": "hanolter:sesame_stage2",
+        "model": {
+          "type": "minecraft:model",
+          "model": "hanolter:item/sesame_stage2"
+        }
+      },
+      {
+        "when": "hanolter:sesame_stage3",
+        "model": {
+          "type": "minecraft:model",
+          "model": "hanolter:item/sesame_stage3"
+        }
+      }
+    ],
+    "fallback": {
+      "type": "minecraft:model",
+      "model": "minecraft:item/light_gray_dye"
+    }
+  }
+}
