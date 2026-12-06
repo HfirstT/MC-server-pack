@@ -86,6 +86,13 @@
           "type": "minecraft:model",
           "model": "hanolter:item/jumpmap_hint"
         }
+      },
+      {
+        "when": "hanolter:gui/blank",
+        "model": {
+          "type": "minecraft:model",
+          "model": "hanolter:item/gui/blank"
+        }
       }
     ],
     "fallback": {

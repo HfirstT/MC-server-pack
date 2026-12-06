@@ -161,3 +161,30 @@ git push origin v0.1.0
 
 릴리스 설명에 **zip 직접 다운로드 주소와 SHA-1**이 적힌다. 운영자는 그 두 값을 `server.properties`의 `resource-pack`·`resource-pack-sha1`에 그대로 복사한다.
 리소스팩을 고칠 때마다 새 태그(`v0.1.1` …)를 올리고 두 값을 바꾼다. 이미 올린 태그는 다시 쓰지 않는다 (주소가 같으면 클라이언트가 옛 파일을 계속 쓴다).
+
+## GUI 그림 배경 (v0.6.0부터)
+
+플러그인 GUI 제목에 리소스팩 폰트 글자를 넣어 상자 화면 위에 배경 그림을 덮는다(MC-server #330).
+
+- 배경 그림: `assets/hanolter/textures/gui/<화면>.png` — 가로 196(상자 화면 176 + 좌우 여백 10), 세로 114 + 18×줄 수. 칸 자리는 바닐라 칸 위치 그대로.
+- 배경 글자 폰트 `hanolter:gui`: `assets/hanolter/font/gui.json` (`ascent` 13 → 그림 위 끝 = 화면 위 끝)
+- 간격 글자 폰트 `hanolter:space`: 음수 `U+F800+n` = -n, 양수 `U+F900+n` = +n (n = 1·2·4·8·16·32·64·128)
+- 플러그인 쪽 이동: 배경 앞 -18(제목 시작 8 + 여백 10), 배경 뒤 -(196+1)+18 = -179 → 제목 글자가 원래 자리(x=8)로 돌아온다. 배경 글자는 흰색(#FFFFFF)으로 써야 그림 색이 어두워지지 않는다.
+- 투명 칸 아이템: `hanolter:gui/blank` (바탕 `paper`)
+
+| 글자 | 화면 | 줄 | 글자 | 화면 | 줄 |
+| --- | --- | --- | --- | --- | --- |
+| U+E100 | main-menu | 6 | U+E10E | mailbox | 6 |
+| U+E101 | job-menu | 6 | U+E10F | title-menu | 6 |
+| U+E102 | codex-main | 6 | U+E110 | cook-recipe-book | 6 |
+| U+E103 | codex-crop | 6 | U+E111 | smith-enhance | 3 |
+| U+E104 | codex-fish | 6 | U+E112 | smith-special | 3 |
+| U+E105 | codex-mineral | 6 | U+E113 | smith-enchant-craft | 3 |
+| U+E106 | codex-cook | 6 | U+E114 | vein-map | 3 |
+| U+E107 | codex-relic | 6 | U+E115 | blueprint-combine | 3 |
+| U+E108 | shop-main | 3 | U+E116 | explore-record | 6 |
+| U+E109 | shop-sell | 6 | U+E117 | compass | 3 |
+| U+E10A | shop-buy | 6 | U+E118 | lock-keypad | 6 |
+| U+E10B | shop-confirm | 1 | U+E11A | gacha (뽑기 연출) | 3 |
+| U+E10C | job-book-shop | 3 | U+E121~E126 | 숙성 항아리 1~6줄 | 1~6 |
+| U+E10D | tax-office | 4 | | | |
