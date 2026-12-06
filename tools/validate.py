@@ -20,7 +20,7 @@ NAMESPACE = "hanolter"
 # 바닐라 정의가 단순 모델이 아닌 바탕 아이템의 바닐라 아이템 정의(마인크래프트 26.3 그대로). fallback 비교용.
 VANILLA_ITEMS = ROOT / "tools" / "vanilla_items"
 # 예전 그림은 16x16, 새 그림은 64x64 (MC-server docs/phase2-spec.md 그림 크기 기준)
-ALLOWED_SIZES = {(16, 16), (64, 64)}
+ALLOWED_SIZES = {(16, 16), (64, 64)}  # 아이템 그림. textures/gui/ 의 화면 배경은 256x256 이하 아무 크기
 errors = []
 
 
@@ -150,6 +150,10 @@ def check_textures():
         head = path.read_bytes()[:24]
         if head[:8] != b"\x89PNG\r\n\x1a\n":
             err(path, "PNG 파일이 아니다")
+        elif "textures/gui/" in path.as_posix():
+            w, h = struct.unpack(">II", head[16:24])
+            if w > 256 or h > 256:
+                err(path, "GUI 배경 그림은 256x256 이하여야 한다")
         elif struct.unpack(">II", head[16:24]) not in ALLOWED_SIZES:
             err(path, "그림 크기가 16x16 또는 64x64 가 아니다")
         rel = path.relative_to(ROOT).as_posix()
