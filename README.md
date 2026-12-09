@@ -202,3 +202,9 @@ git push origin v0.1.0
 | `hanolter:fx/burst_<common·uncommon·rare·legendary>` (바탕 `paper`) | 뽑기 결과 빛 터짐 | 8 × 1 |
 
 메인 메뉴 배경의 등불은 지우고, 플러그인이 칸 13·31에 등불 아이템을 둔다(MC-server #339).
+
+## GUI 버튼 아이콘 · 요리사 솥 · 대장장이 모루 (v0.8.0부터)
+
+- 버튼 아이콘 19종 `hanolter:gui/<prev·next·back·close·page·confirm·cancel·claim_all·mail_money·mail_notice·pay_tax·unequip·sell_all·info·reward·fee·chance·rules·support>` (바탕 `paper`) — MC-server #347
+- 외형 모델 `hanolter:station/cook_pot`·`hanolter:station/smith_anvil` (바탕 `paper`, 입체 JSON 모델, 재질 `textures/block/station/`) — MC-server #350. 바닐라 가마솥·모루를 살짝 크게 감싼다(-0.2~16.2).
+- 커스텀 작물 성장 단계 모델은 `minecraft:block/crop`(# 4장) — MC-server #346
