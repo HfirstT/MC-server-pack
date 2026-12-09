@@ -11,15 +11,15 @@
 | --- | --- | --- | --- | --- | --- |
 | `assets/hanolter/textures/item/golden_watering_can.png` | 황금 물뿌리개 | 기획 제작 — Gemini 이미지 생성 (2026-12, 기획 담당이 만들어 전달) | HfirstT (기획) | 직접 제작 | 초록 배경·워터마크 제거, 블록 단위 중앙값으로 줄여 64×64 투명 PNG로 맞춤 (예전 16×16 글자 격자 그림을 바꿈) |
 | `assets/hanolter/textures/item/banknote.png` | 지폐 | 기획 제작 — Gemini 이미지 생성 (2026-12, 기획 담당이 만들어 전달) | HfirstT (기획) | 직접 제작 | 초록 배경·워터마크 제거, 블록 단위 중앙값으로 줄여 64×64 투명 PNG로 맞춤 (예전 16×16 글자 격자 그림을 바꿈) |
-| `assets/hanolter/textures/item/reinforce_stone.png` | 강화석 | 기획 제작 — Gemini 이미지 생성 (2026-12, 기획 담당이 만들어 전달) | HfirstT (기획) | 직접 제작 | 초록 배경·워터마크 제거, 블록 단위 중앙값으로 줄여 64×64 투명 PNG로 맞춤 (예전 16×16 글자 격자 그림을 바꿈) |
-| `assets/hanolter/textures/item/ember_stone.png` | 불씨석 | 기획 제작 — Gemini 이미지 생성 (2026-12, 기획 담당이 만들어 전달) | HfirstT (기획) | 직접 제작 | 초록 배경·워터마크 제거, 블록 단위 중앙값으로 줄여 64×64 투명 PNG로 맞춤 (예전 16×16 글자 격자 그림을 바꿈) |
-| `assets/hanolter/textures/item/verdigris_bloom.png` | 녹청 꽃돌 | 기획 제작 — Gemini 이미지 생성 (2026-12, 기획 담당이 만들어 전달) | HfirstT (기획) | 직접 제작 | 초록 배경·워터마크 제거, 블록 단위 중앙값으로 줄여 64×64 투명 PNG로 맞춤 (예전 16×16 글자 격자 그림을 바꿈) |
-| `assets/hanolter/textures/item/steel_core.png` | 강철 심 | 기획 제작 — Gemini 이미지 생성 (2026-12, 기획 담당이 만들어 전달) | HfirstT (기획) | 직접 제작 | 초록 배경·워터마크 제거, 블록 단위 중앙값으로 줄여 64×64 투명 PNG로 맞춤 (예전 16×16 글자 격자 그림을 바꿈) |
-| `assets/hanolter/textures/item/red_vein.png` | 붉은 맥석 | 기획 제작 — Gemini 이미지 생성 (2026-12, 기획 담당이 만들어 전달) | HfirstT (기획) | 직접 제작 | 초록 배경·워터마크 제거, 블록 단위 중앙값으로 줄여 64×64 투명 PNG로 맞춤 (예전 16×16 글자 격자 그림을 바꿈) |
-| `assets/hanolter/textures/item/azure_crystal.png` | 쪽빛 결정 | 기획 제작 — Gemini 이미지 생성 (2026-12, 기획 담당이 만들어 전달) | HfirstT (기획) | 직접 제작 | 초록 배경·워터마크 제거, 블록 단위 중앙값으로 줄여 64×64 투명 PNG로 맞춤 (예전 16×16 글자 격자 그림을 바꿈) |
-| `assets/hanolter/textures/item/gold_grain.png` | 사금 덩이 | 기획 제작 — Gemini 이미지 생성 (2026-12, 기획 담당이 만들어 전달) | HfirstT (기획) | 직접 제작 | 초록 배경·워터마크 제거, 블록 단위 중앙값으로 줄여 64×64 투명 PNG로 맞춤 (예전 16×16 글자 격자 그림을 바꿈) |
-| `assets/hanolter/textures/item/clear_core.png` | 맑은 핵 | 기획 제작 — Gemini 이미지 생성 (2026-12, 기획 담당이 만들어 전달) | HfirstT (기획) | 직접 제작 | 초록 배경·워터마크 제거, 블록 단위 중앙값으로 줄여 64×64 투명 PNG로 맞춤 (예전 16×16 글자 격자 그림을 바꿈) |
-| `assets/hanolter/textures/item/green_shard.png` | 초록 별조각 | 기획 제작 — Gemini 이미지 생성 (2026-12, 기획 담당이 만들어 전달) | HfirstT (기획) | 직접 제작 | 초록 배경·워터마크 제거, 블록 단위 중앙값으로 줄여 64×64 투명 PNG로 맞춤 (예전 16×16 글자 격자 그림을 바꿈) |
+| `assets/hanolter/textures/item/reinforce_stone.png` | 강화석 | 기획 제작 — Gemini 이미지 생성 (2026-12, 기획 담당이 만들어 전달) | HfirstT (기획) | 직접 제작 | 초록 배경·워터마크 제거, 블록 단위 중앙값으로 줄여 64×64 투명 PNG로 맞춤 (예전 16×16 글자 격자 그림을 바꿈) · 반짝이 애니메이션 프레임 추가(Claude, 스크립트) |
+| `assets/hanolter/textures/item/ember_stone.png` | 불씨석 | 기획 제작 — Gemini 이미지 생성 (2026-12, 기획 담당이 만들어 전달) | HfirstT (기획) | 직접 제작 | 초록 배경·워터마크 제거, 블록 단위 중앙값으로 줄여 64×64 투명 PNG로 맞춤 (예전 16×16 글자 격자 그림을 바꿈) · 반짝이 애니메이션 프레임 추가(Claude, 스크립트) |
+| `assets/hanolter/textures/item/verdigris_bloom.png` | 녹청 꽃돌 | 기획 제작 — Gemini 이미지 생성 (2026-12, 기획 담당이 만들어 전달) | HfirstT (기획) | 직접 제작 | 초록 배경·워터마크 제거, 블록 단위 중앙값으로 줄여 64×64 투명 PNG로 맞춤 (예전 16×16 글자 격자 그림을 바꿈) · 반짝이 애니메이션 프레임 추가(Claude, 스크립트) |
+| `assets/hanolter/textures/item/steel_core.png` | 강철 심 | 기획 제작 — Gemini 이미지 생성 (2026-12, 기획 담당이 만들어 전달) | HfirstT (기획) | 직접 제작 | 초록 배경·워터마크 제거, 블록 단위 중앙값으로 줄여 64×64 투명 PNG로 맞춤 (예전 16×16 글자 격자 그림을 바꿈) · 반짝이 애니메이션 프레임 추가(Claude, 스크립트) |
+| `assets/hanolter/textures/item/red_vein.png` | 붉은 맥석 | 기획 제작 — Gemini 이미지 생성 (2026-12, 기획 담당이 만들어 전달) | HfirstT (기획) | 직접 제작 | 초록 배경·워터마크 제거, 블록 단위 중앙값으로 줄여 64×64 투명 PNG로 맞춤 (예전 16×16 글자 격자 그림을 바꿈) · 반짝이 애니메이션 프레임 추가(Claude, 스크립트) |
+| `assets/hanolter/textures/item/azure_crystal.png` | 쪽빛 결정 | 기획 제작 — Gemini 이미지 생성 (2026-12, 기획 담당이 만들어 전달) | HfirstT (기획) | 직접 제작 | 초록 배경·워터마크 제거, 블록 단위 중앙값으로 줄여 64×64 투명 PNG로 맞춤 (예전 16×16 글자 격자 그림을 바꿈) · 반짝이 애니메이션 프레임 추가(Claude, 스크립트) |
+| `assets/hanolter/textures/item/gold_grain.png` | 사금 덩이 | 기획 제작 — Gemini 이미지 생성 (2026-12, 기획 담당이 만들어 전달) | HfirstT (기획) | 직접 제작 | 초록 배경·워터마크 제거, 블록 단위 중앙값으로 줄여 64×64 투명 PNG로 맞춤 (예전 16×16 글자 격자 그림을 바꿈) · 반짝이 애니메이션 프레임 추가(Claude, 스크립트) |
+| `assets/hanolter/textures/item/clear_core.png` | 맑은 핵 | 기획 제작 — Gemini 이미지 생성 (2026-12, 기획 담당이 만들어 전달) | HfirstT (기획) | 직접 제작 | 초록 배경·워터마크 제거, 블록 단위 중앙값으로 줄여 64×64 투명 PNG로 맞춤 (예전 16×16 글자 격자 그림을 바꿈) · 반짝이 애니메이션 프레임 추가(Claude, 스크립트) |
+| `assets/hanolter/textures/item/green_shard.png` | 초록 별조각 | 기획 제작 — Gemini 이미지 생성 (2026-12, 기획 담당이 만들어 전달) | HfirstT (기획) | 직접 제작 | 초록 배경·워터마크 제거, 블록 단위 중앙값으로 줄여 64×64 투명 PNG로 맞춤 (예전 16×16 글자 격자 그림을 바꿈) · 반짝이 애니메이션 프레임 추가(Claude, 스크립트) |
 | `assets/hanolter/textures/item/relic_pottery_shard.png` | 토기 조각 | 기획 제작 — Gemini 이미지 생성 (2026-12, 기획 담당이 만들어 전달) | HfirstT (기획) | 직접 제작 | 초록 배경·워터마크 제거, 블록 단위 중앙값으로 줄여 64×64 투명 PNG로 맞춤 (예전 16×16 글자 격자 그림을 바꿈) |
 | `assets/hanolter/textures/item/relic_stone_arrowhead.png` | 돌 화살촉 | 기획 제작 — Gemini 이미지 생성 (2026-12, 기획 담당이 만들어 전달) | HfirstT (기획) | 직접 제작 | 초록 배경·워터마크 제거, 블록 단위 중앙값으로 줄여 64×64 투명 PNG로 맞춤 (예전 16×16 글자 격자 그림을 바꿈) |
 | `assets/hanolter/textures/item/relic_old_coin.png` | 옛 동전 | 기획 제작 — Gemini 이미지 생성 (2026-12, 기획 담당이 만들어 전달) | HfirstT (기획) | 직접 제작 | 초록 배경·워터마크 제거, 블록 단위 중앙값으로 줄여 64×64 투명 PNG로 맞춤 (예전 16×16 글자 격자 그림을 바꿈) |
@@ -28,9 +28,9 @@
 | `assets/hanolter/textures/item/relic_fossil_bone.png` | 화석 뼈 | 기획 제작 — Gemini 이미지 생성 (2026-12, 기획 담당이 만들어 전달) | HfirstT (기획) | 직접 제작 | 초록 배경·워터마크 제거, 블록 단위 중앙값으로 줄여 64×64 투명 PNG로 맞춤 (예전 16×16 글자 격자 그림을 바꿈) |
 | `assets/hanolter/textures/item/relic_shell_ornament.png` | 조개 장신구 | 기획 제작 — Gemini 이미지 생성 (2026-12, 기획 담당이 만들어 전달) | HfirstT (기획) | 직접 제작 | 초록 배경·워터마크 제거, 블록 단위 중앙값으로 줄여 64×64 투명 PNG로 맞춤 (예전 16×16 글자 격자 그림을 바꿈) |
 | `assets/hanolter/textures/item/relic_crystal_shard.png` | 수정 조각 | 기획 제작 — Gemini 이미지 생성 (2026-12, 기획 담당이 만들어 전달) | HfirstT (기획) | 직접 제작 | 초록 배경·워터마크 제거, 블록 단위 중앙값으로 줄여 64×64 투명 PNG로 맞춤 (예전 16×16 글자 격자 그림을 바꿈) |
-| `assets/hanolter/textures/item/legend_star_tear.png` | 전설 유물 — 별의 눈물 | 기획 제작 — Gemini 이미지 생성 (2026-12, 기획 담당이 만들어 전달) | HfirstT (기획) | 직접 제작 | 초록 배경·워터마크 제거, 블록 단위 중앙값으로 줄여 64×64 투명 PNG로 맞춤 (예전 16×16 글자 격자 그림을 바꿈) |
-| `assets/hanolter/textures/item/legend_deep_pearl.png` | 전설 유물 — 잠든 바다의 진주 | 기획 제작 — Gemini 이미지 생성 (2026-12, 기획 담당이 만들어 전달) | HfirstT (기획) | 직접 제작 | 초록 배경·워터마크 제거, 블록 단위 중앙값으로 줄여 64×64 투명 PNG로 맞춤 (예전 16×16 글자 격자 그림을 바꿈) |
-| `assets/hanolter/textures/item/legend_king_echo.png` | 전설 유물 — 잊힌 왕의 메아리 | 기획 제작 — Gemini 이미지 생성 (2026-12, 기획 담당이 만들어 전달) | HfirstT (기획) | 직접 제작 | 초록 배경·워터마크 제거, 블록 단위 중앙값으로 줄여 64×64 투명 PNG로 맞춤 (예전 16×16 글자 격자 그림을 바꿈) |
+| `assets/hanolter/textures/item/legend_star_tear.png` | 전설 유물 — 별의 눈물 | 기획 제작 — Gemini 이미지 생성 (2026-12, 기획 담당이 만들어 전달) | HfirstT (기획) | 직접 제작 | 초록 배경·워터마크 제거, 블록 단위 중앙값으로 줄여 64×64 투명 PNG로 맞춤 (예전 16×16 글자 격자 그림을 바꿈) · 반짝이 애니메이션 프레임 추가(Claude, 스크립트) |
+| `assets/hanolter/textures/item/legend_deep_pearl.png` | 전설 유물 — 잠든 바다의 진주 | 기획 제작 — Gemini 이미지 생성 (2026-12, 기획 담당이 만들어 전달) | HfirstT (기획) | 직접 제작 | 초록 배경·워터마크 제거, 블록 단위 중앙값으로 줄여 64×64 투명 PNG로 맞춤 (예전 16×16 글자 격자 그림을 바꿈) · 반짝이 애니메이션 프레임 추가(Claude, 스크립트) |
+| `assets/hanolter/textures/item/legend_king_echo.png` | 전설 유물 — 잊힌 왕의 메아리 | 기획 제작 — Gemini 이미지 생성 (2026-12, 기획 담당이 만들어 전달) | HfirstT (기획) | 직접 제작 | 초록 배경·워터마크 제거, 블록 단위 중앙값으로 줄여 64×64 투명 PNG로 맞춤 (예전 16×16 글자 격자 그림을 바꿈) · 반짝이 애니메이션 프레임 추가(Claude, 스크립트) |
 | `assets/hanolter/textures/item/spice.png` | 향신료 | 기획 제작 — Gemini 이미지 생성 (2026-12, 기획 담당이 만들어 전달) | HfirstT (기획) | 직접 제작 | 초록 배경·워터마크 제거, 블록 단위 중앙값으로 줄여 64×64 투명 PNG로 맞춤 (예전 16×16 글자 격자 그림을 바꿈) |
 | `assets/hanolter/textures/item/wild_mushroom.png` | 야생 버섯 | 기획 제작 — Gemini 이미지 생성 (2026-12, 기획 담당이 만들어 전달) | HfirstT (기획) | 직접 제작 | 초록 배경·워터마크 제거, 블록 단위 중앙값으로 줄여 64×64 투명 PNG로 맞춤 (예전 16×16 글자 격자 그림을 바꿈) |
 | `assets/hanolter/textures/item/honey.png` | 꿀 | 기획 제작 — Gemini 이미지 생성 (2026-12, 기획 담당이 만들어 전달) | HfirstT (기획) | 직접 제작 | 초록 배경·워터마크 제거, 블록 단위 중앙값으로 줄여 64×64 투명 PNG로 맞춤 (예전 16×16 글자 격자 그림을 바꿈) |
@@ -108,8 +108,8 @@
 | `assets/hanolter/textures/item/mending_book.png` | 수선 북 | 기획 제작 — Gemini 이미지 생성 (2026-12, 기획 담당이 만들어 전달) | HfirstT (기획) | 직접 제작 | 초록 배경·워터마크 제거, 블록 단위 중앙값으로 줄여 64×64 투명 PNG로 맞춤 (예전 16×16 글자 격자 그림을 바꿈) |
 | `assets/hanolter/textures/item/chest_lock.png` | 자물쇠 | 기획 제작 — Gemini 이미지 생성 (2026-12, 기획 담당이 만들어 전달) | HfirstT (기획) | 직접 제작 | 초록 배경·워터마크 제거, 블록 단위 중앙값으로 줄여 64×64 투명 PNG로 맞춤 (예전 16×16 글자 격자 그림을 바꿈) |
 | `assets/hanolter/textures/item/title_book.png` | 칭호북 | 기획 제작 — Gemini 이미지 생성 (2026-12, 기획 담당이 만들어 전달) | HfirstT (기획) | 직접 제작 | 초록 배경·워터마크 제거, 블록 단위 중앙값으로 줄여 64×64 투명 PNG로 맞춤 (예전 16×16 글자 격자 그림을 바꿈) |
-| `assets/hanolter/textures/item/fish/golden_carp.png` | 물고기 `golden_carp` | 기획 제작 — Gemini 이미지 생성 (2026-12, 기획 담당이 만들어 전달) | HfirstT (기획) | 직접 제작 | 가짜 체크무늬 배경·워터마크 제거, 원본 도트 칸 단위로 다시 뽑아 64×64 투명 PNG로 맞춤 |
-| `assets/hanolter/textures/item/fish/bluefin_tuna.png` | 물고기 `bluefin_tuna` | 기획 제작 — Gemini 이미지 생성 (2026-12, 기획 담당이 만들어 전달) | HfirstT (기획) | 직접 제작 | 가짜 체크무늬 배경·워터마크 제거, 원본 도트 칸 단위로 다시 뽑아 64×64 투명 PNG로 맞춤 |
+| `assets/hanolter/textures/item/fish/golden_carp.png` | 물고기 `golden_carp` | 기획 제작 — Gemini 이미지 생성 (2026-12, 기획 담당이 만들어 전달) | HfirstT (기획) | 직접 제작 | 가짜 체크무늬 배경·워터마크 제거, 원본 도트 칸 단위로 다시 뽑아 64×64 투명 PNG로 맞춤 · 반짝이 애니메이션 프레임 추가(Claude, 스크립트) |
+| `assets/hanolter/textures/item/fish/bluefin_tuna.png` | 물고기 `bluefin_tuna` | 기획 제작 — Gemini 이미지 생성 (2026-12, 기획 담당이 만들어 전달) | HfirstT (기획) | 직접 제작 | 가짜 체크무늬 배경·워터마크 제거, 원본 도트 칸 단위로 다시 뽑아 64×64 투명 PNG로 맞춤 · 반짝이 애니메이션 프레임 추가(Claude, 스크립트) |
 | `assets/hanolter/textures/item/fish/mandarin_fish.png` | 물고기 `mandarin_fish` | 기획 제작 — Gemini 이미지 생성 (2026-12, 기획 담당이 만들어 전달) | HfirstT (기획) | 직접 제작 | 가짜 체크무늬 배경·워터마크 제거, 원본 도트 칸 단위로 다시 뽑아 64×64 투명 PNG로 맞춤 |
 | `assets/hanolter/textures/item/fish/red_seabream.png` | 물고기 `red_seabream` | 기획 제작 — Gemini 이미지 생성 (2026-12, 기획 담당이 만들어 전달) | HfirstT (기획) | 직접 제작 | 가짜 체크무늬 배경·워터마크 제거, 원본 도트 칸 단위로 다시 뽑아 64×64 투명 PNG로 맞춤 |
 | `assets/hanolter/textures/item/fish/carp.png` | 물고기 `carp` | 기획 제작 — Gemini 이미지 생성 (2026-12, 기획 담당이 만들어 전달) | HfirstT (기획) | 직접 제작 | 가짜 체크무늬 배경·워터마크 제거, 원본 도트 칸 단위로 다시 뽑아 64×64 투명 PNG로 맞춤 |
@@ -127,7 +127,7 @@
 | `assets/hanolter/textures/item/fish/snakehead.png` | 물고기 `snakehead` | 기획 제작 — Gemini 이미지 생성 (2026-12, 기획 담당이 만들어 전달) | HfirstT (기획) | 직접 제작 | 가짜 체크무늬 배경·워터마크 제거, 원본 도트 칸 단위로 다시 뽑아 64×64 투명 PNG로 맞춤 |
 | `assets/hanolter/textures/item/fish/piranha.png` | 물고기 `piranha` | 기획 제작 — Gemini 이미지 생성 (2026-12, 기획 담당이 만들어 전달) | HfirstT (기획) | 직접 제작 | 가짜 체크무늬 배경·워터마크 제거, 원본 도트 칸 단위로 다시 뽑아 64×64 투명 PNG로 맞춤 |
 | `assets/hanolter/textures/item/fish/arowana.png` | 물고기 `arowana` | 기획 제작 — Gemini 이미지 생성 (2026-12, 기획 담당이 만들어 전달) | HfirstT (기획) | 직접 제작 | 가짜 체크무늬 배경·워터마크 제거, 원본 도트 칸 단위로 다시 뽑아 64×64 투명 PNG로 맞춤 |
-| `assets/hanolter/textures/item/fish/arapaima.png` | 물고기 `arapaima` | 기획 제작 — Gemini 이미지 생성 (2026-12, 기획 담당이 만들어 전달) | HfirstT (기획) | 직접 제작 | 가짜 체크무늬 배경·워터마크 제거, 원본 도트 칸 단위로 다시 뽑아 64×64 투명 PNG로 맞춤 |
+| `assets/hanolter/textures/item/fish/arapaima.png` | 물고기 `arapaima` | 기획 제작 — Gemini 이미지 생성 (2026-12, 기획 담당이 만들어 전달) | HfirstT (기획) | 직접 제작 | 가짜 체크무늬 배경·워터마크 제거, 원본 도트 칸 단위로 다시 뽑아 64×64 투명 PNG로 맞춤 · 반짝이 애니메이션 프레임 추가(Claude, 스크립트) |
 | `assets/hanolter/textures/item/fish/smelt.png` | 물고기 `smelt` | 기획 제작 — Gemini 이미지 생성 (2026-12, 기획 담당이 만들어 전달) | HfirstT (기획) | 직접 제작 | 가짜 체크무늬 배경·워터마크 제거, 원본 도트 칸 단위로 다시 뽑아 64×64 투명 PNG로 맞춤 |
 | `assets/hanolter/textures/item/fish/masu_salmon.png` | 물고기 `masu_salmon` | 기획 제작 — Gemini 이미지 생성 (2026-12, 기획 담당이 만들어 전달) | HfirstT (기획) | 직접 제작 | 가짜 체크무늬 배경·워터마크 제거, 원본 도트 칸 단위로 다시 뽑아 64×64 투명 PNG로 맞춤 |
 | `assets/hanolter/textures/item/fish/black_rockfish.png` | 물고기 `black_rockfish` | 기획 제작 — Gemini 이미지 생성 (2026-12, 기획 담당이 만들어 전달) | HfirstT (기획) | 직접 제작 | 가짜 체크무늬 배경·워터마크 제거, 원본 도트 칸 단위로 다시 뽑아 64×64 투명 PNG로 맞춤 |
@@ -138,16 +138,16 @@
 | `assets/hanolter/textures/item/fish/filefish.png` | 물고기 `filefish` | 기획 제작 — Gemini 이미지 생성 (2026-12, 기획 담당이 만들어 전달) | HfirstT (기획) | 직접 제작 | 가짜 체크무늬 배경·워터마크 제거, 원본 도트 칸 단위로 다시 뽑아 64×64 투명 PNG로 맞춤 |
 | `assets/hanolter/textures/item/fish/puffer.png` | 물고기 `puffer` | 기획 제작 — Gemini 이미지 생성 (2026-12, 기획 담당이 만들어 전달) | HfirstT (기획) | 직접 제작 | 가짜 체크무늬 배경·워터마크 제거, 원본 도트 칸 단위로 다시 뽑아 64×64 투명 PNG로 맞춤 |
 | `assets/hanolter/textures/item/fish/mahi_mahi.png` | 물고기 `mahi_mahi` | 기획 제작 — Gemini 이미지 생성 (2026-12, 기획 담당이 만들어 전달) | HfirstT (기획) | 직접 제작 | 가짜 체크무늬 배경·워터마크 제거, 원본 도트 칸 단위로 다시 뽑아 64×64 투명 PNG로 맞춤 |
-| `assets/hanolter/textures/item/fish/sailfish.png` | 물고기 `sailfish` | 기획 제작 — Gemini 이미지 생성 (2026-12, 기획 담당이 만들어 전달) | HfirstT (기획) | 직접 제작 | 가짜 체크무늬 배경·워터마크 제거, 원본 도트 칸 단위로 다시 뽑아 64×64 투명 PNG로 맞춤 |
+| `assets/hanolter/textures/item/fish/sailfish.png` | 물고기 `sailfish` | 기획 제작 — Gemini 이미지 생성 (2026-12, 기획 담당이 만들어 전달) | HfirstT (기획) | 직접 제작 | 가짜 체크무늬 배경·워터마크 제거, 원본 도트 칸 단위로 다시 뽑아 64×64 투명 PNG로 맞춤 · 반짝이 애니메이션 프레임 추가(Claude, 스크립트) |
 | `assets/hanolter/textures/item/fish/hairtail.png` | 물고기 `hairtail` | 기획 제작 — Gemini 이미지 생성 (2026-12, 기획 담당이 만들어 전달) | HfirstT (기획) | 직접 제작 | 가짜 체크무늬 배경·워터마크 제거, 원본 도트 칸 단위로 다시 뽑아 64×64 투명 PNG로 맞춤 |
 | `assets/hanolter/textures/item/fish/anglerfish.png` | 물고기 `anglerfish` | 기획 제작 — Gemini 이미지 생성 (2026-12, 기획 담당이 만들어 전달) | HfirstT (기획) | 직접 제작 | 가짜 체크무늬 배경·워터마크 제거, 원본 도트 칸 단위로 다시 뽑아 64×64 투명 PNG로 맞춤 |
-| `assets/hanolter/textures/item/fish/sunfish.png` | 물고기 `sunfish` | 기획 제작 — Gemini 이미지 생성 (2026-12, 기획 담당이 만들어 전달) | HfirstT (기획) | 직접 제작 | 가짜 체크무늬 배경·워터마크 제거, 원본 도트 칸 단위로 다시 뽑아 64×64 투명 PNG로 맞춤 |
+| `assets/hanolter/textures/item/fish/sunfish.png` | 물고기 `sunfish` | 기획 제작 — Gemini 이미지 생성 (2026-12, 기획 담당이 만들어 전달) | HfirstT (기획) | 직접 제작 | 가짜 체크무늬 배경·워터마크 제거, 원본 도트 칸 단위로 다시 뽑아 64×64 투명 PNG로 맞춤 · 반짝이 애니메이션 프레임 추가(Claude, 스크립트) |
 | `assets/hanolter/textures/item/fish/cave_fish.png` | 물고기 `cave_fish` | 기획 제작 — Gemini 이미지 생성 (2026-12, 기획 담당이 만들어 전달) | HfirstT (기획) | 직접 제작 | 가짜 체크무늬 배경·워터마크 제거, 원본 도트 칸 단위로 다시 뽑아 64×64 투명 PNG로 맞춤 |
 | `assets/hanolter/textures/item/fish/lava_eel.png` | 물고기 `lava_eel` | 기획 제작 — Gemini 이미지 생성 (2026-12, 기획 담당이 만들어 전달) | HfirstT (기획) | 직접 제작 | 가짜 체크무늬 배경·워터마크 제거, 원본 도트 칸 단위로 다시 뽑아 64×64 투명 PNG로 맞춤 |
 | `assets/hanolter/textures/item/fish/ember_carp.png` | 물고기 `ember_carp` | 기획 제작 — Gemini 이미지 생성 (2026-12, 기획 담당이 만들어 전달) | HfirstT (기획) | 직접 제작 | 가짜 체크무늬 배경·워터마크 제거, 원본 도트 칸 단위로 다시 뽑아 64×64 투명 PNG로 맞춤 |
-| `assets/hanolter/textures/item/fish/magma_ray.png` | 물고기 `magma_ray` | 기획 제작 — Gemini 이미지 생성 (2026-12, 기획 담당이 만들어 전달) | HfirstT (기획) | 직접 제작 | 가짜 체크무늬 배경·워터마크 제거, 원본 도트 칸 단위로 다시 뽑아 64×64 투명 PNG로 맞춤 |
+| `assets/hanolter/textures/item/fish/magma_ray.png` | 물고기 `magma_ray` | 기획 제작 — Gemini 이미지 생성 (2026-12, 기획 담당이 만들어 전달) | HfirstT (기획) | 직접 제작 | 가짜 체크무늬 배경·워터마크 제거, 원본 도트 칸 단위로 다시 뽑아 64×64 투명 PNG로 맞춤 · 반짝이 애니메이션 프레임 추가(Claude, 스크립트) |
 | `assets/hanolter/textures/item/fish/void_eel.png` | 물고기 `void_eel` | 기획 제작 — Gemini 이미지 생성 (2026-12, 기획 담당이 만들어 전달) | HfirstT (기획) | 직접 제작 | 가짜 체크무늬 배경·워터마크 제거, 원본 도트 칸 단위로 다시 뽑아 64×64 투명 PNG로 맞춤 |
-| `assets/hanolter/textures/item/fish/starlight_ray.png` | 물고기 `starlight_ray` | 기획 제작 — Gemini 이미지 생성 (2026-12, 기획 담당이 만들어 전달) | HfirstT (기획) | 직접 제작 | 가짜 체크무늬 배경·워터마크 제거, 원본 도트 칸 단위로 다시 뽑아 64×64 투명 PNG로 맞춤 |
+| `assets/hanolter/textures/item/fish/starlight_ray.png` | 물고기 `starlight_ray` | 기획 제작 — Gemini 이미지 생성 (2026-12, 기획 담당이 만들어 전달) | HfirstT (기획) | 직접 제작 | 가짜 체크무늬 배경·워터마크 제거, 원본 도트 칸 단위로 다시 뽑아 64×64 투명 PNG로 맞춤 · 반짝이 애니메이션 프레임 추가(Claude, 스크립트) |
 | `assets/hanolter/textures/item/fish/ash_minnow.png` | 물고기 `ash_minnow` | 기획 제작 — Gemini 이미지 생성 (2026-12, 기획 담당이 만들어 전달) | HfirstT (기획) | 직접 제작 | 가짜 체크무늬 배경·워터마크 제거, 원본 도트 칸 단위로 다시 뽑아 64×64 투명 PNG로 맞춤 |
 | `assets/hanolter/textures/item/fish/void_smelt.png` | 물고기 `void_smelt` | 기획 제작 — Gemini 이미지 생성 (2026-12, 기획 담당이 만들어 전달) | HfirstT (기획) | 직접 제작 | 가짜 체크무늬 배경·워터마크 제거, 원본 도트 칸 단위로 다시 뽑아 64×64 투명 PNG로 맞춤 |
 | `assets/hanolter/textures/item/green_onion.png` | 작물 `green_onion` 수확물 | 기획 제작 — Gemini 이미지 생성 (2026-12, 기획 담당이 만들어 전달) | HfirstT (기획) | 직접 제작 | 가짜 체크무늬 배경·워터마크 제거, 원본 도트 칸 단위로 다시 뽑아 64×64 투명 PNG로 맞춤 |
@@ -283,3 +283,8 @@
 | `assets/hanolter/textures/gui/title-menu.png` | GUI 배경 — `title-menu` 화면 | 기획 제작 — Gemini 이미지 생성 GUI 부품(나무·돌 무늬, 제목 판, 장식, 배지 아이콘) + 이 팩의 아이템 그림 | HfirstT (기획) | 직접 제작 | Claude가 부품을 도트 크기로 줄여 상자 화면 칸 위치에 맞춰 조립 (`tools` 밖 스크립트). 버튼 글자는 갈무리9 글꼴(Galmuri, quiple, SIL OFL 1.1)로 새김 |
 | `assets/hanolter/textures/gui/vein-map.png` | GUI 배경 — `vein-map` 화면 | 기획 제작 — Gemini 이미지 생성 GUI 부품(나무·돌 무늬, 제목 판, 장식, 배지 아이콘) + 이 팩의 아이템 그림 | HfirstT (기획) | 직접 제작 | Claude가 부품을 도트 크기로 줄여 상자 화면 칸 위치에 맞춰 조립 (`tools` 밖 스크립트). 버튼 글자는 갈무리9 글꼴(Galmuri, quiple, SIL OFL 1.1)로 새김 |
 | `assets/hanolter/textures/item/gui/blank.png` | GUI 투명 칸 아이템 | 직접 제작 (빈 투명 그림) | HfirstT | 직접 제작 | — |
+| `assets/hanolter/textures/item/gui/lantern.png` | GUI 등불 (움직이는 그림) | 기획 제작 — Gemini 이미지 생성 GUI 부품 `ornament_lantern` | HfirstT (기획) | 직접 제작 | 64×64로 줄이고 불꽃 밝기 6프레임 (Claude, 스크립트) |
+| `assets/hanolter/textures/item/fx/burst_common.png` | 뽑기 빛 터짐 — 일반 (움직이는 그림) | 직접 제작 (Claude가 스크립트로 그림) | HfirstT | 직접 제작 | 8프레임 |
+| `assets/hanolter/textures/item/fx/burst_uncommon.png` | 뽑기 빛 터짐 — 고급 (움직이는 그림) | 직접 제작 (Claude가 스크립트로 그림) | HfirstT | 직접 제작 | 8프레임 |
+| `assets/hanolter/textures/item/fx/burst_rare.png` | 뽑기 빛 터짐 — 희귀 (움직이는 그림) | 직접 제작 (Claude가 스크립트로 그림) | HfirstT | 직접 제작 | 8프레임 |
+| `assets/hanolter/textures/item/fx/burst_legendary.png` | 뽑기 빛 터짐 — 전설 (움직이는 그림) | 직접 제작 (Claude가 스크립트로 그림) | HfirstT | 직접 제작 | 8프레임 |
