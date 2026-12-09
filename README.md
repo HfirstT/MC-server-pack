@@ -101,7 +101,7 @@ tools/vanilla_items/<바탕 아이템>.json   ← 단순 모델이 아닌 바탕
 | 물고기 42종 (64×64) | `hanolter:fish/<물고기 id>` — 그림 `textures/item/fish/<id>.png` | 플러그인 `fish.yml`의 `material` (`cod`·`salmon`·`tropical_fish`·`pufferfish`) |
 | 커스텀 작물 12종 수확물 (64×64) | `hanolter:<작물 id>` | `crops.yml`의 `produce` 염료 |
 | 커스텀 작물 12종 씨앗 (64×64) | `hanolter:<작물 id>_seed` | `beetroot_seeds` / `wheat_seeds` |
-| 커스텀 작물 12종 성장 단계 표시 (64×64, 아래쪽 정렬) | `hanolter:<작물 id>_stage0`~`3` | `crops.yml`의 `produce` 염료 (표시 엔티티) |
+| 커스텀 작물 성장 단계 표시 (64×64, 아래쪽 정렬, v0.8.0부터 바닐라 작물처럼 # 모양 입체 `minecraft:block/crop`) | `hanolter:<작물 id>_stage0`~`3` | `crops.yml`의 `produce` 염료 (표시 엔티티) |
 | 직업북 6색 (64×64) | `hanolter:job_book_<farmer·fisher·miner·cook·blacksmith·explorer>` | `book` |
 | 새 요리 3종 (64×64) | `hanolter:meal_beef_stew`·`meal_kimchi_stew`·`meal_bibimbap` | `cooked_mutton`·`rabbit_stew`·`beetroot_soup` |
 | 점프맵 힌트 쪽지 (64×64) | `hanolter:jumpmap_hint` | `paper` |

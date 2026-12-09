@@ -1,6 +1,7 @@
 {
-  "parent": "minecraft:item/generated",
+  "parent": "minecraft:block/crop",
   "textures": {
-    "layer0": "hanolter:item/radish_stage1"
+    "crop": "hanolter:item/radish_stage1",
+    "particle": "hanolter:item/radish_stage1"
   }
 }
