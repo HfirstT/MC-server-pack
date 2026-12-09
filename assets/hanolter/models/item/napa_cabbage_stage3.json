@@ -1,6 +1,7 @@
 {
-  "parent": "minecraft:item/generated",
+  "parent": "minecraft:block/crop",
   "textures": {
-    "layer0": "hanolter:item/napa_cabbage_stage3"
+    "crop": "hanolter:item/napa_cabbage_stage3",
+    "particle": "hanolter:item/napa_cabbage_stage3"
   }
 }

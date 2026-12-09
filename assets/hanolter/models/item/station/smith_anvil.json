@@ -1,0 +1,174 @@
+{
+  "textures": {
+    "side": "hanolter:block/station/anvil_side",
+    "top": "hanolter:block/station/anvil_top",
+    "stump": "hanolter:block/station/stump_side",
+    "ring": "hanolter:block/station/stump_top",
+    "particle": "hanolter:block/station/anvil_side"
+  },
+  "elements": [
+    {
+      "from": [
+        1.8,
+        0,
+        1.8
+      ],
+      "to": [
+        14.2,
+        4.2,
+        14.2
+      ],
+      "faces": {
+        "north": {
+          "texture": "#stump"
+        },
+        "south": {
+          "texture": "#stump"
+        },
+        "east": {
+          "texture": "#stump"
+        },
+        "west": {
+          "texture": "#stump"
+        },
+        "up": {
+          "texture": "#ring"
+        },
+        "down": {
+          "texture": "#ring"
+        }
+      },
+      "name": "stump"
+    },
+    {
+      "from": [
+        3.8,
+        4.2,
+        2.8
+      ],
+      "to": [
+        12.2,
+        5.2,
+        13.2
+      ],
+      "faces": {
+        "north": {
+          "texture": "#side"
+        },
+        "south": {
+          "texture": "#side"
+        },
+        "east": {
+          "texture": "#side"
+        },
+        "west": {
+          "texture": "#side"
+        },
+        "up": {
+          "texture": "#top"
+        },
+        "down": {
+          "texture": "#side"
+        }
+      },
+      "name": "foot"
+    },
+    {
+      "from": [
+        5.8,
+        5.2,
+        3.8
+      ],
+      "to": [
+        10.2,
+        10,
+        12.2
+      ],
+      "faces": {
+        "north": {
+          "texture": "#side"
+        },
+        "south": {
+          "texture": "#side"
+        },
+        "east": {
+          "texture": "#side"
+        },
+        "west": {
+          "texture": "#side"
+        },
+        "up": {
+          "texture": "#side"
+        },
+        "down": {
+          "texture": "#side"
+        }
+      },
+      "name": "waist"
+    },
+    {
+      "from": [
+        2.8,
+        10,
+        -0.2
+      ],
+      "to": [
+        13.2,
+        16.2,
+        16.2
+      ],
+      "faces": {
+        "north": {
+          "texture": "#side"
+        },
+        "south": {
+          "texture": "#side"
+        },
+        "east": {
+          "texture": "#side"
+        },
+        "west": {
+          "texture": "#side"
+        },
+        "up": {
+          "texture": "#top"
+        },
+        "down": {
+          "texture": "#side"
+        }
+      },
+      "name": "top"
+    }
+  ],
+  "display": {
+    "fixed": {
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "translation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "gui": {
+      "rotation": [
+        30,
+        45,
+        0
+      ],
+      "scale": [
+        0.6,
+        0.6,
+        0.6
+      ]
+    }
+  }
+}

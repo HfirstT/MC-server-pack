@@ -288,3 +288,29 @@
 | `assets/hanolter/textures/item/fx/burst_uncommon.png` | 뽑기 빛 터짐 — 고급 (움직이는 그림) | 직접 제작 (Claude가 스크립트로 그림) | HfirstT | 직접 제작 | 8프레임 |
 | `assets/hanolter/textures/item/fx/burst_rare.png` | 뽑기 빛 터짐 — 희귀 (움직이는 그림) | 직접 제작 (Claude가 스크립트로 그림) | HfirstT | 직접 제작 | 8프레임 |
 | `assets/hanolter/textures/item/fx/burst_legendary.png` | 뽑기 빛 터짐 — 전설 (움직이는 그림) | 직접 제작 (Claude가 스크립트로 그림) | HfirstT | 직접 제작 | 8프레임 |
+| `assets/hanolter/textures/item/gui/back.png` | GUI 버튼 아이콘 `back` | 기획 제작 — Gemini 이미지 생성 (2026-12, 기획 담당이 만들어 전달) | HfirstT (기획) | 직접 제작 | 초록 배경·워터마크 제거, 64×64 투명 PNG |
+| `assets/hanolter/textures/item/gui/cancel.png` | GUI 버튼 아이콘 `cancel` | 기획 제작 — Gemini 이미지 생성 (2026-12, 기획 담당이 만들어 전달) | HfirstT (기획) | 직접 제작 | 초록 배경·워터마크 제거, 64×64 투명 PNG |
+| `assets/hanolter/textures/item/gui/chance.png` | GUI 버튼 아이콘 `chance` | 기획 제작 — Gemini 이미지 생성 (2026-12, 기획 담당이 만들어 전달) | HfirstT (기획) | 직접 제작 | 초록 배경·워터마크 제거, 64×64 투명 PNG |
+| `assets/hanolter/textures/item/gui/claim_all.png` | GUI 버튼 아이콘 `claim_all` | 기획 제작 — Gemini 이미지 생성 (2026-12, 기획 담당이 만들어 전달) | HfirstT (기획) | 직접 제작 | 초록 배경·워터마크 제거, 64×64 투명 PNG |
+| `assets/hanolter/textures/item/gui/close.png` | GUI 버튼 아이콘 `close` | 기획 제작 — Gemini 이미지 생성 (2026-12, 기획 담당이 만들어 전달) | HfirstT (기획) | 직접 제작 | 초록 배경·워터마크 제거, 64×64 투명 PNG |
+| `assets/hanolter/textures/item/gui/confirm.png` | GUI 버튼 아이콘 `confirm` | 기획 제작 — Gemini 이미지 생성 (2026-12, 기획 담당이 만들어 전달) | HfirstT (기획) | 직접 제작 | 초록 배경·워터마크 제거, 64×64 투명 PNG |
+| `assets/hanolter/textures/item/gui/fee.png` | GUI 버튼 아이콘 `fee` | 기획 제작 — Gemini 이미지 생성 (2026-12, 기획 담당이 만들어 전달) | HfirstT (기획) | 직접 제작 | 초록 배경·워터마크 제거, 64×64 투명 PNG |
+| `assets/hanolter/textures/item/gui/info.png` | GUI 버튼 아이콘 `info` | 기획 제작 — Gemini 이미지 생성 (2026-12, 기획 담당이 만들어 전달) | HfirstT (기획) | 직접 제작 | 초록 배경·워터마크 제거, 64×64 투명 PNG |
+| `assets/hanolter/textures/item/gui/mail_money.png` | GUI 버튼 아이콘 `mail_money` | 기획 제작 — Gemini 이미지 생성 (2026-12, 기획 담당이 만들어 전달) | HfirstT (기획) | 직접 제작 | 초록 배경·워터마크 제거, 64×64 투명 PNG |
+| `assets/hanolter/textures/item/gui/mail_notice.png` | GUI 버튼 아이콘 `mail_notice` | 기획 제작 — Gemini 이미지 생성 (2026-12, 기획 담당이 만들어 전달) | HfirstT (기획) | 직접 제작 | 초록 배경·워터마크 제거, 64×64 투명 PNG |
+| `assets/hanolter/textures/item/gui/next.png` | GUI 버튼 아이콘 `next` | 기획 제작 — Gemini 이미지 생성 (2026-12, 기획 담당이 만들어 전달) | HfirstT (기획) | 직접 제작 | 초록 배경·워터마크 제거, 64×64 투명 PNG |
+| `assets/hanolter/textures/item/gui/page.png` | GUI 버튼 아이콘 `page` | 기획 제작 — Gemini 이미지 생성 (2026-12, 기획 담당이 만들어 전달) | HfirstT (기획) | 직접 제작 | 초록 배경·워터마크 제거, 64×64 투명 PNG |
+| `assets/hanolter/textures/item/gui/pay_tax.png` | GUI 버튼 아이콘 `pay_tax` | 기획 제작 — Gemini 이미지 생성 (2026-12, 기획 담당이 만들어 전달) | HfirstT (기획) | 직접 제작 | 초록 배경·워터마크 제거, 64×64 투명 PNG |
+| `assets/hanolter/textures/item/gui/prev.png` | GUI 버튼 아이콘 `prev` | 기획 제작 — Gemini 이미지 생성 (2026-12, 기획 담당이 만들어 전달) | HfirstT (기획) | 직접 제작 | 초록 배경·워터마크 제거, 64×64 투명 PNG |
+| `assets/hanolter/textures/item/gui/reward.png` | GUI 버튼 아이콘 `reward` | 기획 제작 — Gemini 이미지 생성 (2026-12, 기획 담당이 만들어 전달) | HfirstT (기획) | 직접 제작 | 초록 배경·워터마크 제거, 64×64 투명 PNG |
+| `assets/hanolter/textures/item/gui/rules.png` | GUI 버튼 아이콘 `rules` | 기획 제작 — Gemini 이미지 생성 (2026-12, 기획 담당이 만들어 전달) | HfirstT (기획) | 직접 제작 | 초록 배경·워터마크 제거, 64×64 투명 PNG |
+| `assets/hanolter/textures/item/gui/sell_all.png` | GUI 버튼 아이콘 `sell_all` | 기획 제작 — Gemini 이미지 생성 (2026-12, 기획 담당이 만들어 전달) | HfirstT (기획) | 직접 제작 | 초록 배경·워터마크 제거, 64×64 투명 PNG |
+| `assets/hanolter/textures/item/gui/support.png` | GUI 버튼 아이콘 `support` | 기획 제작 — Gemini 이미지 생성 (2026-12, 기획 담당이 만들어 전달) | HfirstT (기획) | 직접 제작 | 초록 배경·워터마크 제거, 64×64 투명 PNG |
+| `assets/hanolter/textures/item/gui/unequip.png` | GUI 버튼 아이콘 `unequip` | 기획 제작 — Gemini 이미지 생성 (2026-12, 기획 담당이 만들어 전달) | HfirstT (기획) | 직접 제작 | 초록 배경·워터마크 제거, 64×64 투명 PNG |
+| `assets/hanolter/textures/block/station/anvil_side.png` | 요리사 솥·대장장이 모루 재질 `anvil_side` | 기획 제작 — Gemini 이미지 생성 (2026-12, 기획 담당이 만들어 전달) | HfirstT (기획) | 직접 제작 | 블록 단위 중앙값으로 64×64 (모델은 Claude가 JSON으로 만듦) |
+| `assets/hanolter/textures/block/station/anvil_top.png` | 요리사 솥·대장장이 모루 재질 `anvil_top` | 기획 제작 — Gemini 이미지 생성 (2026-12, 기획 담당이 만들어 전달) | HfirstT (기획) | 직접 제작 | 블록 단위 중앙값으로 64×64 (모델은 Claude가 JSON으로 만듦) |
+| `assets/hanolter/textures/block/station/pot_rim.png` | 요리사 솥·대장장이 모루 재질 `pot_rim` | 기획 제작 — Gemini 이미지 생성 (2026-12, 기획 담당이 만들어 전달) | HfirstT (기획) | 직접 제작 | 블록 단위 중앙값으로 64×64 (모델은 Claude가 JSON으로 만듦) |
+| `assets/hanolter/textures/block/station/pot_side.png` | 요리사 솥·대장장이 모루 재질 `pot_side` | 기획 제작 — Gemini 이미지 생성 (2026-12, 기획 담당이 만들어 전달) | HfirstT (기획) | 직접 제작 | 블록 단위 중앙값으로 64×64 (모델은 Claude가 JSON으로 만듦) |
+| `assets/hanolter/textures/block/station/pot_soup.png` | 요리사 솥·대장장이 모루 재질 `pot_soup` | 기획 제작 — Gemini 이미지 생성 (2026-12, 기획 담당이 만들어 전달) | HfirstT (기획) | 직접 제작 | 블록 단위 중앙값으로 64×64 (모델은 Claude가 JSON으로 만듦) |
+| `assets/hanolter/textures/block/station/stump_side.png` | 요리사 솥·대장장이 모루 재질 `stump_side` | 기획 제작 — Gemini 이미지 생성 (2026-12, 기획 담당이 만들어 전달) | HfirstT (기획) | 직접 제작 | 블록 단위 중앙값으로 64×64 (모델은 Claude가 JSON으로 만듦) |
+| `assets/hanolter/textures/block/station/stump_top.png` | 요리사 솥·대장장이 모루 재질 `stump_top` | 기획 제작 — Gemini 이미지 생성 (2026-12, 기획 담당이 만들어 전달) | HfirstT (기획) | 직접 제작 | 블록 단위 중앙값으로 64×64 (모델은 Claude가 JSON으로 만듦) |

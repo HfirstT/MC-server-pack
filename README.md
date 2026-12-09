@@ -101,7 +101,7 @@ tools/vanilla_items/<바탕 아이템>.json   ← 단순 모델이 아닌 바탕
 | 물고기 42종 (64×64) | `hanolter:fish/<물고기 id>` — 그림 `textures/item/fish/<id>.png` | 플러그인 `fish.yml`의 `material` (`cod`·`salmon`·`tropical_fish`·`pufferfish`) |
 | 커스텀 작물 12종 수확물 (64×64) | `hanolter:<작물 id>` | `crops.yml`의 `produce` 염료 |
 | 커스텀 작물 12종 씨앗 (64×64) | `hanolter:<작물 id>_seed` | `beetroot_seeds` / `wheat_seeds` |
-| 커스텀 작물 12종 성장 단계 표시 (64×64, 아래쪽 정렬) | `hanolter:<작물 id>_stage0`~`3` | `crops.yml`의 `produce` 염료 (표시 엔티티) |
+| 커스텀 작물 성장 단계 표시 (64×64, 아래쪽 정렬, v0.8.0부터 바닐라 작물처럼 # 모양 입체 `minecraft:block/crop`) | `hanolter:<작물 id>_stage0`~`3` | `crops.yml`의 `produce` 염료 (표시 엔티티) |
 | 직업북 6색 (64×64) | `hanolter:job_book_<farmer·fisher·miner·cook·blacksmith·explorer>` | `book` |
 | 새 요리 3종 (64×64) | `hanolter:meal_beef_stew`·`meal_kimchi_stew`·`meal_bibimbap` | `cooked_mutton`·`rabbit_stew`·`beetroot_soup` |
 | 점프맵 힌트 쪽지 (64×64) | `hanolter:jumpmap_hint` | `paper` |
@@ -202,3 +202,9 @@ git push origin v0.1.0
 | `hanolter:fx/burst_<common·uncommon·rare·legendary>` (바탕 `paper`) | 뽑기 결과 빛 터짐 | 8 × 1 |
 
 메인 메뉴 배경의 등불은 지우고, 플러그인이 칸 13·31에 등불 아이템을 둔다(MC-server #339).
+
+## GUI 버튼 아이콘 · 요리사 솥 · 대장장이 모루 (v0.8.0부터)
+
+- 버튼 아이콘 19종 `hanolter:gui/<prev·next·back·close·page·confirm·cancel·claim_all·mail_money·mail_notice·pay_tax·unequip·sell_all·info·reward·fee·chance·rules·support>` (바탕 `paper`) — MC-server #347
+- 외형 모델 `hanolter:station/cook_pot`·`hanolter:station/smith_anvil` (바탕 `paper`, 입체 JSON 모델, 재질 `textures/block/station/`) — MC-server #350. 바닐라 가마솥·모루를 살짝 크게 감싼다(-0.2~16.2).
+- 커스텀 작물 성장 단계 모델은 `minecraft:block/crop`(# 4장) — MC-server #346

@@ -128,6 +128,153 @@
           "type": "minecraft:model",
           "model": "hanolter:item/fx/burst_legendary"
         }
+      },
+      {
+        "when": "hanolter:gui/back",
+        "model": {
+          "type": "minecraft:model",
+          "model": "hanolter:item/gui/back"
+        }
+      },
+      {
+        "when": "hanolter:gui/cancel",
+        "model": {
+          "type": "minecraft:model",
+          "model": "hanolter:item/gui/cancel"
+        }
+      },
+      {
+        "when": "hanolter:gui/chance",
+        "model": {
+          "type": "minecraft:model",
+          "model": "hanolter:item/gui/chance"
+        }
+      },
+      {
+        "when": "hanolter:gui/claim_all",
+        "model": {
+          "type": "minecraft:model",
+          "model": "hanolter:item/gui/claim_all"
+        }
+      },
+      {
+        "when": "hanolter:gui/close",
+        "model": {
+          "type": "minecraft:model",
+          "model": "hanolter:item/gui/close"
+        }
+      },
+      {
+        "when": "hanolter:gui/confirm",
+        "model": {
+          "type": "minecraft:model",
+          "model": "hanolter:item/gui/confirm"
+        }
+      },
+      {
+        "when": "hanolter:gui/fee",
+        "model": {
+          "type": "minecraft:model",
+          "model": "hanolter:item/gui/fee"
+        }
+      },
+      {
+        "when": "hanolter:gui/info",
+        "model": {
+          "type": "minecraft:model",
+          "model": "hanolter:item/gui/info"
+        }
+      },
+      {
+        "when": "hanolter:gui/mail_money",
+        "model": {
+          "type": "minecraft:model",
+          "model": "hanolter:item/gui/mail_money"
+        }
+      },
+      {
+        "when": "hanolter:gui/mail_notice",
+        "model": {
+          "type": "minecraft:model",
+          "model": "hanolter:item/gui/mail_notice"
+        }
+      },
+      {
+        "when": "hanolter:gui/next",
+        "model": {
+          "type": "minecraft:model",
+          "model": "hanolter:item/gui/next"
+        }
+      },
+      {
+        "when": "hanolter:gui/page",
+        "model": {
+          "type": "minecraft:model",
+          "model": "hanolter:item/gui/page"
+        }
+      },
+      {
+        "when": "hanolter:gui/pay_tax",
+        "model": {
+          "type": "minecraft:model",
+          "model": "hanolter:item/gui/pay_tax"
+        }
+      },
+      {
+        "when": "hanolter:gui/prev",
+        "model": {
+          "type": "minecraft:model",
+          "model": "hanolter:item/gui/prev"
+        }
+      },
+      {
+        "when": "hanolter:gui/reward",
+        "model": {
+          "type": "minecraft:model",
+          "model": "hanolter:item/gui/reward"
+        }
+      },
+      {
+        "when": "hanolter:gui/rules",
+        "model": {
+          "type": "minecraft:model",
+          "model": "hanolter:item/gui/rules"
+        }
+      },
+      {
+        "when": "hanolter:gui/sell_all",
+        "model": {
+          "type": "minecraft:model",
+          "model": "hanolter:item/gui/sell_all"
+        }
+      },
+      {
+        "when": "hanolter:gui/support",
+        "model": {
+          "type": "minecraft:model",
+          "model": "hanolter:item/gui/support"
+        }
+      },
+      {
+        "when": "hanolter:gui/unequip",
+        "model": {
+          "type": "minecraft:model",
+          "model": "hanolter:item/gui/unequip"
+        }
+      },
+      {
+        "when": "hanolter:station/cook_pot",
+        "model": {
+          "type": "minecraft:model",
+          "model": "hanolter:item/station/cook_pot"
+        }
+      },
+      {
+        "when": "hanolter:station/smith_anvil",
+        "model": {
+          "type": "minecraft:model",
+          "model": "hanolter:item/station/smith_anvil"
+        }
       }
     ],
     "fallback": {

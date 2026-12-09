@@ -1,6 +1,7 @@
 {
-  "parent": "minecraft:item/generated",
+  "parent": "minecraft:block/crop",
   "textures": {
-    "layer0": "hanolter:item/soybean_stage2"
+    "crop": "hanolter:item/soybean_stage2",
+    "particle": "hanolter:item/soybean_stage2"
   }
 }
