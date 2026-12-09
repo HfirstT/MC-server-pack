@@ -154,6 +154,10 @@ def check_textures():
             w, h = struct.unpack(">II", head[16:24])
             if w > 256 or h > 256:
                 err(path, "GUI 배경 그림은 256x256 이하여야 한다")
+        elif path.with_name(path.name + ".mcmeta").is_file():
+            w, h = struct.unpack(">II", head[16:24])
+            if (w, w) not in ALLOWED_SIZES or h % w:
+                err(path, "움직이는 그림은 가로 16 또는 64, 세로는 가로의 배수(프레임 수)여야 한다")
         elif struct.unpack(">II", head[16:24]) not in ALLOWED_SIZES:
             err(path, "그림 크기가 16x16 또는 64x64 가 아니다")
         rel = path.relative_to(ROOT).as_posix()

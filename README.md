@@ -189,3 +189,16 @@ git push origin v0.1.0
 | U+E10B | shop-confirm | 1 | U+E11A | gacha (뽑기 연출) | 3 |
 | U+E10C | job-book-shop | 3 | U+E121~E126 | 숙성 항아리 1~6줄 | 1~6 |
 | U+E10D | tax-office | 4 | | | |
+
+## 움직이는 그림 (v0.7.0부터)
+
+그림에 프레임을 세로로 이어 붙이고 옆에 `.png.mcmeta`를 둔다(`frametime` 틱마다 다음 프레임).
+
+| 그림 | 효과 | 프레임 × 틱 |
+| --- | --- | --- |
+| 전설 물고기 7종, 전설 유물 3종 | 빛 띠 + 별 깜빡임 | 10 × 2 |
+| 강화석, 특수 광물 8종 | 빛 띠 + 별 깜빡임 | 12 × 3 |
+| `hanolter:gui/lantern` (바탕 `paper`) | GUI 등불 불꽃 일렁임 | 6 × 4 |
+| `hanolter:fx/burst_<common·uncommon·rare·legendary>` (바탕 `paper`) | 뽑기 결과 빛 터짐 | 8 × 1 |
+
+메인 메뉴 배경의 등불은 지우고, 플러그인이 칸 13·31에 등불 아이템을 둔다(MC-server #339).

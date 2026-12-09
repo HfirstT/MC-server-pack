@@ -93,6 +93,41 @@
           "type": "minecraft:model",
           "model": "hanolter:item/gui/blank"
         }
+      },
+      {
+        "when": "hanolter:gui/lantern",
+        "model": {
+          "type": "minecraft:model",
+          "model": "hanolter:item/gui/lantern"
+        }
+      },
+      {
+        "when": "hanolter:fx/burst_common",
+        "model": {
+          "type": "minecraft:model",
+          "model": "hanolter:item/fx/burst_common"
+        }
+      },
+      {
+        "when": "hanolter:fx/burst_uncommon",
+        "model": {
+          "type": "minecraft:model",
+          "model": "hanolter:item/fx/burst_uncommon"
+        }
+      },
+      {
+        "when": "hanolter:fx/burst_rare",
+        "model": {
+          "type": "minecraft:model",
+          "model": "hanolter:item/fx/burst_rare"
+        }
+      },
+      {
+        "when": "hanolter:fx/burst_legendary",
+        "model": {
+          "type": "minecraft:model",
+          "model": "hanolter:item/fx/burst_legendary"
+        }
       }
     ],
     "fallback": {
