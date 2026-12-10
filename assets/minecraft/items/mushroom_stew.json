@@ -16,6 +16,13 @@
           "type": "minecraft:model",
           "model": "hanolter:item/mystery_porridge"
         }
+      },
+      {
+        "when": "hanolter:meal_weird_dish",
+        "model": {
+          "type": "minecraft:model",
+          "model": "hanolter:item/meal_weird_dish"
+        }
       }
     ],
     "fallback": {

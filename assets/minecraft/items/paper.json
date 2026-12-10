@@ -275,6 +275,83 @@
           "type": "minecraft:model",
           "model": "hanolter:item/station/smith_anvil"
         }
+      },
+      {
+        "when": "hanolter:trophy/crop",
+        "model": {
+          "type": "minecraft:model",
+          "model": "hanolter:item/trophy/crop"
+        }
+      },
+      {
+        "when": "hanolter:trophy/fish",
+        "model": {
+          "type": "minecraft:model",
+          "model": "hanolter:item/trophy/fish"
+        }
+      },
+      {
+        "when": "hanolter:trophy/mineral",
+        "model": {
+          "type": "minecraft:model",
+          "model": "hanolter:item/trophy/mineral"
+        }
+      },
+      {
+        "when": "hanolter:trophy/cook",
+        "model": {
+          "type": "minecraft:model",
+          "model": "hanolter:item/trophy/cook"
+        }
+      },
+      {
+        "when": "hanolter:trophy/relic",
+        "model": {
+          "type": "minecraft:model",
+          "model": "hanolter:item/trophy/relic"
+        }
+      },
+      {
+        "when": "hanolter:trophy/plant",
+        "model": {
+          "type": "minecraft:model",
+          "model": "hanolter:item/trophy/plant"
+        }
+      },
+      {
+        "when": "hanolter:trophy/gather",
+        "model": {
+          "type": "minecraft:model",
+          "model": "hanolter:item/trophy/gather"
+        }
+      },
+      {
+        "when": "hanolter:trophy/disc",
+        "model": {
+          "type": "minecraft:model",
+          "model": "hanolter:item/trophy/disc"
+        }
+      },
+      {
+        "when": "hanolter:trophy/sherd",
+        "model": {
+          "type": "minecraft:model",
+          "model": "hanolter:item/trophy/sherd"
+        }
+      },
+      {
+        "when": "hanolter:trophy/trim",
+        "model": {
+          "type": "minecraft:model",
+          "model": "hanolter:item/trophy/trim"
+        }
+      },
+      {
+        "when": "hanolter:trophy/rare",
+        "model": {
+          "type": "minecraft:model",
+          "model": "hanolter:item/trophy/rare"
+        }
       }
     ],
     "fallback": {
