@@ -9,6 +9,20 @@
           "type": "minecraft:model",
           "model": "hanolter:item/meal_pumpkin_stew"
         }
+      },
+      {
+        "when": "hanolter:meal_strawberry_cake",
+        "model": {
+          "type": "minecraft:model",
+          "model": "hanolter:item/meal_strawberry_cake"
+        }
+      },
+      {
+        "when": "hanolter:meal_strawberry_tart",
+        "model": {
+          "type": "minecraft:model",
+          "model": "hanolter:item/meal_strawberry_tart"
+        }
       }
     ],
     "fallback": {

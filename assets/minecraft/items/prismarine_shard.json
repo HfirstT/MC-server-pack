@@ -9,6 +9,13 @@
           "type": "minecraft:model",
           "model": "hanolter:item/green_shard"
         }
+      },
+      {
+        "when": "hanolter:relic_bottle_letter",
+        "model": {
+          "type": "minecraft:model",
+          "model": "hanolter:item/relic_bottle_letter"
+        }
       }
     ],
     "fallback": {

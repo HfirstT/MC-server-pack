@@ -9,6 +9,13 @@
           "type": "minecraft:model",
           "model": "hanolter:item/meal_harvest_box"
         }
+      },
+      {
+        "when": "hanolter:meal_explorer_jerky",
+        "model": {
+          "type": "minecraft:model",
+          "model": "hanolter:item/meal_explorer_jerky"
+        }
       }
     ],
     "fallback": {

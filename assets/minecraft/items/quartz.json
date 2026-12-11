@@ -1,0 +1,26 @@
+{
+  "model": {
+    "type": "minecraft:select",
+    "property": "minecraft:custom_model_data",
+    "cases": [
+      {
+        "when": "hanolter:relic_broken_mirror",
+        "model": {
+          "type": "minecraft:model",
+          "model": "hanolter:item/relic_broken_mirror"
+        }
+      },
+      {
+        "when": "hanolter:relic_pearl_earring",
+        "model": {
+          "type": "minecraft:model",
+          "model": "hanolter:item/relic_pearl_earring"
+        }
+      }
+    ],
+    "fallback": {
+      "type": "minecraft:model",
+      "model": "minecraft:item/quartz"
+    }
+  }
+}

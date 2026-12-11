@@ -9,6 +9,27 @@
           "type": "minecraft:model",
           "model": "hanolter:item/meal_emergency_harvest_box"
         }
+      },
+      {
+        "when": "hanolter:meal_garlic_bread",
+        "model": {
+          "type": "minecraft:model",
+          "model": "hanolter:item/meal_garlic_bread"
+        }
+      },
+      {
+        "when": "hanolter:meal_lettuce_wrap",
+        "model": {
+          "type": "minecraft:model",
+          "model": "hanolter:item/meal_lettuce_wrap"
+        }
+      },
+      {
+        "when": "hanolter:meal_potato_pancake",
+        "model": {
+          "type": "minecraft:model",
+          "model": "hanolter:item/meal_potato_pancake"
+        }
       }
     ],
     "fallback": {

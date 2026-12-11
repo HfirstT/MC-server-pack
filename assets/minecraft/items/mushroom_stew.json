@@ -23,6 +23,139 @@
           "type": "minecraft:model",
           "model": "hanolter:item/meal_weird_dish"
         }
+      },
+      {
+        "when": "hanolter:meal_radish_soup",
+        "model": {
+          "type": "minecraft:model",
+          "model": "hanolter:item/meal_radish_soup"
+        }
+      },
+      {
+        "when": "hanolter:meal_spinach_namul",
+        "model": {
+          "type": "minecraft:model",
+          "model": "hanolter:item/meal_spinach_namul"
+        }
+      },
+      {
+        "when": "hanolter:meal_onion_soup",
+        "model": {
+          "type": "minecraft:model",
+          "model": "hanolter:item/meal_onion_soup"
+        }
+      },
+      {
+        "when": "hanolter:meal_soy_soup",
+        "model": {
+          "type": "minecraft:model",
+          "model": "hanolter:item/meal_soy_soup"
+        }
+      },
+      {
+        "when": "hanolter:meal_barley_rice",
+        "model": {
+          "type": "minecraft:model",
+          "model": "hanolter:item/meal_barley_rice"
+        }
+      },
+      {
+        "when": "hanolter:meal_tomato_stew",
+        "model": {
+          "type": "minecraft:model",
+          "model": "hanolter:item/meal_tomato_stew"
+        }
+      },
+      {
+        "when": "hanolter:meal_braised_fish",
+        "model": {
+          "type": "minecraft:model",
+          "model": "hanolter:item/meal_braised_fish"
+        }
+      },
+      {
+        "when": "hanolter:meal_mushroom_hotpot",
+        "model": {
+          "type": "minecraft:model",
+          "model": "hanolter:item/meal_mushroom_hotpot"
+        }
+      },
+      {
+        "when": "hanolter:meal_doenjang_stew",
+        "model": {
+          "type": "minecraft:model",
+          "model": "hanolter:item/meal_doenjang_stew"
+        }
+      },
+      {
+        "when": "hanolter:meal_corn_soup",
+        "model": {
+          "type": "minecraft:model",
+          "model": "hanolter:item/meal_corn_soup"
+        }
+      },
+      {
+        "when": "hanolter:meal_spicy_chicken",
+        "model": {
+          "type": "minecraft:model",
+          "model": "hanolter:item/meal_spicy_chicken"
+        }
+      },
+      {
+        "when": "hanolter:meal_barley_sujebi",
+        "model": {
+          "type": "minecraft:model",
+          "model": "hanolter:item/meal_barley_sujebi"
+        }
+      },
+      {
+        "when": "hanolter:meal_royal_table",
+        "model": {
+          "type": "minecraft:model",
+          "model": "hanolter:item/meal_royal_table"
+        }
+      },
+      {
+        "when": "hanolter:meal_seafood_hotpot",
+        "model": {
+          "type": "minecraft:model",
+          "model": "hanolter:item/meal_seafood_hotpot"
+        }
+      },
+      {
+        "when": "hanolter:meal_galbi_jjim",
+        "model": {
+          "type": "minecraft:model",
+          "model": "hanolter:item/meal_galbi_jjim"
+        }
+      },
+      {
+        "when": "hanolter:meal_feast_noodles",
+        "model": {
+          "type": "minecraft:model",
+          "model": "hanolter:item/meal_feast_noodles"
+        }
+      },
+      {
+        "when": "hanolter:meal_grain_porridge",
+        "model": {
+          "type": "minecraft:model",
+          "model": "hanolter:item/meal_grain_porridge"
+        }
+      },
+      {
+        "when": "hanolter:meal_hot_chocolate",
+        "model": {
+          "type": "minecraft:model",
+          "model": "hanolter:item/meal_hot_chocolate"
+        }
+      },
+      {
+        "when": "hanolter:meal_odd_brew",
+        "model": {
+          "type": "minecraft:model",
+          "model": "hanolter:item/meal_odd_brew"
+        }
       }
     ],
     "fallback": {

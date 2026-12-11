@@ -16,6 +16,13 @@
           "type": "minecraft:model",
           "model": "hanolter:item/relic_old_coin"
         }
+      },
+      {
+        "when": "hanolter:relic_coin_string",
+        "model": {
+          "type": "minecraft:model",
+          "model": "hanolter:item/relic_coin_string"
+        }
       }
     ],
     "fallback": {

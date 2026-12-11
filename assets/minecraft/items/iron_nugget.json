@@ -9,6 +9,27 @@
           "type": "minecraft:model",
           "model": "hanolter:item/relic_rusty_key"
         }
+      },
+      {
+        "when": "hanolter:relic_rusty_hook",
+        "model": {
+          "type": "minecraft:model",
+          "model": "hanolter:item/relic_rusty_hook"
+        }
+      },
+      {
+        "when": "hanolter:relic_broken_weight",
+        "model": {
+          "type": "minecraft:model",
+          "model": "hanolter:item/relic_broken_weight"
+        }
+      },
+      {
+        "when": "hanolter:relic_silver_ring",
+        "model": {
+          "type": "minecraft:model",
+          "model": "hanolter:item/relic_silver_ring"
+        }
       }
     ],
     "fallback": {

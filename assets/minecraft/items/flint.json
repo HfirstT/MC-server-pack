@@ -9,6 +9,13 @@
           "type": "minecraft:model",
           "model": "hanolter:item/relic_stone_arrowhead"
         }
+      },
+      {
+        "when": "hanolter:relic_wooden_dice",
+        "model": {
+          "type": "minecraft:model",
+          "model": "hanolter:item/relic_wooden_dice"
+        }
       }
     ],
     "fallback": {
