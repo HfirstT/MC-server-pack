@@ -352,6 +352,27 @@
           "type": "minecraft:model",
           "model": "hanolter:item/trophy/rare"
         }
+      },
+      {
+        "when": "hanolter:relic_old_ledger_page",
+        "model": {
+          "type": "minecraft:model",
+          "model": "hanolter:item/relic_old_ledger_page"
+        }
+      },
+      {
+        "when": "hanolter:relic_faded_iou",
+        "model": {
+          "type": "minecraft:model",
+          "model": "hanolter:item/relic_faded_iou"
+        }
+      },
+      {
+        "when": "hanolter:relic_old_map_piece",
+        "model": {
+          "type": "minecraft:model",
+          "model": "hanolter:item/relic_old_map_piece"
+        }
       }
     ],
     "fallback": {

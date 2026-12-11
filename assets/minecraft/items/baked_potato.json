@@ -9,6 +9,20 @@
           "type": "minecraft:model",
           "model": "hanolter:item/meal_emergency_miner_rice"
         }
+      },
+      {
+        "when": "hanolter:meal_grilled_corn",
+        "model": {
+          "type": "minecraft:model",
+          "model": "hanolter:item/meal_grilled_corn"
+        }
+      },
+      {
+        "when": "hanolter:meal_sesame_riceball",
+        "model": {
+          "type": "minecraft:model",
+          "model": "hanolter:item/meal_sesame_riceball"
+        }
       }
     ],
     "fallback": {

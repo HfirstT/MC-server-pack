@@ -9,6 +9,13 @@
           "type": "minecraft:model",
           "model": "hanolter:item/relic_clay_seal"
         }
+      },
+      {
+        "when": "hanolter:relic_chief_old_seal",
+        "model": {
+          "type": "minecraft:model",
+          "model": "hanolter:item/relic_chief_old_seal"
+        }
       }
     ],
     "fallback": {

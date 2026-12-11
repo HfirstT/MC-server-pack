@@ -9,6 +9,13 @@
           "type": "minecraft:model",
           "model": "hanolter:item/legend_king_echo"
         }
+      },
+      {
+        "when": "hanolter:relic_seal_tablet",
+        "model": {
+          "type": "minecraft:model",
+          "model": "hanolter:item/relic_seal_tablet"
+        }
       }
     ],
     "fallback": {

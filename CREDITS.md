@@ -327,3 +327,54 @@
 | `assets/hanolter/textures/item/trophy/sherd.png` | 도감 트로피 — 토기 조각 | 기획 제작 — Gemini 이미지 생성 (2026-12, 기획 담당이 만들어 전달) | HfirstT (기획) | 직접 제작 | 초록 배경·워터마크 제거, 블록 단위 중앙값으로 줄여 64×64 투명 PNG로 맞춤 |
 | `assets/hanolter/textures/item/trophy/trim.png` | 도감 트로피 — 갑옷 장식 형판 | 기획 제작 — Gemini 이미지 생성 (2026-12, 기획 담당이 만들어 전달) | HfirstT (기획) | 직접 제작 | 초록 배경·워터마크 제거, 블록 단위 중앙값으로 줄여 64×64 투명 PNG로 맞춤 |
 | `assets/hanolter/textures/item/trophy/rare.png` | 도감 트로피 — 희귀 물품 | 기획 제작 — Gemini 이미지 생성 (2026-12, 기획 담당이 만들어 전달) | HfirstT (기획) | 직접 제작 | 초록 배경·워터마크 제거, 블록 단위 중앙값으로 줄여 64×64 투명 PNG로 맞춤 |
+| `assets/hanolter/textures/item/relic_cracked_teacup.png` | 깨진 찻잔 | 기획 제작 — Gemini 이미지 생성 (2026-12, 기획 담당이 만들어 전달) | HfirstT (기획) | 직접 제작 | 초록 배경·워터마크 제거, 블록 단위 중앙값으로 줄여 64×64 투명 PNG로 맞춤 |
+| `assets/hanolter/textures/item/relic_worn_comb.png` | 닳은 빗 | 기획 제작 — Gemini 이미지 생성 (2026-12, 기획 담당이 만들어 전달) | HfirstT (기획) | 직접 제작 | 초록 배경·워터마크 제거, 블록 단위 중앙값으로 줄여 64×64 투명 PNG로 맞춤 |
+| `assets/hanolter/textures/item/relic_rusty_hook.png` | 녹슨 낚싯바늘 | 기획 제작 — Gemini 이미지 생성 (2026-12, 기획 담당이 만들어 전달) | HfirstT (기획) | 직접 제작 | 초록 배경·워터마크 제거, 블록 단위 중앙값으로 줄여 64×64 투명 PNG로 맞춤 |
+| `assets/hanolter/textures/item/relic_shell_necklace.png` | 조개 목걸이 | 기획 제작 — Gemini 이미지 생성 (2026-12, 기획 담당이 만들어 전달) | HfirstT (기획) | 직접 제작 | 초록 배경·워터마크 제거, 블록 단위 중앙값으로 줄여 64×64 투명 PNG로 맞춤 |
+| `assets/hanolter/textures/item/relic_bottle_letter.png` | 유리병 편지 | 기획 제작 — Gemini 이미지 생성 (2026-12, 기획 담당이 만들어 전달) | HfirstT (기획) | 직접 제작 | 초록 배경·워터마크 제거, 블록 단위 중앙값으로 줄여 64×64 투명 PNG로 맞춤 |
+| `assets/hanolter/textures/item/relic_old_ledger_page.png` | 낡은 장부 조각 | 기획 제작 — Gemini 이미지 생성 (2026-12, 기획 담당이 만들어 전달) | HfirstT (기획) | 직접 제작 | 초록 배경·워터마크 제거, 블록 단위 중앙값으로 줄여 64×64 투명 PNG로 맞춤 |
+| `assets/hanolter/textures/item/relic_faded_iou.png` | 빛바랜 차용증 | 기획 제작 — Gemini 이미지 생성 (2026-12, 기획 담당이 만들어 전달) | HfirstT (기획) | 직접 제작 | 초록 배경·워터마크 제거, 블록 단위 중앙값으로 줄여 64×64 투명 PNG로 맞춤 |
+| `assets/hanolter/textures/item/relic_broken_weight.png` | 깨진 저울추 | 기획 제작 — Gemini 이미지 생성 (2026-12, 기획 담당이 만들어 전달) | HfirstT (기획) | 직접 제작 | 초록 배경·워터마크 제거, 블록 단위 중앙값으로 줄여 64×64 투명 PNG로 맞춤 |
+| `assets/hanolter/textures/item/relic_wooden_dice.png` | 나무 주사위 | 기획 제작 — Gemini 이미지 생성 (2026-12, 기획 담당이 만들어 전달) | HfirstT (기획) | 직접 제작 | 초록 배경·워터마크 제거, 블록 단위 중앙값으로 줄여 64×64 투명 PNG로 맞춤 |
+| `assets/hanolter/textures/item/relic_copper_spoon.png` | 구리 숟가락 | 기획 제작 — Gemini 이미지 생성 (2026-12, 기획 담당이 만들어 전달) | HfirstT (기획) | 직접 제작 | 초록 배경·워터마크 제거, 블록 단위 중앙값으로 줄여 64×64 투명 PNG로 맞춤 |
+| `assets/hanolter/textures/item/relic_broken_flute.png` | 부러진 피리 | 기획 제작 — Gemini 이미지 생성 (2026-12, 기획 담당이 만들어 전달) | HfirstT (기획) | 직접 제작 | 초록 배경·워터마크 제거, 블록 단위 중앙값으로 줄여 64×64 투명 PNG로 맞춤 |
+| `assets/hanolter/textures/item/relic_coin_string.png` | 동전 꾸러미 | 기획 제작 — Gemini 이미지 생성 (2026-12, 기획 담당이 만들어 전달) | HfirstT (기획) | 직접 제작 | 초록 배경·워터마크 제거, 블록 단위 중앙값으로 줄여 64×64 투명 PNG로 맞춤 |
+| `assets/hanolter/textures/item/relic_chief_old_seal.png` | 촌장의 옛 인장 | 기획 제작 — Gemini 이미지 생성 (2026-12, 기획 담당이 만들어 전달) | HfirstT (기획) | 직접 제작 | 초록 배경·워터마크 제거, 블록 단위 중앙값으로 줄여 64×64 투명 PNG로 맞춤 |
+| `assets/hanolter/textures/item/relic_vault_handle.png` | 금고 손잡이 | 기획 제작 — Gemini 이미지 생성 (2026-12, 기획 담당이 만들어 전달) | HfirstT (기획) | 직접 제작 | 초록 배경·워터마크 제거, 블록 단위 중앙값으로 줄여 64×64 투명 PNG로 맞춤 |
+| `assets/hanolter/textures/item/relic_merchant_abacus.png` | 상인의 계산판 | 기획 제작 — Gemini 이미지 생성 (2026-12, 기획 담당이 만들어 전달) | HfirstT (기획) | 직접 제작 | 초록 배경·워터마크 제거, 블록 단위 중앙값으로 줄여 64×64 투명 PNG로 맞춤 |
+| `assets/hanolter/textures/item/relic_broken_mirror.png` | 깨진 거울 | 기획 제작 — Gemini 이미지 생성 (2026-12, 기획 담당이 만들어 전달) | HfirstT (기획) | 직접 제작 | 초록 배경·워터마크 제거, 블록 단위 중앙값으로 줄여 64×64 투명 PNG로 맞춤 |
+| `assets/hanolter/textures/item/relic_pearl_earring.png` | 진주 귀걸이 한 짝 | 기획 제작 — Gemini 이미지 생성 (2026-12, 기획 담당이 만들어 전달) | HfirstT (기획) | 직접 제작 | 초록 배경·워터마크 제거, 블록 단위 중앙값으로 줄여 64×64 투명 PNG로 맞춤 |
+| `assets/hanolter/textures/item/relic_old_map_piece.png` | 옛 지도 조각 | 기획 제작 — Gemini 이미지 생성 (2026-12, 기획 담당이 만들어 전달) | HfirstT (기획) | 직접 제작 | 초록 배경·워터마크 제거, 블록 단위 중앙값으로 줄여 64×64 투명 PNG로 맞춤 |
+| `assets/hanolter/textures/item/relic_silver_ring.png` | 은 반지 | 기획 제작 — Gemini 이미지 생성 (2026-12, 기획 담당이 만들어 전달) | HfirstT (기획) | 직접 제작 | 초록 배경·워터마크 제거, 블록 단위 중앙값으로 줄여 64×64 투명 PNG로 맞춤 |
+| `assets/hanolter/textures/item/relic_bronze_bell.png` | 청동 방울 | 기획 제작 — Gemini 이미지 생성 (2026-12, 기획 담당이 만들어 전달) | HfirstT (기획) | 직접 제작 | 초록 배경·워터마크 제거, 블록 단위 중앙값으로 줄여 64×64 투명 PNG로 맞춤 |
+| `assets/hanolter/textures/item/relic_crown_fragment.png` | 깨진 왕관 장식 | 기획 제작 — Gemini 이미지 생성 (2026-12, 기획 담당이 만들어 전달) | HfirstT (기획) | 직접 제작 | 초록 배경·워터마크 제거, 블록 단위 중앙값으로 줄여 64×64 투명 PNG로 맞춤 |
+| `assets/hanolter/textures/item/relic_star_chart_plate.png` | 고대 별자리판 | 기획 제작 — Gemini 이미지 생성 (2026-12, 기획 담당이 만들어 전달) | HfirstT (기획) | 직접 제작 | 초록 배경·워터마크 제거, 블록 단위 중앙값으로 줄여 64×64 투명 PNG로 맞춤 |
+| `assets/hanolter/textures/item/relic_seal_tablet.png` | 봉인의 석판 | 기획 제작 — Gemini 이미지 생성 (2026-12, 기획 담당이 만들어 전달) | HfirstT (기획) | 직접 제작 | 초록 배경·워터마크 제거, 블록 단위 중앙값으로 줄여 64×64 투명 PNG로 맞춤 |
+| `assets/hanolter/textures/item/meal_radish_soup.png` | 무국 | 기획 제작 — Gemini 이미지 생성 (2026-12, 기획 담당이 만들어 전달) | HfirstT (기획) | 직접 제작 | 초록 배경·워터마크 제거, 블록 단위 중앙값으로 줄여 64×64 투명 PNG로 맞춤 |
+| `assets/hanolter/textures/item/meal_spinach_namul.png` | 시금치나물 | 기획 제작 — Gemini 이미지 생성 (2026-12, 기획 담당이 만들어 전달) | HfirstT (기획) | 직접 제작 | 초록 배경·워터마크 제거, 블록 단위 중앙값으로 줄여 64×64 투명 PNG로 맞춤 |
+| `assets/hanolter/textures/item/meal_garlic_bread.png` | 마늘빵 | 기획 제작 — Gemini 이미지 생성 (2026-12, 기획 담당이 만들어 전달) | HfirstT (기획) | 직접 제작 | 초록 배경·워터마크 제거, 블록 단위 중앙값으로 줄여 64×64 투명 PNG로 맞춤 |
+| `assets/hanolter/textures/item/meal_onion_soup.png` | 양파 수프 | 기획 제작 — Gemini 이미지 생성 (2026-12, 기획 담당이 만들어 전달) | HfirstT (기획) | 직접 제작 | 초록 배경·워터마크 제거, 블록 단위 중앙값으로 줄여 64×64 투명 PNG로 맞춤 |
+| `assets/hanolter/textures/item/meal_soy_soup.png` | 콩국 | 기획 제작 — Gemini 이미지 생성 (2026-12, 기획 담당이 만들어 전달) | HfirstT (기획) | 직접 제작 | 초록 배경·워터마크 제거, 블록 단위 중앙값으로 줄여 64×64 투명 PNG로 맞춤 |
+| `assets/hanolter/textures/item/meal_lettuce_wrap.png` | 상추쌈 | 기획 제작 — Gemini 이미지 생성 (2026-12, 기획 담당이 만들어 전달) | HfirstT (기획) | 직접 제작 | 초록 배경·워터마크 제거, 블록 단위 중앙값으로 줄여 64×64 투명 PNG로 맞춤 |
+| `assets/hanolter/textures/item/meal_barley_rice.png` | 보리밥 | 기획 제작 — Gemini 이미지 생성 (2026-12, 기획 담당이 만들어 전달) | HfirstT (기획) | 직접 제작 | 초록 배경·워터마크 제거, 블록 단위 중앙값으로 줄여 64×64 투명 PNG로 맞춤 |
+| `assets/hanolter/textures/item/meal_potato_pancake.png` | 감자전 | 기획 제작 — Gemini 이미지 생성 (2026-12, 기획 담당이 만들어 전달) | HfirstT (기획) | 직접 제작 | 초록 배경·워터마크 제거, 블록 단위 중앙값으로 줄여 64×64 투명 PNG로 맞춤 |
+| `assets/hanolter/textures/item/meal_grilled_corn.png` | 옥수수 구이 | 기획 제작 — Gemini 이미지 생성 (2026-12, 기획 담당이 만들어 전달) | HfirstT (기획) | 직접 제작 | 초록 배경·워터마크 제거, 블록 단위 중앙값으로 줄여 64×64 투명 PNG로 맞춤 |
+| `assets/hanolter/textures/item/meal_tomato_stew.png` | 토마토 스튜 | 기획 제작 — Gemini 이미지 생성 (2026-12, 기획 담당이 만들어 전달) | HfirstT (기획) | 직접 제작 | 초록 배경·워터마크 제거, 블록 단위 중앙값으로 줄여 64×64 투명 PNG로 맞춤 |
+| `assets/hanolter/textures/item/meal_braised_fish.png` | 생선조림 | 기획 제작 — Gemini 이미지 생성 (2026-12, 기획 담당이 만들어 전달) | HfirstT (기획) | 직접 제작 | 초록 배경·워터마크 제거, 블록 단위 중앙값으로 줄여 64×64 투명 PNG로 맞춤 |
+| `assets/hanolter/textures/item/meal_mushroom_hotpot.png` | 버섯 전골 | 기획 제작 — Gemini 이미지 생성 (2026-12, 기획 담당이 만들어 전달) | HfirstT (기획) | 직접 제작 | 초록 배경·워터마크 제거, 블록 단위 중앙값으로 줄여 64×64 투명 PNG로 맞춤 |
+| `assets/hanolter/textures/item/meal_doenjang_stew.png` | 된장찌개 | 기획 제작 — Gemini 이미지 생성 (2026-12, 기획 담당이 만들어 전달) | HfirstT (기획) | 직접 제작 | 초록 배경·워터마크 제거, 블록 단위 중앙값으로 줄여 64×64 투명 PNG로 맞춤 |
+| `assets/hanolter/textures/item/meal_corn_soup.png` | 옥수수 수프 | 기획 제작 — Gemini 이미지 생성 (2026-12, 기획 담당이 만들어 전달) | HfirstT (기획) | 직접 제작 | 초록 배경·워터마크 제거, 블록 단위 중앙값으로 줄여 64×64 투명 PNG로 맞춤 |
+| `assets/hanolter/textures/item/meal_strawberry_cake.png` | 딸기 케이크 | 기획 제작 — Gemini 이미지 생성 (2026-12, 기획 담당이 만들어 전달) | HfirstT (기획) | 직접 제작 | 초록 배경·워터마크 제거, 블록 단위 중앙값으로 줄여 64×64 투명 PNG로 맞춤 |
+| `assets/hanolter/textures/item/meal_sesame_riceball.png` | 참깨 주먹밥 | 기획 제작 — Gemini 이미지 생성 (2026-12, 기획 담당이 만들어 전달) | HfirstT (기획) | 직접 제작 | 초록 배경·워터마크 제거, 블록 단위 중앙값으로 줄여 64×64 투명 PNG로 맞춤 |
+| `assets/hanolter/textures/item/meal_spicy_chicken.png` | 매운 닭볶음 | 기획 제작 — Gemini 이미지 생성 (2026-12, 기획 담당이 만들어 전달) | HfirstT (기획) | 직접 제작 | 초록 배경·워터마크 제거, 블록 단위 중앙값으로 줄여 64×64 투명 PNG로 맞춤 |
+| `assets/hanolter/textures/item/meal_barley_sujebi.png` | 보리 수제비 | 기획 제작 — Gemini 이미지 생성 (2026-12, 기획 담당이 만들어 전달) | HfirstT (기획) | 직접 제작 | 초록 배경·워터마크 제거, 블록 단위 중앙값으로 줄여 64×64 투명 PNG로 맞춤 |
+| `assets/hanolter/textures/item/meal_royal_table.png` | 한상 차림 | 기획 제작 — Gemini 이미지 생성 (2026-12, 기획 담당이 만들어 전달) | HfirstT (기획) | 직접 제작 | 초록 배경·워터마크 제거, 블록 단위 중앙값으로 줄여 64×64 투명 PNG로 맞춤 |
+| `assets/hanolter/textures/item/meal_seafood_hotpot.png` | 해물탕 | 기획 제작 — Gemini 이미지 생성 (2026-12, 기획 담당이 만들어 전달) | HfirstT (기획) | 직접 제작 | 초록 배경·워터마크 제거, 블록 단위 중앙값으로 줄여 64×64 투명 PNG로 맞춤 |
+| `assets/hanolter/textures/item/meal_galbi_jjim.png` | 갈비찜 | 기획 제작 — Gemini 이미지 생성 (2026-12, 기획 담당이 만들어 전달) | HfirstT (기획) | 직접 제작 | 초록 배경·워터마크 제거, 블록 단위 중앙값으로 줄여 64×64 투명 PNG로 맞춤 |
+| `assets/hanolter/textures/item/meal_feast_noodles.png` | 잔치국수 | 기획 제작 — Gemini 이미지 생성 (2026-12, 기획 담당이 만들어 전달) | HfirstT (기획) | 직접 제작 | 초록 배경·워터마크 제거, 블록 단위 중앙값으로 줄여 64×64 투명 PNG로 맞춤 |
+| `assets/hanolter/textures/item/meal_explorer_jerky.png` | 탐험가 육포 | 기획 제작 — Gemini 이미지 생성 (2026-12, 기획 담당이 만들어 전달) | HfirstT (기획) | 직접 제작 | 초록 배경·워터마크 제거, 블록 단위 중앙값으로 줄여 64×64 투명 PNG로 맞춤 |
+| `assets/hanolter/textures/item/meal_strawberry_tart.png` | 딸기 타르트 | 기획 제작 — Gemini 이미지 생성 (2026-12, 기획 담당이 만들어 전달) | HfirstT (기획) | 직접 제작 | 초록 배경·워터마크 제거, 블록 단위 중앙값으로 줄여 64×64 투명 PNG로 맞춤 |
+| `assets/hanolter/textures/item/meal_grain_porridge.png` | 오곡 죽 | 기획 제작 — Gemini 이미지 생성 (2026-12, 기획 담당이 만들어 전달) | HfirstT (기획) | 직접 제작 | 초록 배경·워터마크 제거, 블록 단위 중앙값으로 줄여 64×64 투명 PNG로 맞춤 |
+| `assets/hanolter/textures/item/meal_hot_chocolate.png` | 핫초코 | 기획 제작 — Gemini 이미지 생성 (2026-12, 기획 담당이 만들어 전달) | HfirstT (기획) | 직접 제작 | 초록 배경·워터마크 제거, 블록 단위 중앙값으로 줄여 64×64 투명 PNG로 맞춤 |
+| `assets/hanolter/textures/item/meal_berry_jam.png` | 달콤한 열매 잼 | 기획 제작 — Gemini 이미지 생성 (2026-12, 기획 담당이 만들어 전달) | HfirstT (기획) | 직접 제작 | 초록 배경·워터마크 제거, 블록 단위 중앙값으로 줄여 64×64 투명 PNG로 맞춤 |
+| `assets/hanolter/textures/item/meal_odd_brew.png` | 수상한 탕 | 기획 제작 — Gemini 이미지 생성 (2026-12, 기획 담당이 만들어 전달) | HfirstT (기획) | 직접 제작 | 초록 배경·워터마크 제거, 블록 단위 중앙값으로 줄여 64×64 투명 PNG로 맞춤 |

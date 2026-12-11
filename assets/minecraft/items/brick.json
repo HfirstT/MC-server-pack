@@ -9,6 +9,13 @@
           "type": "minecraft:model",
           "model": "hanolter:item/relic_pottery_shard"
         }
+      },
+      {
+        "when": "hanolter:relic_cracked_teacup",
+        "model": {
+          "type": "minecraft:model",
+          "model": "hanolter:item/relic_cracked_teacup"
+        }
       }
     ],
     "fallback": {

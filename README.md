@@ -216,3 +216,8 @@ git push origin v0.1.0
 | `hanolter:fish/midnight_fish` | `tropical_fish` | 자정의 물고기 (MC-server #372) |
 | `hanolter:meal_weird_dish` | `mushroom_stew` | 정체불명의 요리 (MC-server #373) |
 | `hanolter:trophy/<도감>` | `paper` | 도감 트로피 11종 — crop, fish, mineral, cook, relic, plant, gather, disc, sherd, trim, rare (MC-server #369) |
+
+## 유물 25종 · 요리 28종 (v0.10.0부터)
+
+- 유물: `hanolter:relic_<id>` — 바탕 아이템은 MC-server #388 표 (brick, stick, iron_nugget, nautilus_shell, prismarine_shard, paper, flint, copper_ingot, gold_nugget, clay_ball, iron_ingot, quartz, leather, gold_ingot, echo_shard)
+- 요리: `hanolter:meal_<id>` — 바탕 아이템은 MC-server #391 댓글 표 (mushroom_stew, bread, baked_potato, pumpkin_pie, cooked_beef, honey_bottle)

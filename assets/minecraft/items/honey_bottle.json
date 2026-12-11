@@ -9,6 +9,13 @@
           "type": "minecraft:model",
           "model": "hanolter:item/honey"
         }
+      },
+      {
+        "when": "hanolter:meal_berry_jam",
+        "model": {
+          "type": "minecraft:model",
+          "model": "hanolter:item/meal_berry_jam"
+        }
       }
     ],
     "fallback": {
