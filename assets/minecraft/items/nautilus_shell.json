@@ -16,6 +16,13 @@
           "type": "minecraft:model",
           "model": "hanolter:item/relic_shell_necklace"
         }
+      },
+      {
+        "when": "hanolter:relic_whispering_shell",
+        "model": {
+          "type": "minecraft:model",
+          "model": "hanolter:item/relic_whispering_shell"
+        }
       }
     ],
     "fallback": {
