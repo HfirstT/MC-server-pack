@@ -208,3 +208,11 @@ git push origin v0.1.0
 - 버튼 아이콘 19종 `hanolter:gui/<prev·next·back·close·page·confirm·cancel·claim_all·mail_money·mail_notice·pay_tax·unequip·sell_all·info·reward·fee·chance·rules·support>` (바탕 `paper`) — MC-server #347
 - 외형 모델 `hanolter:station/cook_pot`·`hanolter:station/smith_anvil` (바탕 `paper`, 입체 JSON 모델, 재질 `textures/block/station/`) — MC-server #350. 바닐라 가마솥·모루를 살짝 크게 감싼다(-0.2~16.2).
 - 커스텀 작물 성장 단계 모델은 `minecraft:block/crop`(# 4장) — MC-server #346
+
+## 오픈 콘텐츠 그림 (v0.9.0부터)
+
+| 값 (`custom_model_data`) | 바탕 아이템 | 쓰는 곳 |
+| --- | --- | --- |
+| `hanolter:fish/midnight_fish` | `tropical_fish` | 자정의 물고기 (MC-server #372) |
+| `hanolter:meal_weird_dish` | `mushroom_stew` | 정체불명의 요리 (MC-server #373) |
+| `hanolter:trophy/<도감>` | `paper` | 도감 트로피 11종 — crop, fish, mineral, cook, relic, plant, gather, disc, sherd, trim, rare (MC-server #369) |

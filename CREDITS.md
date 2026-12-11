@@ -314,3 +314,16 @@
 | `assets/hanolter/textures/block/station/pot_soup.png` | 요리사 솥·대장장이 모루 재질 `pot_soup` | 기획 제작 — Gemini 이미지 생성 (2026-12, 기획 담당이 만들어 전달) | HfirstT (기획) | 직접 제작 | 블록 단위 중앙값으로 64×64 (모델은 Claude가 JSON으로 만듦) |
 | `assets/hanolter/textures/block/station/stump_side.png` | 요리사 솥·대장장이 모루 재질 `stump_side` | 기획 제작 — Gemini 이미지 생성 (2026-12, 기획 담당이 만들어 전달) | HfirstT (기획) | 직접 제작 | 블록 단위 중앙값으로 64×64 (모델은 Claude가 JSON으로 만듦) |
 | `assets/hanolter/textures/block/station/stump_top.png` | 요리사 솥·대장장이 모루 재질 `stump_top` | 기획 제작 — Gemini 이미지 생성 (2026-12, 기획 담당이 만들어 전달) | HfirstT (기획) | 직접 제작 | 블록 단위 중앙값으로 64×64 (모델은 Claude가 JSON으로 만듦) |
+| `assets/hanolter/textures/item/fish/midnight_fish.png` | 자정의 물고기 | 기획 제작 — Gemini 이미지 생성 (2026-12, 기획 담당이 만들어 전달) | HfirstT (기획) | 직접 제작 | 초록 배경·워터마크 제거, 블록 단위 중앙값으로 줄여 64×64 투명 PNG로 맞춤 |
+| `assets/hanolter/textures/item/meal_weird_dish.png` | 정체불명의 요리 | 기획 제작 — Gemini 이미지 생성 (2026-12, 기획 담당이 만들어 전달) | HfirstT (기획) | 직접 제작 | 초록 배경·워터마크 제거, 블록 단위 중앙값으로 줄여 64×64 투명 PNG로 맞춤 |
+| `assets/hanolter/textures/item/trophy/crop.png` | 도감 트로피 — 작물 | 기획 제작 — Gemini 이미지 생성 (2026-12, 기획 담당이 만들어 전달) | HfirstT (기획) | 직접 제작 | 초록 배경·워터마크 제거, 블록 단위 중앙값으로 줄여 64×64 투명 PNG로 맞춤 |
+| `assets/hanolter/textures/item/trophy/fish.png` | 도감 트로피 — 물고기 | 기획 제작 — Gemini 이미지 생성 (2026-12, 기획 담당이 만들어 전달) | HfirstT (기획) | 직접 제작 | 초록 배경·워터마크 제거, 블록 단위 중앙값으로 줄여 64×64 투명 PNG로 맞춤 |
+| `assets/hanolter/textures/item/trophy/mineral.png` | 도감 트로피 — 광물 | 기획 제작 — Gemini 이미지 생성 (2026-12, 기획 담당이 만들어 전달) | HfirstT (기획) | 직접 제작 | 초록 배경·워터마크 제거, 블록 단위 중앙값으로 줄여 64×64 투명 PNG로 맞춤 |
+| `assets/hanolter/textures/item/trophy/cook.png` | 도감 트로피 — 요리 | 기획 제작 — Gemini 이미지 생성 (2026-12, 기획 담당이 만들어 전달) | HfirstT (기획) | 직접 제작 | 초록 배경·워터마크 제거, 블록 단위 중앙값으로 줄여 64×64 투명 PNG로 맞춤 |
+| `assets/hanolter/textures/item/trophy/relic.png` | 도감 트로피 — 유물 | 기획 제작 — Gemini 이미지 생성 (2026-12, 기획 담당이 만들어 전달) | HfirstT (기획) | 직접 제작 | 초록 배경·워터마크 제거, 블록 단위 중앙값으로 줄여 64×64 투명 PNG로 맞춤 |
+| `assets/hanolter/textures/item/trophy/plant.png` | 도감 트로피 — 식물·꽃 | 기획 제작 — Gemini 이미지 생성 (2026-12, 기획 담당이 만들어 전달) | HfirstT (기획) | 직접 제작 | 초록 배경·워터마크 제거, 블록 단위 중앙값으로 줄여 64×64 투명 PNG로 맞춤 |
+| `assets/hanolter/textures/item/trophy/gather.png` | 도감 트로피 — 채집 | 기획 제작 — Gemini 이미지 생성 (2026-12, 기획 담당이 만들어 전달) | HfirstT (기획) | 직접 제작 | 초록 배경·워터마크 제거, 블록 단위 중앙값으로 줄여 64×64 투명 PNG로 맞춤 |
+| `assets/hanolter/textures/item/trophy/disc.png` | 도감 트로피 — 음반 | 기획 제작 — Gemini 이미지 생성 (2026-12, 기획 담당이 만들어 전달) | HfirstT (기획) | 직접 제작 | 초록 배경·워터마크 제거, 블록 단위 중앙값으로 줄여 64×64 투명 PNG로 맞춤 |
+| `assets/hanolter/textures/item/trophy/sherd.png` | 도감 트로피 — 토기 조각 | 기획 제작 — Gemini 이미지 생성 (2026-12, 기획 담당이 만들어 전달) | HfirstT (기획) | 직접 제작 | 초록 배경·워터마크 제거, 블록 단위 중앙값으로 줄여 64×64 투명 PNG로 맞춤 |
+| `assets/hanolter/textures/item/trophy/trim.png` | 도감 트로피 — 갑옷 장식 형판 | 기획 제작 — Gemini 이미지 생성 (2026-12, 기획 담당이 만들어 전달) | HfirstT (기획) | 직접 제작 | 초록 배경·워터마크 제거, 블록 단위 중앙값으로 줄여 64×64 투명 PNG로 맞춤 |
+| `assets/hanolter/textures/item/trophy/rare.png` | 도감 트로피 — 희귀 물품 | 기획 제작 — Gemini 이미지 생성 (2026-12, 기획 담당이 만들어 전달) | HfirstT (기획) | 직접 제작 | 초록 배경·워터마크 제거, 블록 단위 중앙값으로 줄여 64×64 투명 PNG로 맞춤 |

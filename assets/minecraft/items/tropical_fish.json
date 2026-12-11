@@ -86,6 +86,13 @@
           "type": "minecraft:model",
           "model": "hanolter:item/fish/starlight_ray"
         }
+      },
+      {
+        "when": "hanolter:fish/midnight_fish",
+        "model": {
+          "type": "minecraft:model",
+          "model": "hanolter:item/fish/midnight_fish"
+        }
       }
     ],
     "fallback": {
