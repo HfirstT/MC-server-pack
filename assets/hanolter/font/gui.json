@@ -236,6 +236,24 @@
     },
     {
       "type": "bitmap",
+      "file": "hanolter:gui/attendance-board.png",
+      "ascent": 13,
+      "height": 222,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "hanolter:gui/quest-board.png",
+      "ascent": 13,
+      "height": 222,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
       "file": "hanolter:gui/aging-1.png",
       "ascent": 13,
       "height": 132,
