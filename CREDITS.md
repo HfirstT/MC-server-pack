@@ -380,3 +380,5 @@
 | `assets/hanolter/textures/item/meal_odd_brew.png` | 수상한 탕 | 기획 제작 — Gemini 이미지 생성 (2026-12, 기획 담당이 만들어 전달) | HfirstT (기획) | 직접 제작 | 초록 배경·워터마크 제거, 블록 단위 중앙값으로 줄여 64×64 투명 PNG로 맞춤 |
 | `assets/hanolter/textures/item/relic_whispering_shell.png` | 속삭이는 조개 | 기획 제작 — Gemini 이미지 생성 (2026-12, 기획 담당이 만들어 전달) | HfirstT (기획) | 직접 제작 | 초록 배경·워터마크 제거, 블록 단위 중앙값으로 줄여 64×64 투명 PNG로 맞춤 |
 | `assets/hanolter/textures/item/relic_charred_diary.png` | 검게 그을린 일기장 | 기획 제작 — Gemini 이미지 생성 (2026-12, 기획 담당이 만들어 전달) | HfirstT (기획) | 직접 제작 | 초록 배경·워터마크 제거, 블록 단위 중앙값으로 줄여 64×64 투명 PNG로 맞춤 |
+| `assets/hanolter/textures/gui/attendance-board.png` | GUI 배경 — `attendance-board` 화면 (출석 도장판) | 기획 제작 — Gemini 이미지 생성 GUI 부품(나무·돌 무늬, 제목 판, 장식, 배지 아이콘) + 이 팩의 아이템 그림 | HfirstT (기획) | 직접 제작 | Claude가 부품을 도트 크기로 줄여 상자 화면 칸 위치에 맞춰 조립 (`tools` 밖 스크립트). 글자는 갈무리9 글꼴(Galmuri, quiple, SIL OFL 1.1)로 새김 |
+| `assets/hanolter/textures/gui/quest-board.png` | GUI 배경 — `quest-board` 화면 (의뢰 게시판) | 기획 제작 — Gemini 이미지 생성 GUI 부품(나무·돌 무늬, 제목 판, 장식, 배지 아이콘) + 이 팩의 아이템 그림 | HfirstT (기획) | 직접 제작 | Claude가 부품을 도트 크기로 줄여 상자 화면 칸 위치에 맞춰 조립 (`tools` 밖 스크립트). 글자는 갈무리9 글꼴(Galmuri, quiple, SIL OFL 1.1)로 새김 |
