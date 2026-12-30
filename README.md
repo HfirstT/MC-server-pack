@@ -190,6 +190,7 @@ git push origin v0.1.0
 | U+E10C | job-book-shop | 3 | U+E121~E126 | 숙성 항아리 1~6줄 | 1~6 |
 | U+E10D | tax-office | 4 | U+E127 | attendance-board (출석 도장판) | 6 |
 | | | | U+E128 | quest-board (의뢰 게시판) | 6 |
+| | | | U+E129 | coop (협동 목표) | 3 |
 
 ## 움직이는 그림 (v0.7.0부터)
 
