@@ -29,6 +29,15 @@
     },
     {
       "type": "bitmap",
+      "file": "hanolter:gui/codex-item.png",
+      "ascent": 13,
+      "height": 222,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
       "file": "hanolter:gui/shop-main.png",
       "ascent": 13,
       "height": 168,

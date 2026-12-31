@@ -191,6 +191,7 @@ git push origin v0.1.0
 | U+E10D | tax-office | 4 | U+E127 | attendance-board (출석 도장판) | 6 |
 | | | | U+E128 | quest-board (의뢰 게시판) | 6 |
 | | | | U+E129 | coop (협동 목표) | 3 |
+| | | | U+E12A | codex-item (새 도감 6종 공용) | 6 |
 
 ## 움직이는 그림 (v0.7.0부터)
 
